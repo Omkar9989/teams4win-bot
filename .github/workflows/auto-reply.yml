@@ -13,7 +13,7 @@ concurrency: auto-reply     # never run two copies at once
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
 
@@ -29,11 +29,12 @@ jobs:
 
       - name: Reply to new comments
         env:
+          PYTHONUNBUFFERED: "1"     # show each reply in the log as it happens
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python auto_reply.py
+        run: python -u auto_reply.py
 
       - name: Save progress (so comments are never answered twice)
         if: always()
