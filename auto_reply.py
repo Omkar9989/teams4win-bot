@@ -83,8 +83,30 @@ def my_channel_id(yt):
     return res["items"][0]["id"]
 
 
+def _author(c):
+    return c["snippet"].get("authorChannelId", {}).get("value")
+
+
+def thread_replies(yt, thread):
+    """All replies in a thread, oldest first (fetches more if YouTube only included the first few)."""
+    replies = thread.get("replies", {}).get("comments", [])
+    if thread["snippet"].get("totalReplyCount", 0) > len(replies):
+        replies, token = [], None
+        while True:
+            res = yt.comments().list(part="snippet", parentId=thread["snippet"]["topLevelComment"]["id"],
+                                     maxResults=100, textFormat="plainText", pageToken=token).execute()
+            replies += res.get("items", [])
+            token = res.get("nextPageToken")
+            if not token:
+                break
+    return sorted(replies, key=lambda r: r["snippet"].get("publishedAt", ""))
+
+
 def fetch_new_comments(yt, channel_id, done, max_pages):
-    """Yield unreplied top-level comments on your videos (newest first). 1 quota unit per page."""
+    """Yield every comment that still needs attention, newest first:
+    - new top-level comments you haven't replied to
+    - follow-up replies from the same fan after your reply (so conversations aren't dropped)
+    1 quota unit per page."""
     page_token = None
     for _ in range(max_pages):
         res = yt.commentThreads().list(
@@ -99,26 +121,53 @@ def fetch_new_comments(yt, channel_id, done, max_pages):
         for thread in res.get("items", []):
             top = thread["snippet"]["topLevelComment"]
             s = top["snippet"]
-            if top["id"] in done or not thread["snippet"].get("canReply", True):
+            if _author(top) == channel_id or not thread["snippet"].get("canReply", True):
                 continue
-            # skip your own comments
-            if s.get("authorChannelId", {}).get("value") == channel_id:
-                continue
-            # skip threads you already replied to manually
+            base = {"video_id": s.get("videoId", ""), "parent_id": top["id"]}
             replies = thread.get("replies", {}).get("comments", [])
-            if any(r["snippet"].get("authorChannelId", {}).get("value") == channel_id for r in replies):
-                done.add(top["id"])
+            mine = [r for r in replies if _author(r) == channel_id]
+
+            if not mine and thread["snippet"].get("totalReplyCount", 0) <= len(replies):
+                if top["id"] not in done:
+                    yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
+                           "text": s.get("textDisplay", ""), "context": ""}
                 continue
-            yield {
-                "id": top["id"],
-                "author": s.get("authorDisplayName", ""),
-                "text": s.get("textDisplay", ""),
-                "video_id": s.get("videoId", ""),
-            }
+
+            # Look at the whole thread: if you already replied, check for the fan's follow-ups.
+            all_replies = thread_replies(yt, thread)
+            my_idx = [i for i, r in enumerate(all_replies) if _author(r) == channel_id]
+            if not my_idx:
+                if top["id"] not in done:
+                    yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
+                           "text": s.get("textDisplay", ""), "context": ""}
+                continue
+            done.add(top["id"])
+            last_mine = all_replies[my_idx[-1]]
+            for r in all_replies[my_idx[-1] + 1:]:
+                if r["id"] in done or _author(r) != _author(top):
+                    continue  # only the original fan, not strangers chatting in the thread
+                yield {**base, "id": r["id"], "author": r["snippet"].get("authorDisplayName", ""),
+                       "text": r["snippet"].get("textDisplay", ""),
+                       "context": f'Their earlier comment: {s.get("textDisplay", "")[:300]}\n'
+                                  f'Your earlier reply: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
 
         page_token = res.get("nextPageToken")
         if not page_token:
             break
+
+
+def remove_comment(yt, comment_id):
+    """Hide a comment from your channel (YouTube 'Remove'). 50 quota units."""
+    yt.comments().setModerationStatus(id=comment_id, moderationStatus="rejected").execute()
+
+
+def log_removed(comment, reason):
+    """Keep a private record of every removed comment so you can check the bot's decisions."""
+    path = BASE / "removed_comments.json"
+    items = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    items.append({"time": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "author": comment["author"],
+                  "text": comment["text"][:500], "reason": reason, "video_id": comment["video_id"]})
+    path.write_text(json.dumps(items[-1000:], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def post_reply(yt, parent_id, text):
@@ -237,7 +286,7 @@ Indian law compliance (this channel is run from India; these rules override ever
   Example styles (vary them, and say it in the commenter's language/style):
   "Bhai hum bas fun ke liye analysis karte hain 😄 Free-to-play hi khelo, paisa mat lagao 🙌" /
   "Nothing's ever guaranteed in cricket 😄 Enjoy it free-to-play, just for fun!"
-- If a comment shares a betting link, referral/promo code, or advertises a money-gaming platform -> SKIP.
+- If a comment shares a betting link, referral/promo code, or advertises a money-gaming platform -> REMOVE.
 - No hate or mockery based on religion, caste, region, language, gender or community;
   nothing that could hurt religious sentiments or incite anyone.
 - No defamation: don't accuse or insult any real person, player, team or brand.
@@ -246,9 +295,23 @@ Indian law compliance (this channel is run from India; these rules override ever
 - Never ask for or repeat anyone's personal details (phone, address, UPI, bank, Aadhaar).
 - When unsure whether a reply could break any of these rules -> SKIP.
 
-Reply with exactly SKIP (nothing else) if the comment is spam, a scam, a link drop,
-hateful, abusive, sexual, political, or something the creator should answer personally
-(business enquiries, complaints, personal or sensitive topics)."""
+What to output (exactly one of these):
+1. REMOVE: <short reason>  -- only if the comment is clearly one of:
+   betting / satta / real-money gaming promotion, referral or promo codes, scam or "earn money" offers,
+   spam links or phone/WhatsApp/Telegram numbers, hate speech (religion, caste, region, gender, community),
+   abuse or gaali aimed at the creator or anyone, threats, sexual or obscene content, or anything illegal.
+   NEVER remove honest criticism or disagreement ("prediction galat tha", "bad analysis", "team haar gayi"):
+   reply to it politely instead. When in doubt, do not remove.
+2. SKIP  -- if the creator should answer personally (business enquiries, serious complaints, personal or
+   sensitive topics, politics) or you can't reply safely.
+3. Otherwise: just the reply text, nothing else."""
+
+
+REMOVE_CHECK = """You double-check comment moderation for an Indian cricket YouTube channel.
+Answer YES only if the comment is CLEARLY one of: betting/satta/real-money gaming promotion, referral or promo
+code, scam or money offer, spam link or phone/WhatsApp/Telegram number, hate speech, abuse/gaali, threat,
+sexual/obscene content, or otherwise illegal. Honest criticism, disagreement, complaints about predictions,
+casual slang or jokes are NOT removable. Reply with exactly YES or NO."""
 
 
 class DailyLimitReached(Exception):
@@ -300,10 +363,9 @@ def make_ai_client(cfg):
     sys.exit(f"Unknown ai_provider '{provider}'. Use 'gemini' (free) or 'anthropic'.")
 
 
-def draft_reply(ai, cfg, system_prompt, comment):
+def ai_text(ai, cfg, system_prompt, user_msg, temperature=0.9):
+    """Ask the AI and return its text (tries other Gemini models if one is busy or out of free requests)."""
     provider, client = ai
-    user_msg = f"Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\nWrite the reply."
-
     if provider == "gemini":
         from google.genai import types
         models = gemini_models(client, cfg)
@@ -318,7 +380,7 @@ def draft_reply(ai, cfg, system_prompt, comment):
                         config=types.GenerateContentConfig(
                             system_instruction=system_prompt,
                             max_output_tokens=2048,  # room for "thinking" models plus the short reply
-                            temperature=0.9,
+                            temperature=temperature,
                         ),
                     )
                     text = (res.text or "").strip()
@@ -359,11 +421,24 @@ def draft_reply(ai, cfg, system_prompt, comment):
             messages=[{"role": "user", "content": user_msg}],
         )
         text = msg.content[0].text.strip()
+    return text.strip().strip('"')
 
-    text = text.strip().strip('"')
+
+def draft_reply(ai, cfg, system_prompt, comment):
+    """Returns the reply text, "REMOVE: reason", or None (skip)."""
+    context = f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
+    user_msg = (f"{context}Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\n"
+                "Write the reply (or REMOVE / SKIP).")
+    text = ai_text(ai, cfg, system_prompt, user_msg)
     if not text or text.upper().startswith("SKIP"):
         return None
     return text
+
+
+def confirm_removal(ai, cfg, comment):
+    """Second, stricter AI check before removing anything, to avoid removing a normal comment."""
+    answer = ai_text(ai, cfg, REMOVE_CHECK, f"Comment:\n\"\"\"{comment['text']}\"\"\"", temperature=0)
+    return answer.strip().upper().startswith("YES")
 
 
 # ---------- main ----------
@@ -405,13 +480,13 @@ def main():
     system_prompt = build_system_prompt(cfg, style_examples)
     limit = cfg.get("max_replies_per_run", 50)
 
-    posted = skipped = 0
+    posted = skipped = removed = 0
     started = time.time()
     budget = cfg.get("max_minutes_per_run", 8) * 60
     try:
-        for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 3)):
+        for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 20)):
             if posted >= limit:
-                print(f"\nReached max_replies_per_run ({limit}).")
+                print(f"\nReached max_replies_per_run ({limit}). The rest will be answered next run.")
                 break
             if time.time() - started > budget:
                 print("\nTime limit for this run reached. The rest will be answered next run.")
@@ -419,11 +494,34 @@ def main():
             print(f"\nComment by {c['author']}: {c['text'][:200]}")
             try:
                 draft = draft_reply(ai, cfg, system_prompt, c)
+                to_remove = bool(draft) and draft.upper().startswith("REMOVE")
+                if to_remove and not confirm_removal(ai, cfg, c):
+                    print("  -> flagged, but second check said keep it; leaving it for you")
+                    draft, to_remove = None, False
             except DailyLimitReached:
                 raise
             except Exception as e:  # one bad comment must never stop the whole bot
                 print(f"  -> AI error, will retry next run: {str(e)[:150]}")
                 continue
+
+            if to_remove:
+                reason = draft.split(":", 1)[1].strip() if ":" in draft else "rule break"
+                if args.dry_run or args.review:
+                    print(f"  -> WOULD REMOVE ({reason})")
+                    continue
+                try:
+                    remove_comment(yt, c["id"])
+                    log_removed(c, reason)
+                    removed += 1
+                    print(f"  -> REMOVED ({reason})")
+                except HttpError as e:
+                    if "quotaExceeded" in str(e):
+                        raise
+                    print(f"  -> could not remove: {str(e)[:150]}")
+                done.add(c["id"])
+                save_state(done)
+                continue
+
             if draft is None:
                 print("  -> skipped (left for you to answer)")
                 if not args.dry_run:
@@ -432,12 +530,12 @@ def main():
                 continue
 
             if args.dry_run:
-                print(f"\n{c['author']}: {c['text']}\n-> {draft}")
+                print(f"  -> would reply: {draft}")
                 continue
 
             final = ask(c, draft) if args.review else draft
             if final:
-                new_id = post_reply(yt, c["id"], final)
+                new_id = post_reply(yt, c["parent_id"], final)
                 if new_id:
                     bot_ids.add(new_id)
                     BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
@@ -459,7 +557,7 @@ def main():
     finally:
         save_state(done)
 
-    print(f"\nDone. Posted {posted}, skipped {skipped}.")
+    print(f"\nDone. Replied {posted}, removed {removed}, skipped {skipped}.")
 
 
 if __name__ == "__main__":
