@@ -252,6 +252,31 @@ class DailyLimitReached(Exception):
     pass
 
 
+_GEMINI_MODELS = None
+
+
+def gemini_models(client, cfg):
+    """Ask Google which Flash models exist right now, so model renames never break the bot."""
+    global _GEMINI_MODELS
+    if _GEMINI_MODELS is None:
+        found = []
+        try:
+            for m in client.models.list():
+                name = (m.name or "").replace("models/", "")
+                actions = getattr(m, "supported_actions", None) or []
+                skip = ("image", "tts", "live", "audio", "embed", "thinking")
+                if "flash" in name and "generateContent" in actions and not any(s in name for s in skip):
+                    found.append(name)
+        except Exception as e:
+            print(f"Could not list Gemini models: {e}")
+        found.sort(reverse=True)  # newest version first
+        found.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n))  # stable models first
+        preferred = [cfg["model"]] if cfg.get("model") else []
+        _GEMINI_MODELS = list(dict.fromkeys(preferred + found + ["gemini-flash-latest"]))
+        print(f"Gemini models to try: {_GEMINI_MODELS[:5]}")
+    return _GEMINI_MODELS
+
+
 def make_ai_client(cfg):
     provider = cfg.get("ai_provider", "gemini")
     if provider == "gemini":
@@ -273,10 +298,7 @@ def draft_reply(ai, cfg, system_prompt, comment):
 
     if provider == "gemini":
         from google.genai import types
-        # If Google retires a model name, fall back to the auto-updating aliases,
-        # so the bot keeps working without you touching it.
-        models = [cfg.get("model", "gemini-flash-latest"), "gemini-flash-latest", "gemini-flash-lite-latest"]
-        models = list(dict.fromkeys(models))
+        models = gemini_models(client, cfg)
         text, last_err = None, None
         for model in models:
             for attempt in range(3):
