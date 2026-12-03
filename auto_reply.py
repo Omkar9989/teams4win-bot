@@ -283,7 +283,12 @@ def make_ai_client(cfg):
         if not os.environ.get("GEMINI_API_KEY"):
             sys.exit("Set the GEMINI_API_KEY environment variable first (free key: aistudio.google.com).")
         from google import genai
-        return provider, genai.Client()
+        from google.genai import types
+        try:  # fail fast (60s, no hidden retries) instead of hanging on rate limits
+            opts = types.HttpOptions(timeout=60_000, retry_options=types.HttpRetryOptions(attempts=1))
+            return provider, genai.Client(http_options=opts)
+        except Exception:
+            return provider, genai.Client(http_options=types.HttpOptions(timeout=60_000))
     if provider == "anthropic":
         if not os.environ.get("ANTHROPIC_API_KEY"):
             sys.exit("Set the ANTHROPIC_API_KEY environment variable first.")
@@ -308,15 +313,21 @@ def draft_reply(ai, cfg, system_prompt, comment):
                         contents=user_msg,
                         config=types.GenerateContentConfig(
                             system_instruction=system_prompt,
-                            max_output_tokens=300,
+                            max_output_tokens=2048,  # room for "thinking" models plus the short reply
                             temperature=0.9,
                         ),
                     )
                     text = (res.text or "").strip()
+                    if not text:  # empty answer: try the next model instead of skipping the comment
+                        print(f"  [{model}] returned an empty answer, trying next model")
+                        text = None
+                        break
+                    print(f"  [{model}] ok")
                     break
                 except Exception as e:
                     last_err = e
                     msg = str(e)
+                    print(f"  [{model}] error: {msg[:150]}")
                     if "429" in msg and attempt < 2:   # free-tier rate limit: wait and retry
                         time.sleep(30)
                         continue
@@ -326,7 +337,7 @@ def draft_reply(ai, cfg, system_prompt, comment):
             if text is not None:
                 break
         if text is None:
-            raise last_err
+            raise last_err or RuntimeError("No Gemini model gave an answer")
         time.sleep(cfg.get("seconds_between_ai_calls", 5))  # stay under free per-minute limits
     else:
         msg = client.messages.create(
@@ -383,14 +394,26 @@ def main():
     limit = cfg.get("max_replies_per_run", 50)
 
     posted = skipped = 0
+    started = time.time()
+    budget = cfg.get("max_minutes_per_run", 8) * 60
     try:
         for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 3)):
             if posted >= limit:
                 print(f"\nReached max_replies_per_run ({limit}).")
                 break
-            draft = draft_reply(ai, cfg, system_prompt, c)
+            if time.time() - started > budget:
+                print("\nTime limit for this run reached. The rest will be answered next run.")
+                break
+            print(f"\nComment by {c['author']}: {c['text'][:200]}")
+            try:
+                draft = draft_reply(ai, cfg, system_prompt, c)
+            except DailyLimitReached:
+                raise
+            except Exception as e:  # one bad comment must never stop the whole bot
+                print(f"  -> AI error, will retry next run: {str(e)[:150]}")
+                continue
             if draft is None:
-                print(f"\n[AI skipped] {c['author']}: {c['text'][:80]}")
+                print("  -> skipped (left for you to answer)")
                 if not args.dry_run:
                     done.add(c["id"])  # don't ask the AI about it again
                 skipped += 1
@@ -407,7 +430,7 @@ def main():
                     bot_ids.add(new_id)
                     BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
                 posted += 1
-                print(f"\nReplied to {c['author']}: {final}")
+                print(f"  -> REPLIED: {final}")
             else:
                 skipped += 1
             done.add(c["id"])
