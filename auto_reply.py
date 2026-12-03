@@ -1,0 +1,409 @@
+"""
+YouTube comment auto-replier with AI-written replies.
+
+Usage:
+  python auto_reply.py            # post AI replies automatically (default)
+  python auto_reply.py --review   # optional: approve each reply before posting
+  python auto_reply.py --dry-run  # draft only, never post
+"""
+import argparse
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+from google.auth.transport.requests import Request
+from google.oauth2.credentials import Credentials
+from google_auth_oauthlib.flow import InstalledAppFlow
+from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
+
+BASE = Path(__file__).parent
+CONFIG_FILE = BASE / "config.json"
+STATE_FILE = BASE / "replied.json"
+STYLE_FILE = BASE / "my_style_examples.json"   # your past replies, used to copy your style
+BOT_REPLIES_FILE = BASE / "bot_replies.json"  # replies the bot posted (excluded from style learning)
+TOKEN_FILE = BASE / "token.json"
+CLIENT_SECRET = BASE / "client_secret.json"
+SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
+
+
+# ---------- setup ----------
+def load_config():
+    if not CONFIG_FILE.exists():
+        sys.exit("config.json not found. Copy config.example.json to config.json and edit it.")
+    return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+
+
+def load_state():
+    if STATE_FILE.exists():
+        return set(json.loads(STATE_FILE.read_text()))
+    return set()
+
+
+def save_state(done):
+    STATE_FILE.write_text(json.dumps(sorted(done)))
+
+
+def youtube_client():
+    creds = None
+    # On GitHub: login comes from secrets (from Google's OAuth Playground)
+    if os.environ.get("YT_REFRESH_TOKEN"):
+        creds = Credentials(
+            None,
+            refresh_token=os.environ["YT_REFRESH_TOKEN"].strip(),
+            token_uri="https://oauth2.googleapis.com/token",
+            client_id=os.environ["YT_CLIENT_ID"].strip(),
+            client_secret=os.environ["YT_CLIENT_SECRET"].strip(),
+            scopes=SCOPES,
+        )
+        creds.refresh(Request())
+        return build("youtube", "v3", credentials=creds)
+    if TOKEN_FILE.exists():
+        creds = Credentials.from_authorized_user_file(str(TOKEN_FILE), SCOPES)
+    if not creds or not creds.valid:
+        if creds and creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+        else:
+            if os.environ.get("CI"):
+                sys.exit("YouTube login missing. Add YT_CLIENT_ID, YT_CLIENT_SECRET and "
+                         "YT_REFRESH_TOKEN as GitHub secrets (see README).")
+            if not CLIENT_SECRET.exists():
+                sys.exit("client_secret.json not found. See README step 1.")
+            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
+            creds = flow.run_local_server(port=0)
+        TOKEN_FILE.write_text(creds.to_json())
+    return build("youtube", "v3", credentials=creds)
+
+
+# ---------- YouTube ----------
+def my_channel_id(yt):
+    res = yt.channels().list(part="id", mine=True).execute()
+    return res["items"][0]["id"]
+
+
+def fetch_new_comments(yt, channel_id, done, max_pages):
+    """Yield unreplied top-level comments on your videos (newest first). 1 quota unit per page."""
+    page_token = None
+    for _ in range(max_pages):
+        res = yt.commentThreads().list(
+            part="snippet,replies",
+            allThreadsRelatedToChannelId=channel_id,
+            order="time",
+            maxResults=100,
+            textFormat="plainText",
+            pageToken=page_token,
+        ).execute()
+
+        for thread in res.get("items", []):
+            top = thread["snippet"]["topLevelComment"]
+            s = top["snippet"]
+            if top["id"] in done or not thread["snippet"].get("canReply", True):
+                continue
+            # skip your own comments
+            if s.get("authorChannelId", {}).get("value") == channel_id:
+                continue
+            # skip threads you already replied to manually
+            replies = thread.get("replies", {}).get("comments", [])
+            if any(r["snippet"].get("authorChannelId", {}).get("value") == channel_id for r in replies):
+                done.add(top["id"])
+                continue
+            yield {
+                "id": top["id"],
+                "author": s.get("authorDisplayName", ""),
+                "text": s.get("textDisplay", ""),
+                "video_id": s.get("videoId", ""),
+            }
+
+        page_token = res.get("nextPageToken")
+        if not page_token:
+            break
+
+
+def post_reply(yt, parent_id, text):
+    """50 quota units per reply. Returns the new reply's id."""
+    res = yt.comments().insert(
+        part="snippet",
+        body={"snippet": {"parentId": parent_id, "textOriginal": text}},
+    ).execute()
+    return res.get("id")
+
+
+# ---------- learn your style from your old replies ----------
+def load_json_set(path):
+    return set(json.loads(path.read_text())) if path.exists() else set()
+
+
+def collect_my_past_replies(yt, channel_id, bot_ids, max_pages):
+    """Scan recent comment threads and collect (fan comment -> your reply) pairs
+    written by you, not by this bot. 1 quota unit per page."""
+    pairs, page_token = [], None
+    for _ in range(max_pages):
+        res = yt.commentThreads().list(
+            part="snippet,replies",
+            allThreadsRelatedToChannelId=channel_id,
+            maxResults=100,
+            textFormat="plainText",
+            pageToken=page_token,
+        ).execute()
+        for thread in res.get("items", []):
+            fan = thread["snippet"]["topLevelComment"]["snippet"]
+            if fan.get("authorChannelId", {}).get("value") == channel_id:
+                continue
+            for r in thread.get("replies", {}).get("comments", []):
+                rs = r["snippet"]
+                if rs.get("authorChannelId", {}).get("value") == channel_id and r["id"] not in bot_ids:
+                    pairs.append({
+                        "comment": fan.get("textDisplay", "")[:300],
+                        "my_reply": rs.get("textDisplay", "")[:300],
+                    })
+                    break
+        page_token = res.get("nextPageToken")
+        if not page_token:
+            break
+    return pairs
+
+
+def get_style_examples(yt, channel_id, cfg, bot_ids):
+    """Use cached examples; rebuild them every `style_refresh_days` days."""
+    refresh_days = cfg.get("style_refresh_days", 7)
+    if STYLE_FILE.exists():
+        data = json.loads(STYLE_FILE.read_text(encoding="utf-8"))
+        if time.time() - data.get("updated", 0) < refresh_days * 86400:
+            return data["examples"]
+    print("Studying your old replies to learn your style...")
+    examples = collect_my_past_replies(yt, channel_id, bot_ids, cfg.get("style_scan_pages", 10))
+    examples = examples[: cfg.get("style_examples", 40)]
+    STYLE_FILE.write_text(
+        json.dumps({"updated": time.time(), "examples": examples}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(f"Learned from {len(examples)} of your past replies.")
+    return examples
+
+
+# ---------- AI ----------
+def build_system_prompt(cfg, style_examples):
+    faqs = "\n".join(f"- Q: {q}\n  A: {a}" for q, a in cfg.get("faqs", {}).items())
+    if style_examples:
+        ex = "\n".join(f'Fan: {e["comment"]}\nCreator: {e["my_reply"]}\n' for e in style_examples)
+        style_block = f"""How the creator actually replies (real past replies). Study these closely and write
+exactly like the creator: same words they like, same slang, greetings, emoji habits, length and energy.
+Learn the STYLE only; don't copy facts or old match details from them.
+
+{ex}"""
+    else:
+        style_block = "(No past replies found yet; use the tone above.)"
+
+    return f"""You reply to YouTube comments as the creator of the channel "{cfg['channel_name']}".
+You ARE the creator replying to your own fans, not an assistant.
+
+About the channel: {cfg['channel_description']}
+Tone: {cfg['tone']}
+
+{style_block}
+
+Mirror the commenter:
+- Reply in the SAME language AND script they used. Hindi in Devanagari -> reply in Devanagari.
+  Hinglish in English letters ("bhai mast video") -> reply in Hinglish in English letters.
+  English -> English. Any other language (Tamil, Telugu, Bengali, Marathi...) -> reply in that language.
+- Match their way of writing: casual/slangy if they are, short if they wrote short, excited if they're
+  excited, and use emojis if they did. If they say "bhai/bro/sir", address them the same way back.
+- Be warm and friendly, like a big brother chatting with a fan. Make them feel heard: react to what
+  they actually said, not a generic "thanks for watching". Use their name now and then.
+
+Known answers you can use:
+{faqs or '- (none)'}
+
+Rules:
+- Keep replies short: 1-2 sentences, under {cfg.get('max_reply_chars', 200)} characters.
+- Sound like a real person. Vary your wording; don't start every reply the same way.
+- Never invent facts, dates, links or promises. If you don't know, say thanks and keep it general.
+- No hashtags. Max 2 emojis. Never include links, phone numbers, or promo/referral codes.
+
+Indian law compliance (this channel is run from India; these rules override everything else):
+- Promotion and Regulation of Online Gaming Act, 2025 (PROGA): never promote, recommend, name,
+  or point anyone towards any online money game, betting, gambling, satta, real-money fantasy
+  contest, prediction-for-money, casino, rummy/poker-for-cash or similar platform or app.
+  Never mention deposits, winnings, cash prizes, "guaranteed win", "sure team", referral or bonus
+  codes, or how to pay/withdraw on such platforms. Free e-sports and casual/social games are fine.
+- If a comment asks which app to play on, or asks for paid-contest tips or a "sure/guaranteed" team:
+  reply politely without naming any app. Say our content is for fun and entertainment only, nothing
+  is guaranteed, and encourage them to play free-to-play games just for fun (no money involved).
+  Example styles (vary them, and say it in the commenter's language/style):
+  "Bhai hum bas fun ke liye analysis karte hain 😄 Free-to-play hi khelo, paisa mat lagao 🙌" /
+  "Nothing's ever guaranteed in cricket 😄 Enjoy it free-to-play, just for fun!"
+- If a comment shares a betting link, referral/promo code, or advertises a money-gaming platform -> SKIP.
+- No hate or mockery based on religion, caste, region, language, gender or community;
+  nothing that could hurt religious sentiments or incite anyone.
+- No defamation: don't accuse or insult any real person, player, team or brand.
+- No political opinions, and no obscene or sexual content.
+- No financial, investment, legal or medical advice.
+- Never ask for or repeat anyone's personal details (phone, address, UPI, bank, Aadhaar).
+- When unsure whether a reply could break any of these rules -> SKIP.
+
+Reply with exactly SKIP (nothing else) if the comment is spam, a scam, a link drop,
+hateful, abusive, sexual, political, or something the creator should answer personally
+(business enquiries, complaints, personal or sensitive topics)."""
+
+
+class DailyLimitReached(Exception):
+    pass
+
+
+def make_ai_client(cfg):
+    provider = cfg.get("ai_provider", "gemini")
+    if provider == "gemini":
+        if not os.environ.get("GEMINI_API_KEY"):
+            sys.exit("Set the GEMINI_API_KEY environment variable first (free key: aistudio.google.com).")
+        from google import genai
+        return provider, genai.Client()
+    if provider == "anthropic":
+        if not os.environ.get("ANTHROPIC_API_KEY"):
+            sys.exit("Set the ANTHROPIC_API_KEY environment variable first.")
+        import anthropic
+        return provider, anthropic.Anthropic()
+    sys.exit(f"Unknown ai_provider '{provider}'. Use 'gemini' (free) or 'anthropic'.")
+
+
+def draft_reply(ai, cfg, system_prompt, comment):
+    provider, client = ai
+    user_msg = f"Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\nWrite the reply."
+
+    if provider == "gemini":
+        from google.genai import types
+        # If Google retires a model name, fall back to the auto-updating aliases,
+        # so the bot keeps working without you touching it.
+        models = [cfg.get("model", "gemini-flash-latest"), "gemini-flash-latest", "gemini-flash-lite-latest"]
+        models = list(dict.fromkeys(models))
+        text, last_err = None, None
+        for model in models:
+            for attempt in range(3):
+                try:
+                    res = client.models.generate_content(
+                        model=model,
+                        contents=user_msg,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_prompt,
+                            max_output_tokens=300,
+                            temperature=0.9,
+                        ),
+                    )
+                    text = (res.text or "").strip()
+                    break
+                except Exception as e:
+                    last_err = e
+                    msg = str(e)
+                    if "429" in msg and attempt < 2:   # free-tier rate limit: wait and retry
+                        time.sleep(30)
+                        continue
+                    if "429" in msg:                  # daily limit used up: stop for now, resume next run
+                        raise DailyLimitReached() from e
+                    break                             # model missing/broken: try the next one
+            if text is not None:
+                break
+        if text is None:
+            raise last_err
+        time.sleep(cfg.get("seconds_between_ai_calls", 5))  # stay under free per-minute limits
+    else:
+        msg = client.messages.create(
+            model=cfg.get("model", "claude-sonnet-5-5"),
+            max_tokens=200,
+            system=[{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}],
+            messages=[{"role": "user", "content": user_msg}],
+        )
+        text = msg.content[0].text.strip()
+
+    text = text.strip().strip('"')
+    if not text or text.upper().startswith("SKIP"):
+        return None
+    return text
+
+
+# ---------- main ----------
+def ask(comment, draft):
+    print("\n" + "-" * 60)
+    print(f"Video:   https://youtu.be/{comment['video_id']}")
+    print(f"{comment['author']}: {comment['text']}")
+    print(f"\nDraft:   {draft}")
+    while True:
+        choice = input("[y] post  [e] edit  [s] skip  [q] quit > ").strip().lower()
+        if choice in ("y", ""):
+            return draft
+        if choice == "e":
+            edited = input("Your reply: ").strip()
+            if edited:
+                return edited
+        if choice == "s":
+            return None
+        if choice == "q":
+            raise KeyboardInterrupt
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--review", action="store_true", help="approve each reply before posting")
+    p.add_argument("--dry-run", action="store_true", help="draft only, never post")
+    p.add_argument("--relearn", action="store_true", help="re-study your old replies now")
+    args = p.parse_args()
+
+    cfg = load_config()
+    ai = make_ai_client(cfg)
+    yt = youtube_client()
+    done = load_state()
+    channel_id = my_channel_id(yt)
+    bot_ids = load_json_set(BOT_REPLIES_FILE)
+    if args.relearn and STYLE_FILE.exists():
+        STYLE_FILE.unlink()
+    style_examples = get_style_examples(yt, channel_id, cfg, bot_ids)
+    system_prompt = build_system_prompt(cfg, style_examples)
+    limit = cfg.get("max_replies_per_run", 50)
+
+    posted = skipped = 0
+    try:
+        for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 3)):
+            if posted >= limit:
+                print(f"\nReached max_replies_per_run ({limit}).")
+                break
+            draft = draft_reply(ai, cfg, system_prompt, c)
+            if draft is None:
+                print(f"\n[AI skipped] {c['author']}: {c['text'][:80]}")
+                if not args.dry_run:
+                    done.add(c["id"])  # don't ask the AI about it again
+                skipped += 1
+                continue
+
+            if args.dry_run:
+                print(f"\n{c['author']}: {c['text']}\n-> {draft}")
+                continue
+
+            final = ask(c, draft) if args.review else draft
+            if final:
+                new_id = post_reply(yt, c["id"], final)
+                if new_id:
+                    bot_ids.add(new_id)
+                    BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
+                posted += 1
+                print(f"\nReplied to {c['author']}: {final}")
+            else:
+                skipped += 1
+            done.add(c["id"])
+            save_state(done)
+    except KeyboardInterrupt:
+        print("\nStopped.")
+    except HttpError as e:
+        if "quotaExceeded" in str(e):
+            print("\nYouTube daily quota used up. The bot will continue automatically after it resets.")
+        else:
+            raise
+    except DailyLimitReached:
+        print("\nAI free limit reached for now. Remaining comments will be answered in the next runs.")
+    finally:
+        save_state(done)
+
+    print(f"\nDone. Posted {posted}, skipped {skipped}.")
+
+
+if __name__ == "__main__":
+    main()
