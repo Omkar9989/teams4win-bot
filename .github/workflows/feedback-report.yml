@@ -1,0 +1,60 @@
+name: Viewer feedback report
+
+on:
+  schedule:
+    - cron: "47 2 * * *"   # daily review   - every day at 8:17 AM IST
+    - cron: "52 2 * * 1"   # weekly review  - every Monday at 8:22 AM IST
+    - cron: "57 2 1 * *"   # monthly review - 1st of every month at 8:27 AM IST
+  workflow_dispatch:        # or press "Run workflow" any time and pick the period
+    inputs:
+      period:
+        description: "Which review?"
+        type: choice
+        options: [daily, weekly, monthly]
+        default: weekly
+
+permissions:
+  contents: write
+
+concurrency: auto-reply     # never runs at the same time as the reply bot
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pick daily, weekly or monthly
+        run: |
+          case "${{ github.event.schedule }}" in
+            "52 2 * * 1") P=weekly ;;
+            "57 2 1 * *") P=monthly ;;
+            "47 2 * * *") P=daily ;;
+            *) P="${{ inputs.period || 'weekly' }}" ;;
+          esac
+          echo "PERIOD=$P" >> "$GITHUB_ENV"
+
+      - name: Build the review
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -u feedback_report.py --period "$PERIOD"
+
+      - name: Save the review
+        run: |
+          git config user.name "auto-reply-bot"
+          git config user.email "auto-reply-bot@users.noreply.github.com"
+          git pull --rebase --autostash || true
+          git add feedback_*.md reports/ 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update $PERIOD viewer review" && git push)
