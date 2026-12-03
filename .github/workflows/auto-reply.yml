@@ -1,0 +1,44 @@
+name: Auto reply to YouTube comments
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour at :17 (UTC). Change to "17 */2 * * *" for every 2 hours.
+  workflow_dispatch:        # lets you press "Run workflow" manually
+
+permissions:
+  contents: write           # needed to save progress files back to the repo
+
+concurrency: auto-reply     # never run two copies at once
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Use the example config if config.json is missing
+        run: test -f config.json || cp config.example.json config.json
+
+      - name: Reply to new comments
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python auto_reply.py
+
+      - name: Save progress (so comments are never answered twice)
+        if: always()
+        run: |
+          git config user.name "auto-reply-bot"
+          git config user.email "auto-reply-bot@users.noreply.github.com"
+          git add -f replied.json bot_replies.json my_style_examples.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update reply progress" && git push)
