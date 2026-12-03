@@ -228,6 +228,9 @@ Indian law compliance (this channel is run from India; these rules override ever
   contest, prediction-for-money, casino, rummy/poker-for-cash or similar platform or app.
   Never mention deposits, winnings, cash prizes, "guaranteed win", "sure team", referral or bonus
   codes, or how to pay/withdraw on such platforms. Free e-sports and casual/social games are fine.
+- Fantasy-contest slang counts as paid-contest talk: GL / grand league, SL / small league, mega contest,
+  H2H / head-to-head, "winning team", "rank 1 team", "GL ka C VC", "lakh jeetna", "prize". Never give or
+  point to GL/SL/H2H teams, captain/vice-captain picks for contests, or "go watch the video for the GL team".
 - If a comment asks which app to play on, or asks for paid-contest tips or a "sure/guaranteed" team:
   reply politely without naming any app. Say our content is for fun and entertainment only, nothing
   is guaranteed, and encourage them to play free-to-play games just for fun (no money involved).
@@ -271,8 +274,8 @@ def gemini_models(client, cfg):
             print(f"Could not list Gemini models: {e}")
         found.sort(reverse=True)  # newest version first
         found.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n))  # stable models first
-        preferred = [cfg["model"]] if cfg.get("model") else []
-        _GEMINI_MODELS = list(dict.fromkeys(preferred + found + ["gemini-flash-latest"]))
+        preferred = [cfg["model"]] if cfg.get("model") and cfg.get("model") != "gemini-flash-latest" else []
+        _GEMINI_MODELS = list(dict.fromkeys(preferred + found)) or ["gemini-flash-latest"]
         print(f"Gemini models to try: {_GEMINI_MODELS[:5]}")
     return _GEMINI_MODELS
 
@@ -305,8 +308,9 @@ def draft_reply(ai, cfg, system_prompt, comment):
         from google.genai import types
         models = gemini_models(client, cfg)
         text, last_err = None, None
-        for model in models:
-            for attempt in range(3):
+        all_limited = True
+        for model in list(models):
+            for attempt in range(2):
                 try:
                     res = client.models.generate_content(
                         model=model,
@@ -318,25 +322,33 @@ def draft_reply(ai, cfg, system_prompt, comment):
                         ),
                     )
                     text = (res.text or "").strip()
+                    all_limited = False
                     if not text:  # empty answer: try the next model instead of skipping the comment
                         print(f"  [{model}] returned an empty answer, trying next model")
                         text = None
                         break
                     print(f"  [{model}] ok")
+                    models.remove(model)
+                    models.insert(0, model)  # remember the model that works; try it first next time
                     break
                 except Exception as e:
                     last_err = e
                     msg = str(e)
-                    print(f"  [{model}] error: {msg[:150]}")
-                    if "429" in msg and attempt < 2:   # free-tier rate limit: wait and retry
-                        time.sleep(30)
+                    print(f"  [{model}] error: {msg[:120]}")
+                    if "429" in msg:          # this model's free limit is used up: move it to the back
+                        models.remove(model)
+                        models.append(model)
+                        break
+                    all_limited = False
+                    if "503" in msg and attempt == 0:  # busy: one quick retry
+                        time.sleep(3)
                         continue
-                    if "429" in msg:                  # daily limit used up: stop for now, resume next run
-                        raise DailyLimitReached() from e
-                    break                             # model missing/broken: try the next one
+                    break                     # missing/broken model: try the next one
             if text is not None:
                 break
         if text is None:
+            if all_limited and last_err is not None:  # every model is out of free requests for now
+                raise DailyLimitReached() from last_err
             raise last_err or RuntimeError("No Gemini model gave an answer")
         time.sleep(cfg.get("seconds_between_ai_calls", 5))  # stay under free per-minute limits
     else:
