@@ -274,11 +274,11 @@ def remove_comment(yt, comment_id):
 
 
 def log_removed(comment, reason):
-    """Keep a private record of every removed comment so you can check the bot's decisions."""
+    """Keep an anonymous record of removals (no username or comment text, since this project is public)."""
     path = BASE / "removed_comments.json"
     items = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
-    items.append({"time": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "author": comment["author"],
-                  "text": comment["text"][:500], "reason": reason, "video_id": comment["video_id"]})
+    items.append({"time": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+                  "reason": reason, "video_id": comment["video_id"]})
     path.write_text(json.dumps(items[-1000:], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
