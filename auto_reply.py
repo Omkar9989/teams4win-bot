@@ -103,6 +103,27 @@ def thread_replies(yt, thread):
     return sorted(replies, key=lambda r: r["snippet"].get("publishedAt", ""))
 
 
+FOLLOW_UPS = False  # set from config "reply_to_followups" (default off: reply once per thread only)
+
+
+def already_replied(yt, parent_id, channel_id):
+    """Last-second safety check straight from YouTube: has this channel already replied in this thread?"""
+    try:
+        token = None
+        while True:
+            res = yt.comments().list(part="snippet", parentId=parent_id, maxResults=100,
+                                     textFormat="plainText", pageToken=token).execute()
+            if any(_author(r) == channel_id for r in res.get("items", [])):
+                return True
+            token = res.get("nextPageToken")
+            if not token:
+                return False
+    except HttpError as e:
+        if "quotaExceeded" in str(e):
+            raise
+        return False
+
+
 def thread_items(yt, thread, channel_id, done):
     """Comments in one thread that still need attention:
     - the top-level comment, if you haven't replied
@@ -129,6 +150,8 @@ def thread_items(yt, thread, channel_id, done):
                    "text": s.get("textDisplay", ""), "context": ""}
         return
     done.add(top["id"])
+    if not FOLLOW_UPS:
+        return  # one reply per comment thread, never a second one
     last_mine = all_replies[my_idx[-1]]
     for r in all_replies[my_idx[-1] + 1:]:
         if r["id"] in done or _author(r) != _author(top):
@@ -570,6 +593,8 @@ def main():
     args = p.parse_args()
 
     cfg = load_config()
+    global FOLLOW_UPS
+    FOLLOW_UPS = bool(cfg.get("reply_to_followups", False))
     ai = make_ai_client(cfg)
     yt = youtube_client()
     done = load_state()
@@ -645,6 +670,11 @@ def main():
         final = ask(c, draft) if args.review else draft
         if not final:
             stats["skipped"] += 1
+            done.add(c["id"])
+            save_state(done)
+            return False
+        if not c.get("held") and not FOLLOW_UPS and already_replied(yt, c["parent_id"], channel_id):
+            print("  -> already has a reply from the channel, not replying again")
             done.add(c["id"])
             save_state(done)
             return False
