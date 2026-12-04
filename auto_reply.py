@@ -7,6 +7,7 @@ Usage:
   python auto_reply.py --dry-run  # draft only, never post
 """
 import argparse
+import datetime
 import json
 import os
 import sys
@@ -102,58 +103,113 @@ def thread_replies(yt, thread):
     return sorted(replies, key=lambda r: r["snippet"].get("publishedAt", ""))
 
 
+def thread_items(yt, thread, channel_id, done):
+    """Comments in one thread that still need attention:
+    - the top-level comment, if you haven't replied
+    - follow-up replies from the same fan after your last reply (so conversations aren't dropped)"""
+    top = thread["snippet"]["topLevelComment"]
+    s = top["snippet"]
+    if _author(top) == channel_id or not thread["snippet"].get("canReply", True):
+        return
+    base = {"video_id": s.get("videoId", ""), "parent_id": top["id"], "published": s.get("publishedAt", "")}
+    replies = thread.get("replies", {}).get("comments", [])
+    mine = [r for r in replies if _author(r) == channel_id]
+
+    if not mine and thread["snippet"].get("totalReplyCount", 0) <= len(replies):
+        if top["id"] not in done:
+            yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
+                   "text": s.get("textDisplay", ""), "context": ""}
+        return
+
+    all_replies = thread_replies(yt, thread)
+    my_idx = [i for i, r in enumerate(all_replies) if _author(r) == channel_id]
+    if not my_idx:
+        if top["id"] not in done:
+            yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
+                   "text": s.get("textDisplay", ""), "context": ""}
+        return
+    done.add(top["id"])
+    last_mine = all_replies[my_idx[-1]]
+    for r in all_replies[my_idx[-1] + 1:]:
+        if r["id"] in done or _author(r) != _author(top):
+            continue  # only the original fan, not strangers chatting in the thread
+        yield {**base, "id": r["id"], "author": r["snippet"].get("authorDisplayName", ""),
+               "text": r["snippet"].get("textDisplay", ""), "published": r["snippet"].get("publishedAt", ""),
+               "context": f'Their earlier comment: {s.get("textDisplay", "")[:300]}\n'
+                          f'Your earlier reply: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
+
+
+def list_threads(yt, channel_id, page_token):
+    return yt.commentThreads().list(
+        part="snippet,replies",
+        allThreadsRelatedToChannelId=channel_id,
+        order="time",
+        maxResults=100,
+        textFormat="plainText",
+        pageToken=page_token,
+    ).execute()
+
+
 def fetch_new_comments(yt, channel_id, done, max_pages):
-    """Yield every comment that still needs attention, newest first:
-    - new top-level comments you haven't replied to
-    - follow-up replies from the same fan after your reply (so conversations aren't dropped)
-    1 quota unit per page."""
+    """Newest comments that still need attention (newest first). 1 quota unit per page."""
     page_token = None
     for _ in range(max_pages):
-        res = yt.commentThreads().list(
-            part="snippet,replies",
-            allThreadsRelatedToChannelId=channel_id,
-            order="time",
-            maxResults=100,
-            textFormat="plainText",
-            pageToken=page_token,
-        ).execute()
-
+        res = list_threads(yt, channel_id, page_token)
         for thread in res.get("items", []):
-            top = thread["snippet"]["topLevelComment"]
-            s = top["snippet"]
-            if _author(top) == channel_id or not thread["snippet"].get("canReply", True):
-                continue
-            base = {"video_id": s.get("videoId", ""), "parent_id": top["id"]}
-            replies = thread.get("replies", {}).get("comments", [])
-            mine = [r for r in replies if _author(r) == channel_id]
-
-            if not mine and thread["snippet"].get("totalReplyCount", 0) <= len(replies):
-                if top["id"] not in done:
-                    yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
-                           "text": s.get("textDisplay", ""), "context": ""}
-                continue
-
-            # Look at the whole thread: if you already replied, check for the fan's follow-ups.
-            all_replies = thread_replies(yt, thread)
-            my_idx = [i for i, r in enumerate(all_replies) if _author(r) == channel_id]
-            if not my_idx:
-                if top["id"] not in done:
-                    yield {**base, "id": top["id"], "author": s.get("authorDisplayName", ""),
-                           "text": s.get("textDisplay", ""), "context": ""}
-                continue
-            done.add(top["id"])
-            last_mine = all_replies[my_idx[-1]]
-            for r in all_replies[my_idx[-1] + 1:]:
-                if r["id"] in done or _author(r) != _author(top):
-                    continue  # only the original fan, not strangers chatting in the thread
-                yield {**base, "id": r["id"], "author": r["snippet"].get("authorDisplayName", ""),
-                       "text": r["snippet"].get("textDisplay", ""),
-                       "context": f'Their earlier comment: {s.get("textDisplay", "")[:300]}\n'
-                                  f'Your earlier reply: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
-
+            yield from thread_items(yt, thread, channel_id, done)
         page_token = res.get("nextPageToken")
         if not page_token:
             break
+
+
+def age_days(published):
+    """How many days ago a YouTube timestamp (e.g. 2025-12-01T10:00:00Z) was."""
+    try:
+        t = datetime.datetime.fromisoformat(published.replace("Z", "+00:00"))
+        return (datetime.datetime.now(datetime.timezone.utc) - t).days
+    except (ValueError, AttributeError):
+        return 0
+
+
+# ---------- slow catch-up on older comments ----------
+BACKLOG_FILE = BASE / "backlog_progress.json"
+
+
+def load_backlog():
+    return json.loads(BACKLOG_FILE.read_text()) if BACKLOG_FILE.exists() else {}
+
+
+def save_backlog(backlog):
+    BACKLOG_FILE.write_text(json.dumps(backlog, indent=1))
+
+
+def fetch_backlog_comments(yt, channel_id, done, backlog, max_pages, max_days):
+    """Walk back through older comments, resuming where the last run stopped.
+    The bookmark (backlog["page"]) only moves forward after a whole page is handled,
+    so stopping half-way through a page never skips a comment."""
+    page_token = backlog.get("page")
+    for _ in range(max_pages):
+        try:
+            res = list_threads(yt, channel_id, page_token)
+        except HttpError as e:
+            if "quotaExceeded" in str(e):
+                raise
+            print(f"  (bookmark expired, restarting the catch-up from the newest comments: {str(e)[:80]})")
+            backlog["page"], page_token = None, None
+            res = list_threads(yt, channel_id, None)
+        for thread in res.get("items", []):
+            published = thread["snippet"]["topLevelComment"]["snippet"].get("publishedAt", "")
+            if age_days(published) > max_days:
+                backlog["finished"] = True
+                print(f"\nReached comments older than {max_days} days. Catch-up is complete.")
+                return
+            yield from thread_items(yt, thread, channel_id, done)
+        page_token = res.get("nextPageToken")
+        backlog["page"] = page_token
+        if not page_token:
+            backlog["finished"] = True
+            print("\nReached the very first comment on the channel. Catch-up is complete.")
+            return
 
 
 def remove_comment(yt, comment_id):
@@ -427,6 +483,12 @@ def ai_text(ai, cfg, system_prompt, user_msg, temperature=0.9):
 def draft_reply(ai, cfg, system_prompt, comment):
     """Returns the reply text, "REMOVE: reason", or None (skip)."""
     context = f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
+    days = age_days(comment.get("published", ""))
+    if days > 7:
+        context += (f"NOTE: this comment is {days} days old and you are replying late. Write a warm, timeless reply "
+                    "(you may say sorry for the late reply). Do NOT answer time-sensitive things like an old match, "
+                    "today's team or 'next video kab' as if it were current. If it only made sense back then, a short "
+                    "friendly thank-you is enough.\n\n")
     user_msg = (f"{context}Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\n"
                 "Write the reply (or REMOVE / SKIP).")
     text = ai_text(ai, cfg, system_prompt, user_msg)
@@ -480,71 +542,100 @@ def main():
     system_prompt = build_system_prompt(cfg, style_examples)
     limit = cfg.get("max_replies_per_run", 50)
 
-    posted = skipped = removed = 0
+    stats = {"posted": 0, "skipped": 0, "removed": 0}
     started = time.time()
     budget = cfg.get("max_minutes_per_run", 8) * 60
-    try:
-        for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 20)):
-            if posted >= limit:
-                print(f"\nReached max_replies_per_run ({limit}). The rest will be answered next run.")
-                break
-            if time.time() - started > budget:
-                print("\nTime limit for this run reached. The rest will be answered next run.")
-                break
-            print(f"\nComment by {c['author']}: {c['text'][:200]}")
+
+    def out_of_time():
+        return time.time() - started > budget
+
+    def handle(c):
+        """Reply to, remove or skip one comment. Returns True if a reply or removal was posted."""
+        old = age_days(c.get("published", ""))
+        print(f"\nComment by {c['author']}" + (f" ({old} days old)" if old > 7 else "") + f": {c['text'][:200]}")
+        try:
+            draft = draft_reply(ai, cfg, system_prompt, c)
+            to_remove = bool(draft) and draft.upper().startswith("REMOVE")
+            if to_remove and not confirm_removal(ai, cfg, c):
+                print("  -> flagged, but second check said keep it; leaving it for you")
+                draft, to_remove = None, False
+        except DailyLimitReached:
+            raise
+        except Exception as e:  # one bad comment must never stop the whole bot
+            print(f"  -> AI error, will retry next run: {str(e)[:150]}")
+            return False
+
+        if to_remove:
+            reason = draft.split(":", 1)[1].strip() if ":" in draft else "rule break"
+            if args.dry_run or args.review:
+                print(f"  -> WOULD REMOVE ({reason})")
+                return False
             try:
-                draft = draft_reply(ai, cfg, system_prompt, c)
-                to_remove = bool(draft) and draft.upper().startswith("REMOVE")
-                if to_remove and not confirm_removal(ai, cfg, c):
-                    print("  -> flagged, but second check said keep it; leaving it for you")
-                    draft, to_remove = None, False
-            except DailyLimitReached:
-                raise
-            except Exception as e:  # one bad comment must never stop the whole bot
-                print(f"  -> AI error, will retry next run: {str(e)[:150]}")
-                continue
-
-            if to_remove:
-                reason = draft.split(":", 1)[1].strip() if ":" in draft else "rule break"
-                if args.dry_run or args.review:
-                    print(f"  -> WOULD REMOVE ({reason})")
-                    continue
-                try:
-                    remove_comment(yt, c["id"])
-                    log_removed(c, reason)
-                    removed += 1
-                    print(f"  -> REMOVED ({reason})")
-                except HttpError as e:
-                    if "quotaExceeded" in str(e):
-                        raise
-                    print(f"  -> could not remove: {str(e)[:150]}")
-                done.add(c["id"])
-                save_state(done)
-                continue
-
-            if draft is None:
-                print("  -> skipped (left for you to answer)")
-                if not args.dry_run:
-                    done.add(c["id"])  # don't ask the AI about it again
-                skipped += 1
-                continue
-
-            if args.dry_run:
-                print(f"  -> would reply: {draft}")
-                continue
-
-            final = ask(c, draft) if args.review else draft
-            if final:
-                new_id = post_reply(yt, c["parent_id"], final)
-                if new_id:
-                    bot_ids.add(new_id)
-                    BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
-                posted += 1
-                print(f"  -> REPLIED: {final}")
-            else:
-                skipped += 1
+                remove_comment(yt, c["id"])
+                log_removed(c, reason)
+                stats["removed"] += 1
+                print(f"  -> REMOVED ({reason})")
+            except HttpError as e:
+                if "quotaExceeded" in str(e):
+                    raise
+                print(f"  -> could not remove: {str(e)[:150]}")
             done.add(c["id"])
             save_state(done)
+            return True
+
+        if draft is None:
+            print("  -> skipped (left for you to answer)")
+            if not args.dry_run:
+                done.add(c["id"])  # don't ask the AI about it again
+            stats["skipped"] += 1
+            return False
+
+        if args.dry_run:
+            print(f"  -> would reply: {draft}")
+            return False
+
+        final = ask(c, draft) if args.review else draft
+        if not final:
+            stats["skipped"] += 1
+            done.add(c["id"])
+            save_state(done)
+            return False
+        new_id = post_reply(yt, c["parent_id"], final)
+        if new_id:
+            bot_ids.add(new_id)
+            BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
+        stats["posted"] += 1
+        print(f"  -> REPLIED: {final}")
+        done.add(c["id"])
+        save_state(done)
+        return True
+
+    backlog = load_backlog()
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    if backlog.get("day") != today:
+        backlog["day"], backlog["replied_today"] = today, 0
+    try:
+        # 1) New comments first, always.
+        print("=== New comments ===")
+        for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 5)):
+            if stats["posted"] >= limit or out_of_time():
+                print("\nRun limit reached. The rest will be answered next run.")
+                break
+            handle(c)
+
+        # 2) Then, with what's left, slowly catch up on older comments (up to 1 year back).
+        backlog_cap = cfg.get("backlog_replies_per_day", 100)
+        if backlog.get("finished"):
+            print("\n(Backlog of old comments already finished.)")
+        elif stats["posted"] < limit and not out_of_time() and backlog["replied_today"] < backlog_cap:
+            print(f"\n=== Catching up on older comments ({backlog['replied_today']}/{backlog_cap} today) ===")
+            for c in fetch_backlog_comments(yt, channel_id, done, backlog,
+                                            cfg.get("backlog_pages_per_run", 30), cfg.get("backlog_days", 365)):
+                if stats["posted"] >= limit or out_of_time() or backlog["replied_today"] >= backlog_cap:
+                    print("\nBacklog paused for now; it continues next run.")
+                    break
+                if handle(c):
+                    backlog["replied_today"] += 1
     except KeyboardInterrupt:
         print("\nStopped.")
     except HttpError as e:
@@ -556,7 +647,9 @@ def main():
         print("\nAI free limit reached for now. Remaining comments will be answered in the next runs.")
     finally:
         save_state(done)
+        save_backlog(backlog)
 
+    posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
     print(f"\nDone. Replied {posted}, removed {removed}, skipped {skipped}.")
 
 
