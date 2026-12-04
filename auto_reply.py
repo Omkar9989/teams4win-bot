@@ -103,17 +103,19 @@ def thread_replies(yt, thread):
     return sorted(replies, key=lambda r: r["snippet"].get("publishedAt", ""))
 
 
-FOLLOW_UPS = False  # set from config "reply_to_followups" (default off: reply once per thread only)
+FOLLOW_UPS = True  # set from config "reply_to_followups": answer a fan who writes back after our reply
 
 
-def already_replied(yt, parent_id, channel_id):
-    """Last-second safety check straight from YouTube: has this channel already replied in this thread?"""
+def already_replied(yt, parent_id, channel_id, after=""):
+    """Last-second safety check straight from YouTube: has this channel already replied in this thread
+    (after the given time, for a fan's follow-up)? Stops double replies even if saved progress was lost."""
     try:
         token = None
         while True:
             res = yt.comments().list(part="snippet", parentId=parent_id, maxResults=100,
                                      textFormat="plainText", pageToken=token).execute()
-            if any(_author(r) == channel_id for r in res.get("items", [])):
+            if any(_author(r) == channel_id and r["snippet"].get("publishedAt", "") > after
+                   for r in res.get("items", [])):
                 return True
             token = res.get("nextPageToken")
             if not token:
@@ -156,7 +158,7 @@ def thread_items(yt, thread, channel_id, done):
     for r in all_replies[my_idx[-1] + 1:]:
         if r["id"] in done or _author(r) != _author(top):
             continue  # only the original fan, not strangers chatting in the thread
-        yield {**base, "id": r["id"], "author": r["snippet"].get("authorDisplayName", ""),
+        yield {**base, "id": r["id"], "followup": True, "author": r["snippet"].get("authorDisplayName", ""),
                "text": r["snippet"].get("textDisplay", ""), "published": r["snippet"].get("publishedAt", ""),
                "context": f'Their earlier comment: {s.get("textDisplay", "")[:300]}\n'
                           f'Your earlier reply: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
@@ -594,7 +596,7 @@ def main():
 
     cfg = load_config()
     global FOLLOW_UPS
-    FOLLOW_UPS = bool(cfg.get("reply_to_followups", False))
+    FOLLOW_UPS = bool(cfg.get("reply_to_followups", True))
     ai = make_ai_client(cfg)
     yt = youtube_client()
     done = load_state()
@@ -673,7 +675,8 @@ def main():
             done.add(c["id"])
             save_state(done)
             return False
-        if not c.get("held") and not FOLLOW_UPS and already_replied(yt, c["parent_id"], channel_id):
+        if not c.get("held") and already_replied(yt, c["parent_id"], channel_id,
+                                                 c.get("published", "") if c.get("followup") else ""):
             print("  -> already has a reply from the channel, not replying again")
             done.add(c["id"])
             save_state(done)
