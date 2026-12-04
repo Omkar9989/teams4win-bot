@@ -27,7 +27,7 @@ jobs:
       - name: Use the example config if config.json is missing
         run: test -f config.json || cp config.example.json config.json
 
-      - name: Reply to new comments
+      - name: Reply to new comments, then catch up on older ones
         env:
           PYTHONUNBUFFERED: "1"     # show each reply in the log as it happens
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -42,6 +42,7 @@ jobs:
           git config user.name "auto-reply-bot"
           git config user.email "auto-reply-bot@users.noreply.github.com"
           git pull --rebase --autostash || true
-          git add -f replied.json bot_replies.json my_style_examples.json removed_comments.json 2>/dev/null || true
-          git add -f replied.json bot_replies.json my_style_examples.json 2>/dev/null || true
+          for f in replied.json bot_replies.json my_style_examples.json removed_comments.json backlog_progress.json; do
+            [ -f "$f" ] && git add -f "$f"
+          done
           git diff --cached --quiet || (git commit -m "Update reply progress" && git push)
