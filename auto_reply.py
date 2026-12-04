@@ -325,6 +325,9 @@ Rules:
 - Keep replies short: 1-2 sentences, under {cfg.get('max_reply_chars', 200)} characters.
 - Sound like a real person. Vary your wording; don't start every reply the same way.
 - Never invent facts, dates, links or promises. If you don't know, say thanks and keep it general.
+- Never promise anything on the creator's behalf ("next video me add karunga", "agli baar cover karenge",
+  "bata denge", "zaroor karunga"). For suggestions or requests, thank them and say it's noted
+  ("Badhiya suggestion bhai, note kar liya 🙏"), without committing to do it.
 - No hashtags. Max 2 emojis. Never include links, phone numbers, or promo/referral codes.
 
 Indian law compliance (this channel is run from India; these rules override everything else):
