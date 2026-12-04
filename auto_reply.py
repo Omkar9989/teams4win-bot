@@ -439,6 +439,7 @@ class DailyLimitReached(Exception):
 
 
 _GEMINI_MODELS = None
+_MODEL_BLOCKED_UNTIL = {}  # model -> time it can be tried again (skips worn-out models instead of waiting on them)
 
 
 def gemini_models(client, cfg):
@@ -471,10 +472,10 @@ def make_ai_client(cfg):
         from google import genai
         from google.genai import types
         try:  # fail fast (60s, no hidden retries) instead of hanging on rate limits
-            opts = types.HttpOptions(timeout=60_000, retry_options=types.HttpRetryOptions(attempts=1))
+            opts = types.HttpOptions(timeout=25_000, retry_options=types.HttpRetryOptions(attempts=1))
             return provider, genai.Client(http_options=opts)
         except Exception:
-            return provider, genai.Client(http_options=types.HttpOptions(timeout=60_000))
+            return provider, genai.Client(http_options=types.HttpOptions(timeout=25_000))
     if provider == "anthropic":
         if not os.environ.get("ANTHROPIC_API_KEY"):
             sys.exit("Set the ANTHROPIC_API_KEY environment variable first.")
@@ -491,7 +492,14 @@ def ai_text(ai, cfg, system_prompt, user_msg, temperature=0.9):
         models = gemini_models(client, cfg)
         text, last_err = None, None
         all_limited = True
-        for model in list(models):
+        usable = [m for m in models if _MODEL_BLOCKED_UNTIL.get(m, 0) <= time.time()]
+        if not usable:  # everything is cooling down: wait for the first one to be free again
+            wait = min(_MODEL_BLOCKED_UNTIL.get(m, 0) for m in models) - time.time()
+            if wait > 90:
+                raise DailyLimitReached()
+            time.sleep(max(wait, 1))
+            usable = [m for m in models if _MODEL_BLOCKED_UNTIL.get(m, 0) <= time.time()]
+        for model in usable:
             for attempt in range(2):
                 try:
                     res = client.models.generate_content(
@@ -517,15 +525,19 @@ def ai_text(ai, cfg, system_prompt, user_msg, temperature=0.9):
                     last_err = e
                     msg = str(e)
                     print(f"  [{model}] error: {msg[:120]}")
-                    if "429" in msg:          # this model's free limit is used up: move it to the back
-                        models.remove(model)
-                        models.append(model)
+                    if "429" in msg:          # out of free requests: skip it (rest of run if the daily limit is gone)
+                        daily = "PerDay" in msg or "per day" in msg.lower() or "daily" in msg.lower()
+                        _MODEL_BLOCKED_UNTIL[model] = time.time() + (10**9 if daily else 65)
                         break
                     all_limited = False
-                    if "503" in msg and attempt == 0:  # busy: one quick retry
-                        time.sleep(3)
+                    if "404" in msg or "NOT_FOUND" in msg:  # model doesn't exist for this key: never try again
+                        _MODEL_BLOCKED_UNTIL[model] = time.time() + 10**9
+                        break
+                    if ("503" in msg or "UNAVAILABLE" in msg) and attempt == 0:  # busy: one quick retry
+                        time.sleep(2)
                         continue
-                    break                     # missing/broken model: try the next one
+                    _MODEL_BLOCKED_UNTIL[model] = time.time() + 180  # slow/overloaded (504, 503 again): rest it 3 min
+                    break
             if text is not None:
                 break
         if text is None:
@@ -700,22 +712,25 @@ def main():
     if backlog.get("day") != today:
         backlog["day"], backlog["replied_today"] = today, 0
     try:
-        # 1) New comments first, always.
-        print("=== New comments ===")
+        # 1) Comments YouTube is holding for review (usually few; fans can't see them until handled):
+        #    approve + reply if safe, remove if bad, else leave. Capped so new comments still get time.
+        if cfg.get("handle_held_comments", True):
+            print("=== Comments held for review ===")
+            held_cap, held_done = cfg.get("held_max_per_run", 15), 0
+            for c in fetch_held_comments(yt, channel_id, done, cfg.get("held_pages", 3)):
+                if held_done >= held_cap or stats["posted"] >= limit or out_of_time():
+                    print("\nHeld-comment limit for this run reached. The rest will be handled next run.")
+                    break
+                handle(c)
+                held_done += 1
+
+        # 2) New comments, newest first.
+        print("\n=== New comments ===")
         for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 5)):
             if stats["posted"] >= limit or out_of_time():
                 print("\nRun limit reached. The rest will be answered next run.")
                 break
             handle(c)
-
-        # 2) Comments YouTube is holding for review: approve + reply if safe, remove if bad, else leave.
-        if cfg.get("handle_held_comments", True) and stats["posted"] < limit and not out_of_time():
-            print("\n=== Comments held for review ===")
-            for c in fetch_held_comments(yt, channel_id, done, cfg.get("held_pages", 3)):
-                if stats["posted"] >= limit or out_of_time():
-                    print("\nRun limit reached. The rest will be handled next run.")
-                    break
-                handle(c)
 
         # 3) Then, with what's left, slowly catch up on older comments (up to 1 year back).
         backlog_cap = cfg.get("backlog_replies_per_day", 100)
