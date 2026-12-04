@@ -212,6 +212,37 @@ def fetch_backlog_comments(yt, channel_id, done, backlog, max_pages, max_days):
             return
 
 
+def fetch_held_comments(yt, channel_id, done, max_pages):
+    """Comments YouTube is holding for your review (incl. likely spam), newest first."""
+    page_token = None
+    for _ in range(max_pages):
+        res = yt.commentThreads().list(
+            part="snippet",
+            allThreadsRelatedToChannelId=channel_id,
+            moderationStatus="heldForReview",
+            order="time",
+            maxResults=100,
+            textFormat="plainText",
+            pageToken=page_token,
+        ).execute()
+        for thread in res.get("items", []):
+            top = thread["snippet"]["topLevelComment"]
+            s = top["snippet"]
+            if top["id"] in done or _author(top) == channel_id:
+                continue
+            yield {"id": top["id"], "parent_id": top["id"], "video_id": s.get("videoId", ""),
+                   "author": s.get("authorDisplayName", ""), "text": s.get("textDisplay", ""),
+                   "published": s.get("publishedAt", ""), "context": "", "held": True}
+        page_token = res.get("nextPageToken")
+        if not page_token:
+            break
+
+
+def approve_comment(yt, comment_id):
+    """Publish a comment YouTube was holding for review. 50 quota units."""
+    yt.comments().setModerationStatus(id=comment_id, moderationStatus="published").execute()
+
+
 def remove_comment(yt, comment_id):
     """Hide a comment from your channel (YouTube 'Remove'). 50 quota units."""
     yt.comments().setModerationStatus(id=comment_id, moderationStatus="rejected").execute()
@@ -562,6 +593,9 @@ def main():
             if to_remove and not confirm_removal(ai, cfg, c):
                 print("  -> flagged, but second check said keep it; leaving it for you")
                 draft, to_remove = None, False
+            elif c.get("held") and draft and not to_remove and confirm_removal(ai, cfg, c):
+                # YouTube held it and the strict check thinks it's bad: remove instead of approving
+                draft, to_remove = "REMOVE: held by YouTube and failed the safety check", True
         except DailyLimitReached:
             raise
         except Exception as e:  # one bad comment must never stop the whole bot
@@ -587,6 +621,12 @@ def main():
             return True
 
         if draft is None:
+            if c.get("held"):
+                print("  -> left in 'Held for review' for you to decide")
+                done.add(c["id"])
+                save_state(done)
+                stats["skipped"] += 1
+                return False
             print("  -> skipped (left for you to answer)")
             if not args.dry_run:
                 done.add(c["id"])  # don't ask the AI about it again
@@ -603,6 +643,10 @@ def main():
             done.add(c["id"])
             save_state(done)
             return False
+        if c.get("held"):
+            approve_comment(yt, c["id"])  # make it visible first, then reply
+            stats["approved"] = stats.get("approved", 0) + 1
+            print("  -> APPROVED (was held for review)")
         new_id = post_reply(yt, c["parent_id"], final)
         if new_id:
             bot_ids.add(new_id)
@@ -626,7 +670,16 @@ def main():
                 break
             handle(c)
 
-        # 2) Then, with what's left, slowly catch up on older comments (up to 1 year back).
+        # 2) Comments YouTube is holding for review: approve + reply if safe, remove if bad, else leave.
+        if cfg.get("handle_held_comments", True) and stats["posted"] < limit and not out_of_time():
+            print("\n=== Comments held for review ===")
+            for c in fetch_held_comments(yt, channel_id, done, cfg.get("held_pages", 3)):
+                if stats["posted"] >= limit or out_of_time():
+                    print("\nRun limit reached. The rest will be handled next run.")
+                    break
+                handle(c)
+
+        # 3) Then, with what's left, slowly catch up on older comments (up to 1 year back).
         backlog_cap = cfg.get("backlog_replies_per_day", 100)
         if backlog.get("finished"):
             print("\n(Backlog of old comments already finished.)")
@@ -653,7 +706,7 @@ def main():
         save_backlog(backlog)
 
     posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
-    print(f"\nDone. Replied {posted}, removed {removed}, skipped {skipped}.")
+    print(f"\nDone. Replied {posted}, approved {stats.get('approved', 0)}, removed {removed}, skipped {skipped}.")
 
 
 if __name__ == "__main__":
