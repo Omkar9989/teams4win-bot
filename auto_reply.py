@@ -711,6 +711,24 @@ def main():
     today = time.strftime("%Y-%m-%d", time.gmtime())
     if backlog.get("day") != today:
         backlog["day"], backlog["replied_today"] = today, 0
+
+    # Share YouTube's free daily limit evenly across the day. Each reply, approval or removal costs 50 of the
+    # 10,000 daily units; the limit resets at midnight US Pacific time (1:30 PM India time).
+    from zoneinfo import ZoneInfo
+    pac_now = datetime.datetime.now(ZoneInfo("America/Los_Angeles"))
+    pac_day = pac_now.strftime("%Y-%m-%d")
+    if backlog.get("quota_day") != pac_day:
+        backlog["quota_day"], backlog["quota_actions"] = pac_day, 0
+    daily_cap = cfg.get("daily_action_cap", 170)  # 170 x 50 = 8,500 units, leaving room for reading comments
+    hours_left = max(1, 24 - pac_now.hour)
+    run_allowance = max(0, min(limit, -(-(daily_cap - backlog["quota_actions"]) // hours_left)))
+    print(f"YouTube actions today: {backlog['quota_actions']}/{daily_cap}. This run may do up to {run_allowance}.")
+
+    def actions():
+        return stats["posted"] + stats["removed"] + stats.get("approved", 0)
+
+    def over():
+        return actions() >= run_allowance
     try:
         # 1) Comments YouTube is holding for review (usually few; fans can't see them until handled):
         #    approve + reply if safe, remove if bad, else leave. Capped so new comments still get time.
@@ -718,7 +736,7 @@ def main():
             print("=== Comments held for review ===")
             held_cap, held_done = cfg.get("held_max_per_run", 15), 0
             for c in fetch_held_comments(yt, channel_id, done, cfg.get("held_pages", 3)):
-                if held_done >= held_cap or stats["posted"] >= limit or out_of_time():
+                if held_done >= held_cap or over() or out_of_time():
                     print("\nHeld-comment limit for this run reached. The rest will be handled next run.")
                     break
                 handle(c)
@@ -727,7 +745,7 @@ def main():
         # 2) New comments, newest first.
         print("\n=== New comments ===")
         for c in fetch_new_comments(yt, channel_id, done, cfg.get("max_pages", 5)):
-            if stats["posted"] >= limit or out_of_time():
+            if over() or out_of_time():
                 print("\nRun limit reached. The rest will be answered next run.")
                 break
             handle(c)
@@ -736,11 +754,11 @@ def main():
         backlog_cap = cfg.get("backlog_replies_per_day", 100)
         if backlog.get("finished"):
             print("\n(Backlog of old comments already finished.)")
-        elif stats["posted"] < limit and not out_of_time() and backlog["replied_today"] < backlog_cap:
+        elif not over() and not out_of_time() and backlog["replied_today"] < backlog_cap:
             print(f"\n=== Catching up on older comments ({backlog['replied_today']}/{backlog_cap} today) ===")
             for c in fetch_backlog_comments(yt, channel_id, done, backlog,
                                             cfg.get("backlog_pages_per_run", 30), cfg.get("backlog_days", 365)):
-                if stats["posted"] >= limit or out_of_time() or backlog["replied_today"] >= backlog_cap:
+                if over() or out_of_time() or backlog["replied_today"] >= backlog_cap:
                     print("\nBacklog paused for now; it continues next run.")
                     break
                 if handle(c):
@@ -755,6 +773,7 @@ def main():
     except DailyLimitReached:
         print("\nAI free limit reached for now. Remaining comments will be answered in the next runs.")
     finally:
+        backlog["quota_actions"] = backlog.get("quota_actions", 0) + actions()
         save_state(done)
         save_backlog(backlog)
 
@@ -763,4 +782,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except HttpError as e:
+        if "quotaExceeded" in str(e):  # YouTube's daily limit is used up: stop quietly, the next run continues
+            print("YouTube daily quota used up (it resets at midnight US Pacific time, 1:30 PM India time). "
+                  "Nothing to do until then.")
+            sys.exit(0)
+        raise
