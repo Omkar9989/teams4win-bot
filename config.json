@@ -19,5 +19,6 @@
   "style_scan_pages": 10,
   "style_refresh_days": 7,
   "held_max_per_run": 4,
-  "daily_action_cap": 170
+  "daily_action_cap": 185,
+  "backlog_pages_per_run": 5
 }
