@@ -1,34 +1,35 @@
 # Daily viewer review
 
-_04 Dec 2026, 07:14 PM IST · 40 comments · last 1 days_
+_05 Dec 2026, 02:47 PM IST · 45 comments · last 1 days_
 
 ## Overall mood
-Overall mood is very positive with about 25 comments expressing praise and love. Viewers appreciate the analysis but show confusion regarding gaming platform availability.
+Very warm and appreciative. Fans frequently express loyalty and love for the channel's match analysis, alongside routine queries regarding match timings and platforms.
 
 ## What viewers love
-- Detailed weather reports ("Weather report dalte ho aap ye dekh ke bhut acha lagta ha").
-- Clear and structured match previews and analysis.
+Viewers appreciate the honesty and quality of match breakdowns ("Bahut loyal hou aap"), leaving over 20 supportive comments and greetings across videos.
 
 ## Complaints and problems
-- Incorrect graphic thumbnail on DV vs SW video ("video ke photo vr sa vs ban prediction likha he").
-- A viewer complained about performance loss over time.
+- **Thumbnail typo:** A viewer pointed out a wrong graphic ("video ke photo vr sa vs ban prediction likha he") on the DV vs SW video.
+- **Match timing:** Two comments corrected the WBBL final match time to 1:50 PM.
+- **Telegram delays:** A viewer noted line-up updates aren't arriving 30 minutes prior.
 
 ## Requests and suggestions
-- Add recent H2H match scorecards ("recent H2H match ke scorecard add kar skte ho").
-- Include player current form breakdown ("current from me kon player accha khel raha hai") and a "Trump player".
-- *Note*: Viewers ask where/how to play fantasy contests, but paid-contest recommendations cannot be covered under India's PROGA regulations.
+1. **Men’s BBL & Internationals:** Requested as WBBL concludes.
+2. **Deeper stats:** Recent H2H scorecards, detailed bowler/batter stats, and Impact Player mentions.
+3. **App advice & withdrawals:** About 5 comments asked for safe apps; note that recommending real-money gaming apps or paid contests cannot be covered under India's online gaming regulations (PROGA).
 
 ## Common questions
-- Platform availability ("Dream 11 aye ga ki nehi", "kha pe team bna sakte hai").
-- Specific player stats (e.g., how many sixes Babar Azam will hit).
+- Which app is safe to use / will accounts freeze on withdrawal?
+- Where is the Telegram link?
+- Is ILT20 match-fixing real?
 
 ## Video-by-video notes
-- **DV vs SW**: Viewers pointed out a graphic error on the thumbnail.
-- **SA vs BAN 2nd ODI**: Highly engaging; generated strong requests for weather depth, player form, and scorecards.
+- **DV vs SW (ILT20):** Thumbnail error spotted; requests for H2H scorecards and Impact Players.
+- **SS-W vs PS-W (WBBL Final):** Viewers corrected start time (1:50 PM) and requested Men’s BBL coverage.
 
 ## Top 5 things to do next
-1. Double-check thumbnail graphics before publishing.
-2. Add recent H2H scorecards to match previews.
-3. Introduce a dedicated "Trump Player" segment.
-4. Show current player form trends.
-5. Add a channel disclaimer regarding gaming laws (PROGA) without naming real-money apps.
+1. Correct the mismatched thumbnail on the DV vs SW video.
+2. Verify match timings before publishing.
+3. Integrate recent H2H scorecards and potential Impact Players into slides.
+4. Send Telegram updates promptly 30 minutes before the toss.
+5. Add a standard disclaimer clarifying content is strictly cricket analysis, not gaming/betting advice.
