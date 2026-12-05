@@ -13,10 +13,11 @@
   "model": "gemini-flash-latest",
   "seconds_between_ai_calls": 5,
   "max_reply_chars": 200,
-  "max_replies_per_run": 6,
+  "max_replies_per_run": 15,
   "max_pages": 3,
   "style_examples": 40,
   "style_scan_pages": 10,
   "style_refresh_days": 7,
-  "held_max_per_run": 4
+  "held_max_per_run": 4,
+  "daily_action_cap": 170
 }
