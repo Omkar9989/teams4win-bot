@@ -1,32 +1,37 @@
 # Daily viewer review
 
-_06 Dec 2026, 02:47 PM IST · 31 comments · last 1 days_
+_06 Dec 2026, 04:27 PM IST · 32 comments · last 1 days_
 
 ## Overall mood
-About 20 comments show strong appreciation ("SIR AAPKE VIDEO ANALYSIS KE SIVA MUJHE KISI KA BHI VIDEO ANALYSIS PASAND NAHI AATA HAI"), though a few viewers expressed doubts about league unpredictability.
+Very positive! About 15 viewers praised your analysis ("SIR AAPKE VIDEO ANALYSIS KE SIVA MUJHE KISI KA BHI VIDEO ANALYSIS PASAND NAHI AATA HAI"), though a few expressed squad confusion.
 
 ## What viewers love
-- Detailed player analysis, great slide backgrounds, and accurate general predictions.
+- Your clear explaining style and player predictions.
+- The new slide background and clean visual layout.
 
 ## Complaints and problems
-- About 2 comments noted inconsistencies between negative player reviews and final team picks ("video me jis player ke baare me negative bolte ho, ussi player ko SL team me le lete ho").
-- Concerns about squad changes and unpredictable league outcomes ("Fixing league").
+- Inconsistency between players criticized and those picked in teams ("video me jis player ke baare me negative bolte ho, ussi player ko SL team me le lete ho").
+- Concerns about ILT20 unpredictability ("ILT 20 KE LIYE ANALYSIS KI KYA JARURAT").
+- Missing fantasy app team recommendations compared to last month.
 
 ## Requests and suggestions
-- About 2 comments asked to show team picks on fantasy apps (Note: Cannot be covered due to India's online gaming law, PROGA).
-- Add head-to-head match highlights.
-- Revert to older video thumbnail posters.
-- Mention match timing (day/night) and player venue records like "T. Seifert".
+1. Mention specific fantasy app team picks.
+2. Add Head-to-Head match highlights.
+3. State clearly whether matches are day or night games.
+4. Bring back older video poster styles.
+5. Cover venue records (e.g., "t. Seifert ke venue record").
+*(Note: Fantasy app and contest requests cannot be fulfilled due to PROGA laws).*
 
 ## Common questions
-- Asking why specific teams/players were missed or how to handle unpredictable leagues.
+- "Kis app pe khelna hai" and queries about specific platforms like Run Exchange 22.
+- Squad and lineup questions ("Phil salt or Luke wood aa gye squad me").
 
 ## Video-by-video notes
-- **ILT20 (MIE vs SW & ADKR vs GG):** High engagement on player stats, but viewers debated league unpredictability and requested clearer squad/venue updates.
+- **ILT20 matches:** Viewers noted squad updates and questioned player consistency.
 
 ## Top 5 things to do next
-1. Align player commentary with final team selections to maintain consistency.
-2. Revert to previous thumbnail poster styles based on direct feedback.
-3. Include head-to-head match stats in previews.
-4. Clearly state match timings (day vs. night) in videos.
-5. Address player venue records (e.g., T. Seifert) during analysis.
+1. Align your player analysis with your final team picks to avoid contradictions.
+2. Add Head-to-Head match history summaries into previews.
+3. Clearly mention match timings (day/night) in the video.
+4. Revert to your previous video poster style if requested by multiple fans.
+5. Politely remind viewers in videos that app/betting promotions cannot be discussed per online gaming laws (PROGA).
