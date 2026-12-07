@@ -1,48 +1,48 @@
 # Weekly viewer review
 
-_07 Dec 2026, 02:52 PM IST · 288 comments · last 7 days_
+_07 Dec 2026, 05:43 PM IST · 295 comments · last 7 days_
 
 ## Overall mood
-The overall mood remains supportive, with loyal viewers appreciating detailed cricket stats and slide visual improvements. However, underlying frustration persists regarding match losses, app legality confusion, and skepticism around ILT20 match outcomes.
+Viewers remain highly supportive of the detailed match stats and clear delivery, but frustration over financial losses, app legality confusion, and unpredictable ILT20 player rotations continues to grow.
 
 ## What viewers love
-- Weather and pitch reports ("Weather report dalte ho aap ye dekh ke bhut acha lagta ha").
-- Host's clear delivery, presentation, and slide visual updates ("Best slide background").
-- Reliable daily stats and overall video quality.
+- Host's clear presentation style and match analysis ("Bhai aapke समझाने ka tarika bahut achha hai").
+- Slide background upgrades and weather/pitch reports ("Weather report dalte ho aap ye dekh ke bhut acha lagta ha").
+- In-depth player form data and cricket insights.
 
 ## Complaints and problems
-- **Financial losses**: About 15 comments reported losses and requested winning advice ("jada loss ho gaya hai").
-- **Screenshot blocking**: About 3 comments complained about the host standing in front of key stats slides ("thora side me raho na").
-- **Confusing stats**: About 5 viewers noted that mixing overall career records with recent format stats creates confusion.
-- **League skepticism**: About 6 comments called ILT20 a "fixing league" due to unexpected player rotations.
-- **Outdated player news**: Minor complaints about missed squad updates (e.g., Yastika Bhatia returning to India).
+- **Financial losses**: About 14 comments expressed frustration over heavy losses and poor returns ("jada loss ho gaya hai").
+- **Screenshot blocking**: About 3 viewers complained that the host stands in front of key stats slides ("thoda side me raho na").
+- **League unpredictability**: About 9 comments dismissed ILT20 matches as rigged due to unpredictable batting orders and bowler changes ("International league ❌ Fixing league t20 ✅").
+- **Contradictory advice**: A few viewers noted instances where players dismissed in the analysis ended up performing well.
+- **Outdated player news**: Minor complaints about missed squad updates, such as tracking Yastika Bhatia's return to India.
 
 ## Requests and suggestions
-1. **1st vs 2nd Innings Data**: Include separate 1st and 2nd innings batting/bowling averages (about 5 comments).
-2. **Match Coverage**: Cover India A Women vs England A Women and upcoming Men's BBL matches (about 3 comments).
-3. **Impact Players**: Add post-toss impact player details (about 3 comments).
-4. **Visual Charts**: Reintroduce pie charts for pitch and head-to-head records.
-5. **Trump Picks**: Identify 1-2 high-risk, high-reward "Trump" players per video.
-6. **Paid Contest Teams**: Requests for final GL/SL demo teams on screen *(Note: Paid contest recommendations cannot be promoted under India's PROGA gaming law)*.
+1. **1st and 2nd Innings Data**: Add separate batting/bowling averages for 1st and 2nd innings (about 6 comments).
+2. **Match Coverage**: Cover India A Women vs England A Women and upcoming Men's BBL matches (about 4 comments).
+3. **Demo Teams**: Show a complete demo team or Grand/Small League suggestions on screen (about 4 comments) *(Note: Paid contest recommendations cannot be promoted under India's PROGA gaming law)*.
+4. **Trump Picks**: Highlight 1-2 high-risk, high-reward Trump players per video (about 3 comments).
+5. **Visual Charts**: Bring back pie charts for pitch and head-to-head records instead of dense numerical text.
+6. **Impact Players**: Highlight post-toss impact player roles clearly.
 
 ## Common questions
-- "Kis app pe khelna hai / kaun sa safe app hai?" (About 12 comments).
-- "Dream11 kab chalu hoga?" (About 10 comments).
-- "Withdrawal issue / account freeze to nahi hoga?" (About 4 comments).
+- "Kis app pe khelna hai / kaun sa safe app hai?" (About 18 comments).
+- "Dream11 kab chalu hoga?" (About 12 comments).
+- "Withdrawal issue / account freeze to nahi hoga?" (About 5 comments).
 
 ## Video-by-video notes
-- **ILT20 Matches**: High engagement, but frequent complaints about unpredictable lineups and match-fixing accusations ("Fixing league t20").
-- **WBBL Final & Knockouts**: Well-received overall, but viewers requested strict checks on national-duty player exits.
-- **SA vs BAN ODI**: Viewers urged the creator to keep recent form strictly ODI-specific ("recent form ODI ka hi rakho").
+- **ILT20 Matches**: Garnered high engagement but triggered widespread skepticism and "fixing league" accusations due to unpredictable lineups.
+- **SA vs BAN Series**: Viewers reiterated requests to keep recent form strictly format-specific (ODI stats only for ODIs).
+- **WBBL Knockouts & Final**: Praised for good overall predictions, though late player availability checks were requested.
 
 ## Top 5 things to do next
-1. **Step Aside for Screenshots**: Stand to the side during presentation so slide stats aren't blocked.
-2. **Strict Format-Wise Data**: Isolate ODI stats for ODI matches and T20 stats for T20 matches.
-3. **Add Innings Split Averages**: Display 1st vs 2nd innings player averages on screen.
-4. **App Disclaimer Pin**: Pin a comment stating the channel provides cricket analysis only and does not endorse real-money gaming apps.
-5. **Verify Squad Updates**: Double-check late squad departures/national duty news prior to recording.
+1. **Step Aside for Screenshots**: Stand clearly to the side during presentations so viewers can capture clean screenshots of stats slides.
+2. **Isolate Format Stats**: Ensure recent form data strictly matches the current format (e.g., ODI-only stats for ODI matches).
+3. **Add Innings Split Averages**: Introduce 1st and 2nd innings batting and bowling averages into player stats slides.
+4. **Pin App & Legal Disclaimer**: Pin a clear disclaimer comment stating the channel provides entertainment and analysis only and does not endorse real-money gaming apps.
+5. **Verify Squad Updates**: Cross-check late squad arrivals and national-duty departures before recording previews.
 
 ## What changed since the last weekly review
-- **Improved**: Visual slide presentation and background received direct praise this week.
-- **Repeated Complaints**: Blocking screenshot stats, confusion over mixing general vs recent stats, and fantasy app uncertainty remain unresolved.
-- **New Requests & Trends**: Strong demand for 1st vs 2nd innings averages, plus growing skepticism around ILT20 player rotations.
+- **Improved**: Slide backgrounds and visual presentation received stronger direct praise this week.
+- **Repeated Complaints**: Blocking screenshot stats, mixing format stats, and intense anxiety over fantasy app legality and account freezes remain consistent pain points.
+- **New Requests & Trends**: Surge in complaints labeling ILT20 as a "fixing league," alongside increased demand for on-screen demo teams and 1st/2nd innings data splits.
