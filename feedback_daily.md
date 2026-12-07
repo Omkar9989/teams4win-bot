@@ -1,37 +1,35 @@
 # Daily viewer review
 
-_06 Dec 2026, 04:27 PM IST · 32 comments · last 1 days_
+_07 Dec 2026, 02:47 PM IST · 47 comments · last 1 days_
 
 ## Overall mood
-Very positive! About 15 viewers praised your analysis ("SIR AAPKE VIDEO ANALYSIS KE SIVA MUJHE KISI KA BHI VIDEO ANALYSIS PASAND NAHI AATA HAI"), though a few expressed squad confusion.
+Overall mood is highly appreciative and positive across about 30 comments. Viewers love your detailed analysis, though a few expressed skepticism about T20 league outcomes.
 
 ## What viewers love
-- Your clear explaining style and player predictions.
-- The new slide background and clean visual layout.
+* **Clear explanations:** Viewers praise your teaching style ("आपके समझाने का तरीका बहुत अच्छा है").
+* **Accurate predictions:** Fans trust your stats ("Super prediction hai bhai ap ki").
 
 ## Complaints and problems
-- Inconsistency between players criticized and those picked in teams ("video me jis player ke baare me negative bolte ho, ussi player ko SL team me le lete ho").
-- Concerns about ILT20 unpredictability ("ILT 20 KE LIYE ANALYSIS KI KYA JARURAT").
-- Missing fantasy app team recommendations compared to last month.
+* **Broken links:** Viewers reported issues joining Telegram ("Teligram open nhi ho rha hai").
+* **League skepticism:** About 3 comments called ILT20 a "fixing league".
 
 ## Requests and suggestions
-1. Mention specific fantasy app team picks.
-2. Add Head-to-Head match highlights.
-3. State clearly whether matches are day or night games.
-4. Bring back older video poster styles.
-5. Cover venue records (e.g., "t. Seifert ke venue record").
-*(Note: Fantasy app and contest requests cannot be fulfilled due to PROGA laws).*
+1. **Demo teams:** Show sample XI graphics at the end ("बाद में टीम भी बना कर दिखा दिया करो").
+2. **Innings stats:** Add 1st vs 2nd innings averages ("first innings average aur 2nd innings average bhej diya karo").
+3. **Key players:** Highlight top 2 safe picks per match.
+4. **App/Loss Recovery requests:** Multiple asking "konse app pr khelna h" (Cannot be covered under India's PROGA law).
 
 ## Common questions
-- "Kis app pe khelna hai" and queries about specific platforms like Run Exchange 22.
-- Squad and lineup questions ("Phil salt or Luke wood aa gye squad me").
+* How to choose Captain/Vice-Captain (C/VC) to avoid losses?
+* Which match winner has higher odds?
 
 ## Video-by-video notes
-- **ILT20 matches:** Viewers noted squad updates and questioned player consistency.
+* **SA vs BAN 3rd ODI:** Highly engaged; generated most requests for demo teams and split-innings averages.
+* **DV vs DC (ILT20):** Good response to Gurbaz/Masood analysis, but triggered fixing complaints.
 
 ## Top 5 things to do next
-1. Align your player analysis with your final team picks to avoid contradictions.
-2. Add Head-to-Head match history summaries into previews.
-3. Clearly mention match timings (day/night) in the video.
-4. Revert to your previous video poster style if requested by multiple fans.
-5. Politely remind viewers in videos that app/betting promotions cannot be discussed per online gaming laws (PROGA).
+1. **Fix Telegram Link:** Update the broken link in your video descriptions.
+2. **Add Demo XI Graphics:** Include a sample XI segment near the end of videos.
+3. **Add Innings Stats:** Show 1st vs 2nd innings player averages in slides.
+4. **Highlight Key Picks:** Feature 2 top impact players clearly.
+5. **Add Gaming Legal Disclaimer:** Remind viewers the channel is strictly for analytical/educational purposes under PROGA.
