@@ -1,35 +1,35 @@
 # Daily viewer review
 
-_07 Dec 2026, 02:47 PM IST · 47 comments · last 1 days_
+_07 Dec 2026, 05:42 PM IST · 50 comments · last 1 days_
 
 ## Overall mood
-Overall mood is highly appreciative and positive across about 30 comments. Viewers love your detailed analysis, though a few expressed skepticism about T20 league outcomes.
+Appreciative and engaging, with fans praising your analysis ("Super prediction hai bhai") while sending birthday wishes.
 
 ## What viewers love
-* **Clear explanations:** Viewers praise your teaching style ("आपके समझाने का तरीका बहुत अच्छा है").
-* **Accurate predictions:** Fans trust your stats ("Super prediction hai bhai ap ki").
+Detailed player stats, match predictions, and your hard work despite poor health ("Baiak kharab ho gai fir bhi...").
 
 ## Complaints and problems
-* **Broken links:** Viewers reported issues joining Telegram ("Teligram open nhi ho rha hai").
-* **League skepticism:** About 3 comments called ILT20 a "fixing league".
+About 5 comments asked for betting/gaming app recommendations, and a few struggled with broken Telegram links. *(Note: App promotions and paid-contest content cannot be covered under India's online gaming law, PROGA).*
 
 ## Requests and suggestions
-1. **Demo teams:** Show sample XI graphics at the end ("बाद में टीम भी बना कर दिखा दिया करो").
-2. **Innings stats:** Add 1st vs 2nd innings averages ("first innings average aur 2nd innings average bhej diya karo").
-3. **Key players:** Highlight top 2 safe picks per match.
-4. **App/Loss Recovery requests:** Multiple asking "konse app pr khelna h" (Cannot be covered under India's PROGA law).
+1. Show demo teams and clear captain/vice-captain choices.
+2. Add first and second innings batting averages for players.
+3. Name top trump picks for grand leagues.
+4. Predict exact top-performer numbers ("confirm 50+").
 
 ## Common questions
-* How to choose Captain/Vice-Captain (C/VC) to avoid losses?
-* Which match winner has higher odds?
+- "Kon jitega?" (Match winner predictions)
+- "Bhai kaha team banaye?" (App recommendations)
+- "Teligram open nhi ho rha hai"
 
 ## Video-by-video notes
-* **SA vs BAN 3rd ODI:** Highly engaged; generated most requests for demo teams and split-innings averages.
-* **DV vs DC (ILT20):** Good response to Gurbaz/Masood analysis, but triggered fixing complaints.
+- **SA vs BAN 3rd ODI:** High engagement, praised for deep stats, but fans wanted demo team visuals and match winner highlighted early.
+- **IND vs WI:** Fans wished you a happy birthday.
+- **DV vs DC:** Frustration over CVC choices and accusations of match fixing.
 
 ## Top 5 things to do next
-1. **Fix Telegram Link:** Update the broken link in your video descriptions.
-2. **Add Demo XI Graphics:** Include a sample XI segment near the end of videos.
-3. **Add Innings Stats:** Show 1st vs 2nd innings player averages in slides.
-4. **Highlight Key Picks:** Feature 2 top impact players clearly.
-5. **Add Gaming Legal Disclaimer:** Remind viewers the channel is strictly for analytical/educational purposes under PROGA.
+1. Fix or update the Telegram channel link in descriptions.
+2. Add a visual demo team with clear CVC picks.
+3. Highlight the match winner prediction early in the video.
+4. Include 1st and 2nd innings player averages in stats segments.
+5. Remind viewers that contest apps and real-money gaming cannot be promoted due to Indian laws (PROGA).
