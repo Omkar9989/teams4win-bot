@@ -1,35 +1,35 @@
 # Daily viewer review
 
-_07 Dec 2026, 05:42 PM IST · 50 comments · last 1 days_
+_08 Dec 2026, 02:47 PM IST · 36 comments · last 1 days_
 
 ## Overall mood
-Appreciative and engaging, with fans praising your analysis ("Super prediction hai bhai") while sending birthday wishes.
+Viewers appreciate your accurate analysis and improved editing, though some are frustrated with match outcomes and editing overlaps hiding predictions.
 
 ## What viewers love
-Detailed player stats, match predictions, and your hard work despite poor health ("Baiak kharab ho gai fir bhi...").
+Praise for accurate predictions, production quality, and your dedication despite ill health ("Baiak kharab ho gai fir bhi...").
 
 ## Complaints and problems
-About 5 comments asked for betting/gaming app recommendations, and a few struggled with broken Telegram links. *(Note: App promotions and paid-contest content cannot be covered under India's online gaming law, PROGA).*
+Editing issues hiding screen text, and viewers feeling targeted about specific players ("Masood Gurbaz se personal dushmani hai kya").
 
 ## Requests and suggestions
-1. Show demo teams and clear captain/vice-captain choices.
-2. Add first and second innings batting averages for players.
-3. Name top trump picks for grand leagues.
-4. Predict exact top-performer numbers ("confirm 50+").
+1. Cover India vs England and AUS vs NZ/WI-W vs PAK-W matches.
+2. Add pitch boundary size details for spinners vs pacers.
+3. Requests for app/money platforms (cannot be covered under PROGA laws).
+4. Grand League (GL) trump picks.
 
 ## Common questions
-- "Kon jitega?" (Match winner predictions)
-- "Bhai kaha team banaye?" (App recommendations)
-- "Teligram open nhi ho rha hai"
+- Which platform to use?
+- Are these your actual playing teams?
+- Telegram link access issues.
 
 ## Video-by-video notes
-- **SA vs BAN 3rd ODI:** High engagement, praised for deep stats, but fans wanted demo team visuals and match winner highlighted early.
-- **IND vs WI:** Fans wished you a happy birthday.
-- **DV vs DC:** Frustration over CVC choices and accusations of match fixing.
+- **DC vs SW:** Viewers noted roasting of certain players and asked for pitch dimension specifics.
+- **MIE vs GG:** Complaints about editing overlapping predictions; requests for India-England match coverage.
+- **SA vs BAN:** Positive feedback on the analysis format and improved editing.
 
 ## Top 5 things to do next
-1. Fix or update the Telegram channel link in descriptions.
-2. Add a visual demo team with clear CVC picks.
-3. Highlight the match winner prediction early in the video.
-4. Include 1st and 2nd innings player averages in stats segments.
-5. Remind viewers that contest apps and real-money gaming cannot be promoted due to Indian laws (PROGA).
+1. Fix screen overlays so all predictions are fully visible.
+2. Add pitch boundary size and spin/pace breakdown for venues.
+3. Address Telegram link issues in comments or descriptions.
+4. Expand coverage to upcoming India vs England fixtures.
+5. Remind viewers that real-money gaming and contest apps are not promoted per legal guidelines (PROGA).
