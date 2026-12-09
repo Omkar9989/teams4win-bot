@@ -1,34 +1,37 @@
 # Daily viewer review
 
-_09 Dec 2026, 02:47 PM IST · 51 comments · last 1 days_
+_09 Dec 2026, 09:05 PM IST · 41 comments · last 1 days_
 
 ## Overall mood
-The audience mood is very positive and appreciative of timely uploads and visual graphics. However, viewers are asking for deeper tactical stats and layout updates.
+Viewers appreciate the detailed match analysis and predictions, though some express frustration over app availability and missing player stats. 
 
 ## What viewers love
-About 15 comments praised accurate predictions and high-quality visuals ("Awesome graphics bro", "Best stats and best analysis"). Viewers also appreciated early uploads for early-morning matches.
+About 15 comments praise the channel with phrases like "Nyc video analysis sir" and "Very nice prediction". Fans also appreciate the helpful game insights.
 
 ## Complaints and problems
-About 5 comments cited issues including missing career T20 stats ("Players ka carrier state Kaha hai ????"), including non-playing players in analysis, and annoying promotional broadcasts.
+Around 8 comments mention app bans, withdrawal worries, and commission inquiries (e.g., "Win 11 par to apka par month badhiya commission mil raha hai"). A few viewers complained about missing overall T20 player stats and annoying ad interruptions.
 
 ## Requests and suggestions
-- End videos with a full demo analysis team like before ("Pahale Jaise Video Mai Team Set Krdo").
-- Cover requested matches: Australia vs New Zealand Test ("aus nz vedio") and India-W vs SA-W Test.
-- Add Left/Right matchups against off-break bowlers.
-- Display potential substitute players alongside probable XIs.
-- Viewers requested Grand League (GL) team recommendations; note that paid-contest advice cannot be provided under India's Promotion and Regulation of Online Gaming Act (PROGA).
+1. Cover women's series (e.g., NZ-W vs BAN-W, India vs South Africa women).
+2. Include impact/substitute player lists and formulas ("Bhaiya ji impact substitute player Bata diya karo").
+3. Show Grand League (GL) team combinations ("भाई जी एक बार ग्रैंड लीग की टीम भी बनाकर दिखा दिया करो").
+4. Explain how to check player match-ups ("How to check player battle sir").
+5. Stick to giving one solid team per video.
+
+*(Note: Paid-contest/app-winning requests cannot be fulfilled under India's online gaming law (PROGA).*
 
 ## Common questions
-- How to check player-vs-player battles?
-- Is rain expected during the WI-W vs PAK-W match?
+- "Bhai fantacy to ban he fir bhi tum sab kese or kaha khelte ho?"
+- "Bro iss match me rain he kya?"
+- "Players ka carrier state kaha hai? Homework karo."
 
 ## Video-by-video notes
-- **WI-W vs PAK-W**: Appreciated early upload, but viewers asked for full career stats.
-- **DC vs SW**: Comments noted team roster inaccuracies (e.g., players selected who didn't play).
+- **SW vs ADKR (ILT20):** High engagement with specific tactical requests about spin-friendly wickets, player battles, and impact substitutes.
+- **WI-W vs PAK-W 1st T20I:** Prompted weather/rain concerns, complaints about missing career stats, and comments about app status.
 
 ## Top 5 things to do next
-1. Restore the end-of-video demo squad slide for visual analysis.
-2. Verify player selection news carefully before releasing final slides.
-3. Add overall career T20 stats alongside recent form.
-4. Include Left/Right vs bowling type matchup details.
-5. Record a preview for the upcoming AUS vs NZ Test match.
+1. Always include impact/substitute players in probable XIs.
+2. Add a quick tutorial on how to check player match-ups.
+3. Improve player research by showing overall T20 career stats.
+4. Expand coverage to include more women's cricket matches.
+5. Address app/legal status queries broadly while reminding viewers the channel focuses purely on cricket analysis and entertainment.
