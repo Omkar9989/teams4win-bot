@@ -177,5 +177,15 @@
   "time": "2026-12-08 13:48 UTC",
   "reason": "held by YouTube and failed the safety check",
   "video_id": "1i117t-Xniw"
+ },
+ {
+  "time": "2026-12-09 15:48 UTC",
+  "reason": "spam/gaming promotion",
+  "video_id": "j82WQlupIkU"
+ },
+ {
+  "time": "2026-12-09 15:48 UTC",
+  "reason": "real-money gaming promotion and platform mention",
+  "video_id": "j82WQlupIkU"
  }
 ]
