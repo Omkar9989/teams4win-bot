@@ -1,34 +1,34 @@
 # Daily viewer review
 
-_08 Dec 2026, 07:12 PM IST · 37 comments · last 1 days_
+_09 Dec 2026, 02:47 PM IST · 51 comments · last 1 days_
 
 ## Overall mood
-Viewers are highly appreciative and affectionate, flooding comments with praise for the analysis and graphics. A few expressed humor or frustration about player selections and match predictability.
+The audience mood is very positive and appreciative of timely uploads and visual graphics. However, viewers are asking for deeper tactical stats and layout updates.
 
 ## What viewers love
-- Detailed analysis, predictions, and awesome graphics.
-- Consistent upload timing (e.g. morning matches).
+About 15 comments praised accurate predictions and high-quality visuals ("Awesome graphics bro", "Best stats and best analysis"). Viewers also appreciated early uploads for early-morning matches.
 
 ## Complaints and problems
-- About 2 comments noted that editing overlaps hide parts of the prediction text ("आधी परेडिक्शन दिखाई नी देती").
-- Some viewers felt certain players are criticized too often ("roast karte ho", "personal dushmani").
+About 5 comments cited issues including missing career T20 stats ("Players ka carrier state Kaha hai ????"), including non-playing players in analysis, and annoying promotional broadcasts.
 
 ## Requests and suggestions
-1. Cover Aus vs NZ Tests and WI-W vs PAK-W matches.
-2. Add left/right-hand batter matchups, off-break utility, and ground/pitch size details for pacers vs spinners.
-3. Show a demo team at the end of videos ("डेमो टीम बना कर दिखा दिया करो").
-4. Requests about fantasy apps and winning money (Note: paid-contest and real-money gaming apps cannot be promoted due to India's online gaming law - PROGA).
+- End videos with a full demo analysis team like before ("Pahale Jaise Video Mai Team Set Krdo").
+- Cover requested matches: Australia vs New Zealand Test ("aus nz vedio") and India-W vs SA-W Test.
+- Add Left/Right matchups against off-break bowlers.
+- Display potential substitute players alongside probable XIs.
+- Viewers requested Grand League (GL) team recommendations; note that paid-contest advice cannot be provided under India's Promotion and Regulation of Online Gaming Act (PROGA).
 
 ## Common questions
-- How to join the Telegram channel, or why the link isn't opening ("telegram channel open nahi ho paa raha").
+- How to check player-vs-player battles?
+- Is rain expected during the WI-W vs PAK-W match?
 
 ## Video-by-video notes
-- **DC vs SW (ILT20):** Noted complaints about editing hiding stats, perceived fixing ("ILT me sab kuch fix hota hai"), and roasting specific players like Gurbaz.
-- **WI-W vs PAK-W:** Appreciated for early-morning match coverage.
+- **WI-W vs PAK-W**: Appreciated early upload, but viewers asked for full career stats.
+- **DC vs SW**: Comments noted team roster inaccuracies (e.g., players selected who didn't play).
 
 ## Top 5 things to do next
-1. Fix video editing overlays so prediction graphics are fully visible.
-2. Share a standard demo team at the end of match analysis.
-3. Include deep-dive stats on left-hand/right-hand matchups and boundary sizes.
-4. Pin or update a working Telegram link in video descriptions.
-5. Address player criticism gracefully to avoid viewers feeling certain players are unfairly targeted.
+1. Restore the end-of-video demo squad slide for visual analysis.
+2. Verify player selection news carefully before releasing final slides.
+3. Add overall career T20 stats alongside recent form.
+4. Include Left/Right vs bowling type matchup details.
+5. Record a preview for the upcoming AUS vs NZ Test match.
