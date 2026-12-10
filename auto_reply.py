@@ -693,11 +693,24 @@ def main():
             done.add(c["id"])
             save_state(done)
             return False
-        if c.get("held"):
-            approve_comment(yt, c["id"])  # make it visible first, then reply
-            stats["approved"] = stats.get("approved", 0) + 1
-            print("  -> APPROVED (was held for review)")
-        new_id = post_reply(yt, c["parent_id"], final)
+        try:
+            if c.get("held"):
+                approve_comment(yt, c["id"])  # make it visible first, then reply
+                stats["approved"] = stats.get("approved", 0) + 1
+                print("  -> APPROVED (was held for review)")
+            new_id = post_reply(yt, c["parent_id"], final)
+        except HttpError as e:
+            if "quotaExceeded" in str(e):
+                raise
+            # YouTube refused this one comment (deleted, replies turned off, or a glitch). Don't crash the run:
+            # try it once more next run, then give up on it so it can never block the bot.
+            fails = backlog.setdefault("post_failures", {})
+            fails[c["id"]] = fails.get(c["id"], 0) + 1
+            print(f"  -> YouTube refused this reply (try {fails[c['id']]}/2): {str(e)[:120]}")
+            if fails[c["id"]] >= 2:
+                done.add(c["id"])
+                save_state(done)
+            return False
         if new_id:
             bot_ids.add(new_id)
             BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
