@@ -1,38 +1,37 @@
 # Daily viewer review
 
-_10 Dec 2026, 10:51 PM IST · 90 comments · last 1 days_
+_11 Dec 2026, 02:47 PM IST · 54 comments · last 1 days_
 
 ## Overall mood
-Positive and appreciative, with viewers praising the detailed match analysis and offering strong support.
+Audience sentiment is overwhelmingly affectionate and loyal, with strong appreciation for the channel's daily consistency, though several viewers miss ready-made team picks.
 
 ## What viewers love
-- Detailed player stats and head-to-head records.
-- Weather and pitch reports.
-- Helpful match predictions and consistent daily uploads.
+- Daily dedication and covering every series ("har match ka video aata hai", about 25 praising comments).
+- High-quality, trustworthy match analysis.
 
 ## Complaints and problems
-- About 15 comments mentioned the suspension of fantasy apps (*"dream 11 toh band pada h"*). (Note: Paid contest or gaming content cannot be covered under India's PROGA laws).
-- A few noted incorrect opening batter predictions in women's matches.
+- An inaccurate weather report flagged in the BBL preview regarding a regional cyclone.
+- Confusion and disappointment over why the host stopped sharing direct fantasy teams.
+- Frustration with ILT20 unpredictability.
 
 ## Requests and suggestions
-- Share direct match winner predictions earlier in the video.
-- Include impact player details after lineups are out.
-- Cover WI-W vs PAK-W matches.
-- Provide full T20 and international player stats.
-- Detail specific over breakdowns (powerplay, middle, death).
+- **Upcoming BBL match previews** (most requested).
+- **Impact Player updates** following lineup announcements.
+- **Detailed venue and head-to-head (H2H) stats** for individual players.
+- **Direct GL/1st-rank team lineups** (*Note: Cannot be fulfilled under Indian online gaming regulations/PROGA*).
 
 ## Common questions
-- When will fantasy apps restart?
-- How to check player battles and stats on apps/websites?
-- How to join the Telegram channel?
+- Why did you stop playing on fantasy apps ("Bhai aapne khelna kyu ban kardi...")?
+- How do we join the official Telegram channel?
 
 ## Video-by-video notes
-- **NZ-W vs BAN-W 1st T20I:** Viewers discussed rain disruption ruining fantasy plans and corrected opening batter details.
-- **SA vs BAN 1st T20I:** Highly praised for great predictions and detailed player analysis.
+- **DC vs GG (ILT20):** Most comments asked why you stopped sharing teams and requested Impact Player analysis.
+- **REN vs SCO (BBL):** A viewer pointed out cyclone weather impacting match conditions.
+- **WI-W vs PAK-W:** High viewer gratitude for giving proper coverage to women's cricket.
 
 ## Top 5 things to do next
-1. State direct match winner predictions clearly near the start of videos.
-2. Update impact player selections immediately after lineups drop.
-3. Add breakdown details for powerplay, middle, and death overs.
-4. Provide a pinned comment or description link for the Telegram channel.
-5. Double-check playing XIs and opening batters for women's cricket matches.
+1. Post a pinned comment or short disclaimer clarifying that direct contest teams cannot be given under PROGA guidelines.
+2. Publish early previews for upcoming BBL fixtures.
+3. Add a dedicated slide for probable Impact Players.
+4. Include venue and H2H records for key players.
+5. Add a clear, pinned link to your official Telegram channel.
