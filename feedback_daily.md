@@ -1,37 +1,35 @@
 # Daily viewer review
 
-_11 Dec 2026, 02:47 PM IST · 54 comments · last 1 days_
+_12 Dec 2026, 12:14 AM IST · 62 comments · last 1 days_
 
 ## Overall mood
-Audience sentiment is overwhelmingly affectionate and loyal, with strong appreciation for the channel's daily consistency, though several viewers miss ready-made team picks.
+Viewers are enthusiastic and supportive about the upcoming BBL season. The overall sentiment is highly positive, with many praising the channel's hard work.
 
 ## What viewers love
-- Daily dedication and covering every series ("har match ka video aata hai", about 25 praising comments).
-- High-quality, trustworthy match analysis.
+Viewers appreciate the clear data presentation, with one noting "clene stats kise ka video par Nehi hai". About 15 comments expressed strong affection ("love you bhaiya ji", "full support").
 
 ## Complaints and problems
-- An inaccurate weather report flagged in the BBL preview regarding a regional cyclone.
-- Confusion and disappointment over why the host stopped sharing direct fantasy teams.
-- Frustration with ILT20 unpredictability.
+A viewer expressed frustration over missing overall T20 and bowling stats ("bowlers ki states dala karo"). Another pointed out an inaccurate weather update regarding a cyclone.
 
 ## Requests and suggestions
-- **Upcoming BBL match previews** (most requested).
-- **Impact Player updates** following lineup announcements.
-- **Detailed venue and head-to-head (H2H) stats** for individual players.
-- **Direct GL/1st-rank team lineups** (*Note: Cannot be fulfilled under Indian online gaming regulations/PROGA*).
+- Cover all BBL matches without skipping ("ek match bhe skip Nehi karna").
+- Cover the U19 Women's Asia Cup.
+- Add a "demo team" graphic at the end of videos ("Last me demo team bana diya karo").
+- Add a "Hero or Zero" player option.
+- Viewers requested rank 1/small-league teams; however, paid-contest content cannot be covered under India's Promotion of Online Gaming Act (PROGA).
 
 ## Common questions
-- Why did you stop playing on fantasy apps ("Bhai aapne khelna kyu ban kardi...")?
-- How do we join the official Telegram channel?
+- Match start timing updates (e.g., delayed to 3:20 PM IST).
+- Whether BBL has an Impact Player rule ("Impact players system toh nhi hai?").
+- How many matches are in the series.
 
 ## Video-by-video notes
-- **DC vs GG (ILT20):** Most comments asked why you stopped sharing teams and requested Impact Player analysis.
-- **REN vs SCO (BBL):** A viewer pointed out cyclone weather impacting match conditions.
-- **WI-W vs PAK-W:** High viewer gratitude for giving proper coverage to women's cricket.
+- **REN vs SCO (BBL):** High engagement; viewers asked about match timings, weather updates, and rules.
+- **SW vs MIE:** Lots of love from fans, alongside requests for demo teams and Asia Cup coverage.
 
 ## Top 5 things to do next
-1. Post a pinned comment or short disclaimer clarifying that direct contest teams cannot be given under PROGA guidelines.
-2. Publish early previews for upcoming BBL fixtures.
-3. Add a dedicated slide for probable Impact Players.
-4. Include venue and H2H records for key players.
-5. Add a clear, pinned link to your official Telegram channel.
+1. Display updated match timings clearly on-screen.
+2. Include overall T20 career and bowling statistics for all key players.
+3. Add a structural "demo team" summary slide at the end of each video.
+4. Commit to full coverage of the BBL tournament.
+5. Clarify specific BBL tournament rules (like Impact Player policy) in the next preview.
