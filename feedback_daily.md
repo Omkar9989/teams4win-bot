@@ -1,35 +1,35 @@
 # Daily viewer review
 
-_12 Dec 2026, 02:47 PM IST · 83 comments · last 1 days_
+_12 Dec 2026, 10:55 PM IST · 73 comments · last 1 days_
 
 ## Overall mood
-Very positive and supportive, with about 25 comments expressing affection and appreciation for your hard work ("love you bhaiya ji").
+Viewers are highly appreciative, thanking the creator for accurate predictions and clean sweeps while sharing affectionate support.
 
 ## What viewers love
-Viewers appreciate accurate predictions ("Kl MIE bhi hara di") and praise your presentation for having the cleanest stats on YouTube.
+- Accurate match analysis leading to successful results ("oneside clean sweep kiya")
+- Detailed and engaging explanation style ("Best explanation in match prediction analysis")
 
 ## Complaints and problems
-- Confusion regarding delayed BBL match timings across different platforms.
-- One viewer was frustrated over missing overall T20 career bowling stats.
+- Difficulty finding the Telegram link ("Apka telegram nhi mila mujhe")
+- Confusion regarding match timings and line-up release delays ("line up 15 minutes pehle de raha hai")
 
 ## Requests and suggestions
-- **Matches/Leagues:** Full BBL coverage without skipping matches, India vs Sri Lanka, and U19 Women's Asia Cup.
-- **Content depth:** Expected bowler over-allocations ("Kon kitna over ko dalega") and head-to-head player battles.
-- **Segments:** "Hero or Zero" differential picks and end-of-video demo teams.
-- *Note:* About 5 viewers requested GL/SL contest teams and app links; these cannot be covered under India's online gaming law (PROGA).
+- Women's cricket coverage (about 2 comments asking for Pakistan Women vs West Indies Women videos: *"Wi w vs Pak W t20i video please"*)
+- Detailed bowling analysis including over distributions ("Bollar kaon kaha karega y bhi batay")
+- Player battle stats for better team building ("players battles 2 teams pure players ke batao")
+- Mini GL (Grand League) team suggestions (*Note: Paid-contest content cannot be covered under India's online gaming law PROGA*)
 
 ## Common questions
-- What is the exact BBL start time (IST)?
-- Does the BBL have an Impact Player system?
-- How many matches are in the current series?
+- Queries about app recommendations, referral links, and recent Dream11 updates
+- Questions regarding match start times and time zone discrepancies
 
 ## Video-by-video notes
-- **REN vs SCO (BBL):** Generated the most queries regarding timing delays, rules, and bowler role clarity.
-- **SW vs MIE / ADKR vs DV (ILT20):** Received praise for accurate predictions and repeat requests for demo teams.
+- **IND vs SL 1st ODI**: Praised for accurate predictions and clean sweep success.
+- **REN vs SCO (BBL)**: Discussion on match timings, bowling over breakdowns, and player performance doubts.
 
 ## Top 5 things to do next
-1. Pin a comment verifying confirmed BBL match start times.
-2. Add a quick graphic showing expected powerplay and death bowlers.
-3. Clarify BBL tournament rules briefly (e.g., no Impact Player rule).
-4. Include top 2–3 batter vs. bowler head-to-head matchups.
-5. Schedule a preview for the upcoming India vs Sri Lanka match.
+1. Pin the Telegram channel link clearly in the comments and video descriptions.
+2. Include specific bowler over-distribution and player matchup stats in future previews.
+3. Address match timing confusions clearly at the start of videos.
+4. Expand coverage to include more women's international matches (e.g., Pakistan Women vs West Indies Women).
+5. Explicitly remind viewers that all content is strictly for entertainment and educational analysis only.
