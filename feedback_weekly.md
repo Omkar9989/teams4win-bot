@@ -1,47 +1,47 @@
 # Weekly viewer review
 
-_14 Dec 2026, 02:52 PM IST · 394 comments · last 7 days_
+_14 Dec 2026, 11:32 PM IST · 409 comments · last 7 days_
+
+# Weekly viewer review
 
 ## Overall mood
-Viewers remain highly appreciative of the detailed analysis and the host's consistent effort, though there is growing anxiety regarding fantasy app availability and persistent accusations of "fixing" in the ILT20 league.
+Viewers deeply appreciate the daily upload frequency and clear data presentation ("Best explanation in match prediction analysis"), though frustration over fantasy app downtime and accusations of league rigging persist.
 
 ## What viewers love
-- **Detailed Stats**: High praise for the depth of data and clear presentation style ("Best explanation in match prediction analysis").
-- **Host Dedication**: Viewers frequently express gratitude for the daily upload frequency and the host's hard work ("You never get tired of helping us").
-- **Visuals**: Recent improvements in slide editing and background quality have been noticed and appreciated.
+- **Detailed Stats**: Praise for clean match data, pitch reports, and deep analysis.
+- **Host Dedication**: High gratitude for consistent hard work and daily video coverage ("u never get tired of helping us").
 
 ## Complaints and problems
-- **Fantasy App Confusion**: High anxiety regarding where to play, with many users reporting withdrawal issues or app closures ("Dream11 kab chalu hoga?", "Withdrawal pending hai").
-- **League Skepticism**: Frequent claims that ILT20 matches are rigged/fixed, leading to user frustration over financial losses ("Fixing match he bhai mera paisa barbad ho gaya").
-- **Visual Blocking**: Some viewers still struggle to see stats due to the host's positioning or fast-moving slides.
-- **Telegram Access**: Multiple users report being unable to find or join the Telegram channel.
+- **Fantasy App Confusion**: Continued anxiety regarding app closures and pending withdrawals ("Withdrawal pending hai", "Dream11 kab chalu hoga?").
+- **League Skepticism**: Frequent complaints that ILT20 matches are rigged ("Ilt me Sab kuch fix hota hai").
+- **Missing Elements**: Some users miss the old video format of building a sample team on screen.
 
 ## Requests and suggestions
-1. **Demo Teams**: Strong, repeated demand for a "demo team" or Grand League (GL) team suggestion at the end of videos (about 12 comments). *(Note: As per India's PROGA law, we cannot provide or promote paid-contest/fantasy team recommendations).*
-2. **Impact Player Roles**: Frequent requests to clarify Impact Player roles and substitutes after the toss.
-3. **Specific Match Coverage**: Requests to cover upcoming series like Australia vs. New Zealand Tests and U19 Women's Asia Cup.
-4. **Technical Data**: Requests for more granular details like player battles, left-arm/right-arm bowling matchups, and specific powerplay/death-over bowling assignments.
-5. **Format-Specific Stats**: Continued requests for overall T20 stats vs. International T20 stats to be clearly distinguished.
+1. **Demo Teams**: Repeated requests to show a sample team combination at the end of videos (about 12 comments). *(Note: As per India's PROGA law, fantasy team recommendations cannot be provided).*
+2. **Match Coverage**: Requests to cover more series like Australia vs. New Zealand Tests, U19 Women's Asia Cup, and India vs. South Africa Women.
+3. **Over-by-Over Details**: Asking for specific over predictions (Powerplay, middle, and death overs run/wicket projections).
+4. **Impact Player & Substitutes**: Clear breakdowns of impact player roles and substitutions after the toss.
+5. **Detailed Matchups**: Requests for player battles, left/right-arm bowling matchups, and overall T20 vs. International stats.
 
 ## Common questions
-- "Dream11 kab chalu hoga / kaun sa app safe hai?" (About 20+ comments).
+- "Dream11 kab chalu hoga / kaun sa app safe hai?"
 - "Telegram channel link nahi mil raha hai."
-- "Match kaun jitega?" (Predicting the winner).
+- "Match kaun jitega?"
 
 ## Video-by-video notes
-- **ILT20 Matches**: These videos generate the most "fixing" accusations and frustration regarding unpredictable lineups.
-- **BBL Opener**: High engagement; viewers appreciated the breaking news regarding the 40-minute delay.
-- **Women’s Cricket (WI-W vs PAK-W / NZ-W vs BAN-W)**: Viewers are actively requesting more in-depth analysis for these series.
+- **BBL Matches**: High positive engagement; viewers appreciated the breaking news updates regarding match timing changes.
+- **ILT20 Matches**: Generates high viewer frustration due to unpredictable lineups and "fixing" allegations.
+- **Women’s Series (NZ-W vs BAN-W / WI-W vs PAK-W)**: Strong demand for deeper analysis and consistent coverage of these matches.
 
 ## Top 5 things to do next
-1. **Pin Legal/App Disclaimer**: Pin a comment clarifying that the channel is for analysis/entertainment only and does not endorse any specific real-money gaming apps.
-2. **Clarify Telegram Link**: Ensure the Telegram link is updated and easily accessible in the video description.
-3. **Address "Demo Team" Requests**: Politely explain in the video that you cannot provide fantasy team recommendations due to legal guidelines (PROGA).
-4. **Optimize Slide Layout**: Ensure key stats are not covered by the host's video feed and remain on screen long enough for screenshots.
-5. **Standardize Stats**: Clearly label "Overall T20" vs "International T20" stats to satisfy technical viewers.
+1. **Pin Legal Disclaimer**: Pin a comment stating the channel is strictly for entertainment and cricket analysis, and does not promote real-money gaming apps.
+2. **Update Telegram Link**: Check and re-share a working Telegram link in video descriptions.
+3. **Address Demo Team Requests**: Politely inform viewers via video that fantasy team suggestions are restricted under Indian law (PROGA).
+4. **Expand Over Predictions**: Add basic over-by-over run estimates (Powerplay/Death overs) to match previews.
+5. **Clarify Impact Roles**: Briefly explain impact substitute rules and potential subs after the toss.
 
 ## What changed since the last weekly review
-- **Improved**: Editing quality and slide backgrounds are receiving more positive feedback.
-- **Worsened**: Frustration regarding fantasy app withdrawals has escalated significantly.
-- **New Trends**: The demand for "Demo Teams" has become much more vocal this week.
-- **Repeated**: The "fixing" narrative around ILT20 remains a dominant, recurring theme.
+- **Improved**: Viewer recognition of breaking news updates (like BBL timing changes) has increased.
+- **Worsened**: Frustration regarding fantasy app status and fund withdrawals continues to rise.
+- **New Requests**: Viewers are now actively asking for specific over-by-over run projections.
+- **Repeated**: Complaints about ILT20 "fixing" and demands for sample teams remain steady.
