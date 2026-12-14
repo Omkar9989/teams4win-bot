@@ -1,32 +1,36 @@
 # Daily viewer review
 
-_14 Dec 2026, 02:47 PM IST · 28 comments · last 1 days_
+_14 Dec 2026, 11:30 PM IST · 51 comments · last 1 days_
 
 ## Overall mood
-The overall mood is very positive, with about 20 comments expressing strong support, love ("love you bhaiya ji"), and appreciation for your cricket analysis.
+Appreciative and engaging, with fans praising your analysis style ("samjhane ka Tarika bahut achcha lagta hai") and sharing success stories.
 
 ## What viewers love
-Viewers appreciate your comprehensive match data coverage ("all matches data in a day") and friendly presentation style ("Aapke video sabse achcha hai").
+- Clear match explanations and presentation style.
+- Accurate predictions helping fans rank high ("Bhai apke prediction se no 1 rank pe aya tha").
+- Regular match coverage.
 
 ## Complaints and problems
-About 2 comments mentioned frustration over match outcomes and perceived fixing affecting results ("mera paisa barbad ho gaya"). Note: Paid contest or team-sharing requests cannot be covered under India's online gaming law (PROGA).
+- Missing elements like your signature cap or previous video setups/backgrounds.
+- Not mentioning trump cards.
 
 ## Requests and suggestions
-1. Mention predicted match winners earlier in the video ("pehle Bata din Kaun team jitne ka chance hai").
-2. Provide a single final team at the end ("ak team bana diya karo last me").
-3. Bring back your heavier beard style ("Bhai beard thodi aur heavy karo").
-4. Requests to send teams via WhatsApp channel.
+1. Cover missing matches like "AUS-W vs SL-W".
+2. Include score predictions for powerplays and overs (e.g., 6, 10, 20 overs).
+3. Provide 2nd innings team analysis.
+4. Show final team combinations.
+*(Note: App/betting and contest requests cannot be fulfilled under PROGA laws).*
 
 ## Common questions
-Viewers frequently ask: "Match kon win hoga" (Who will win the match?).
+- "Konsa app" (Which app to use?)
+- Where is your cap?
 
 ## Video-by-video notes
-* **DV vs GG (ILT20 29th):** Noted frustration regarding match results ("Fixing match he") and requests for a single final team.
-* **SA vs BAN 3rd T20I:** Cricket discussion including player observation ("Mustafizur fast spinner hai").
+- **ADKR vs DC & HEA vs SIX:** Viewers noticed your missing cap and requested specific over-by-over run predictions and 2nd innings updates.
 
 ## Top 5 things to do next
-1. State the predicted match winner earlier in your videos.
-2. Provide a clear concluding team or summary recommendation at the end.
-3. Address the WhatsApp channel query in your video or description.
-4. Keep focusing on pure cricket analysis and entertainment, ignoring match-fixing complaints.
-5. Consider viewer style feedback on your beard styling for fun engagement.
+1. Wear your signature cap in upcoming videos.
+2. Add powerplay and score milestones (6, 10, 20 overs) to previews.
+3. Clearly highlight trump card picks.
+4. Mention upcoming series like AUS-W vs SL-W.
+5. Remind viewers that real-money gaming/betting apps cannot be promoted or discussed per regulations.
