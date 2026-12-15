@@ -1,36 +1,37 @@
 # Daily viewer review
 
-_14 Dec 2026, 11:30 PM IST · 51 comments · last 1 days_
+_15 Dec 2026, 02:47 PM IST · 84 comments · last 1 days_
 
 ## Overall mood
-Appreciative and engaging, with fans praising your analysis style ("samjhane ka Tarika bahut achcha lagta hai") and sharing success stories.
+Viewers are highly appreciative of the detailed stats and match previews, expressing strong loyalty and affection toward the creator. 
 
 ## What viewers love
-- Clear match explanations and presentation style.
-- Accurate predictions helping fans rank high ("Bhai apke prediction se no 1 rank pe aya tha").
-- Regular match coverage.
+- Inclusion of last-season statistics and clear match analysis.
+- The creator's hard work, simple explanation style, and presentation.
 
 ## Complaints and problems
-- Missing elements like your signature cap or previous video setups/backgrounds.
-- Not mentioning trump cards.
+- Low audio volume in some videos ("Awqz nhi h").
+- Missing elements like caps or background player pictures compared to older videos.
+- Technical issues with Telegram links and unblocking requests.
 
 ## Requests and suggestions
-1. Cover missing matches like "AUS-W vs SL-W".
-2. Include score predictions for powerplays and overs (e.g., 6, 10, 20 overs).
-3. Provide 2nd innings team analysis.
-4. Show final team combinations.
-*(Note: App/betting and contest requests cannot be fulfilled under PROGA laws).*
+- Requests for second-innings teams, Powerplay and over-wise run score predictions (e.g., 6, 10, 20 overs).
+- Specific match video requests like SL-W vs AUS-W ODIs.
+- Inquiries about apps to play on and team combination advice (Note: Paid-contest or betting app content cannot be covered under India's PROGA laws).
 
 ## Common questions
-- "Konsa app" (Which app to use?)
-- Where is your cap?
+- "Telegram Chanel link please?"
+- "Dream 11 ka hal kya he come back hoga ki nehi?"
+- "Konsa app me playing 11 banae?"
 
 ## Video-by-video notes
-- **ADKR vs DC & HEA vs SIX:** Viewers noticed your missing cap and requested specific over-by-over run predictions and 2nd innings updates.
+- **HEA vs SIX:** Appreciated last-season stats, but noted low audio and missing caps.
+- **NZ-W vs BAN-W:** Viewers asked for over-wise run score predictions.
+- **ADKR vs DC:** Fans reported hitting #1 rank using predictions, but requested second-innings teams.
 
 ## Top 5 things to do next
-1. Wear your signature cap in upcoming videos.
-2. Add powerplay and score milestones (6, 10, 20 overs) to previews.
-3. Clearly highlight trump card picks.
-4. Mention upcoming series like AUS-W vs SL-W.
-5. Remind viewers that real-money gaming/betting apps cannot be promoted or discussed per regulations.
+1. Check microphone levels and boost audio volume in editing.
+2. Share updated and working Telegram links in the description.
+3. Include Powerplay and over-wise run score estimates in previews.
+4. Cover requested series like the women's ODIs promptly.
+5. Bring back signature elements like caps or background player posters that old viewers miss.
