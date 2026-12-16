@@ -1,35 +1,40 @@
 # Daily viewer review
 
-_16 Dec 2026, 03:44 AM IST · 105 comments · last 1 days_
+_16 Dec 2026, 02:47 PM IST · 114 comments · last 1 days_
 
 ## Overall mood
-Highly supportive and affectionate (about 45 comments sharing love and blessings), though viewers are increasingly confused about fantasy platforms following regulatory changes.
+Viewers are highly supportive and appreciative of the channel's analysis, with many long-term fans expressing deep personal loyalty.
 
 ## What viewers love
-Viewers appreciate your dedication and clear analysis (*"aapke effort ko dekhkr maja aa jata hai"*). Including last season’s tournament stats was widely praised.
+- Detailed player stats and analysis.
+- The creator's engaging delivery style ("*aapke batane ka Andaaz bahut achcha hai*").
+- Hard work put into match previews.
 
 ## Complaints and problems
-- One viewer criticized using T20 stats in an ODI preview: *"ODI ka state kaha hai... T-20 ka state se ODi"*.
-- Minor comments regarding prediction losses and sounding tired (*"khana kha kar video banao"*).
+- About 5 comments complained about missed screenshots due to text overlays on videos.
+- A few noted incorrect stats or mixing up T20/ODI data.
+- Some mentioned wrong predictions (e.g. Rohit Sharma scoring a century after being called out).
+- Viewers frequently ask where/which app to play on ("*Khelna knha h bhai*"), which cannot be addressed due to India's online gaming law (PROGA).
 
 ## Requests and suggestions
-1. **Standardized player stats (about 4 comments):** Show Recent form, H2H, Ground record, and vs Team stats for each player.
-2. **Milestones:** Include 50s and 100s in batting cards.
-3. **Earlier uploads:** Faster previews for upcoming matches.
-4. **App and contest (GL/SL) picks:** Frequently asked for, but cannot be promoted under India's online gaming law (PROGA).
+- Detailed player records covering recent form, head-to-head, ground stats, and matchup records.
+- Including milestone counts (centuries/half-centuries) in stats.
+- Earlier video upload timings.
+- More coverage of ongoing series like IND vs SL, BBL, and women's ODIs.
 
 ## Common questions
-- Which platforms are safe to play on?
-- Expected opening combinations (e.g., WI-W and IND-W)?
-- Match winner predictions.
+- "Match kis app par khelna hai?"
+- "Aaj kon jeetega?"
+- "Video kab aayegi?"
 
 ## Video-by-video notes
-- **WI-W vs PAK-W 1st ODI:** Ensure stat formats match the match type (avoid T20 data in ODI previews).
-- **HEA vs SIX:** Positive response for adding previous season's BBL numbers.
+- **IND vs SL 2nd ODI**: Viewers debated team tactics and pointed out incorrect player predictions (e.g. Rohit Sharma's century).
+- **WI-W vs PAK-W 1st ODI**: A few users noted data mix-ups between T20 and ODI stats.
+- **BBL matches**: Fans asked for more consistent daily coverage and inquired about missing giveaways.
 
 ## Top 5 things to do next
-1. Verify stats strictly match the match format (ODI vs T20).
-2. Implement the 4-point player breakdown (Recent, H2H, Ground, Opponent).
-3. Add 50s and 100s columns to batsman stats.
-4. Prioritize earlier video uploads.
-5. Add a pinned note clarifying the channel is strictly for entertainment/analysis under PROGA guidelines.
+1. Remove on-screen text overlays that block clean screenshots.
+2. Structure player stats to explicitly show recent form, H2H, and ground records.
+3. Double-check format-specific data (T20 vs ODI) before recording.
+4. Upload preview videos earlier to satisfy waiting fans.
+5. Add century and half-century counts to player stat breakdowns.
