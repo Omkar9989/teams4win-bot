@@ -1,37 +1,31 @@
 # Daily viewer review
 
-_16 Dec 2026, 07:16 PM IST · 111 comments · last 1 days_
+_17 Dec 2026, 02:26 PM IST · 57 comments · last 1 days_
 
 ## Overall mood
-Viewers are highly supportive and appreciative of the analysis style, though a few expressed frustration over incorrect player predictions and mismatched stats.
+Viewers appreciate the detailed cricket analysis and advice, though many expressed health concerns for the host and technical issues with recent videos. 
 
 ## What viewers love
-* Engaging presentation style ("aapke batane ka Andaaz bahut achcha hai")
-* Hard work and regular video uploads
-* Helpful match previews and cricket insights
+Fans praise the channel's helpful insights, with some noting successful wins ("Thnk u ❤ kykoi aaj jeeta mai aapki video dekh kar"). Supporters remain loyal regardless of match outcomes.
 
 ## Complaints and problems
-* Incorrect player performance predictions (e.g. "rohit run nahi banayega bola tha. per century thonk diya")
-* Data accuracy issues like mixing up T20 and ODI stats ("T-20 ka state se ODi... Audiance ko bewkuf mat banao")
-* On-screen text blocking screenshots ("video me likh kr ata hai ise remove kar diya kariye")
+About 10 comments complained about a faulty camera angle making videos sideways ("भाई वीडियो कैसे बनाएं हो टेढ़ा है"). Others noted the creator looked unwell and advised taking medicine. Viewers also reported blocking issues with stats screens being hidden and requested the old Telegram link.
 
 ## Requests and suggestions
-* Detailed player stats: recent form, head-to-head, and ground records ("One play ka record video me bolo sir")
-* Requests for specific app recommendations and contest-winning teams (Note: Paid-contest and app promotion content cannot be covered under India's online gaming law - PROGA)
-* Clear mention of centuries and half-centuries in stats
+- Requests for South Africa vs England and Australia vs New Zealand Test match videos.
+- More BBL and women's domestic 50-over match coverage.
+- Explicit match-winner predictions.
 
 ## Common questions
-* "Khelna knha h bhai?" / "Kon sa app sahi hai khelne ke liye?"
-* "Venue same hai?"
-* "Bhai, ye league mein fixing hota hai kya?"
+Viewers asked about BBL player roles, match fixing suspicions, and betting legality. Note: Real-money gaming and betting apps cannot be discussed or recommended due to Indian law (PROGA).
 
 ## Video-by-video notes
-* **WI-W vs PAK-W 1st ODI**: Highlighted for mismatched T20 stats used in an ODI preview.
-* **IND vs SL 2nd ODI**: Triggered debates on player form, with some fans pointing out incorrect prediction calls on Rohit Sharma.
+*HUR vs HEA BBL Match:* Dominated by technical complaints about the tilted camera angle and well-wishes for the host's health.
+*GG vs ADKR Qualifier 1:* Viewers noted strategy tips on prioritizing batsmen over bowlers due to high BBL scores.
 
 ## Top 5 things to do next
-1. Double-check format-specific stats (ensure ODI stats are used for ODI matches, not T20s).
-2. Remove heavy on-screen text overlays to allow clean viewer screenshots.
-3. Include structured player records (recent form, head-to-head, ground stats) in previews.
-4. Issue a verbal reminder that fantasy/gaming apps and paid-contest advice are restricted under Indian law (PROGA).
-5. Address common venue and app queries directly in the video intro.
+1. Fix the camera orientation and recording setup immediately.
+2. Rest and recover, acknowledging viewer health concerns in the next video.
+3. Reposition yourself during screen shares so stats are fully visible.
+4. Reshare the working Telegram link in the description or comments.
+5. Cover requested international Test matches and women's domestic fixtures.
