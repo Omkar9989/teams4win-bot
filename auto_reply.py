@@ -741,6 +741,28 @@ def remember_fan(fans, comment, reply):
         fans["recent_q"] = (fans.get("recent_q", []) + [questions[-1][:120]])[-12:]
 
 
+EMOJI_TAIL = re.compile(r"[\s\u200d\ufe0f\U0001F000-\U0001FAFF\u2600-\u27BF\u2B50\u2764]+$")
+
+
+def humanize(text, cid):
+    """Small clean-ups that make replies read less like AI: no stacked emoji endings like '❤️😊',
+    and sometimes no emoji at all when the reply already has words."""
+    import hashlib
+    text = text.strip().strip('"').strip()
+    tail = EMOJI_TAIL.search(text)
+    if not tail:
+        return text
+    body, emojis = text[:tail.start()].rstrip(), tail.group().strip()
+    if not body:
+        return text  # an emoji-only reply stays as it is
+    singles = [ch for ch in emojis if ch not in "\u200d\ufe0f "]
+    roll = int(hashlib.sha1(cid.encode()).hexdigest(), 16) % 10
+    if roll < 3:  # ~30%: no emoji at all
+        return body.rstrip(".! ") if roll == 0 else body
+    first = singles[0] + ("\ufe0f" if singles[0] == "\u2764" else "")
+    return f"{body} {first}"
+
+
 VIDEO_INFO = {}  # video id -> (title, published) for this run
 RECENT_REPLIES = []  # replies posted this run, so wording keeps changing
 
@@ -906,7 +928,7 @@ def main():
             print(f"  -> would reply: {draft}")
             return False
 
-        final = ask(c, draft) if args.review else draft
+        final = ask(c, draft) if args.review else humanize(draft, c["id"])
         if not final:
             stats["skipped"] += 1
             done.add(c["id"])
