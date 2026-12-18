@@ -10,6 +10,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -37,10 +38,22 @@ def load_config():
     return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
 
 
+def read_id_set(path):
+    """Read a saved list of comment ids. If the file was damaged (e.g. merge-conflict markers from two runs
+    saving at once), recover every id in it instead of crashing."""
+    if not path.exists():
+        return set()
+    text = path.read_text(encoding="utf-8")
+    try:
+        return set(json.loads(text))
+    except ValueError:
+        print(f"Note: {path.name} was damaged; recovering the ids it contains.")
+        return {m for line in text.splitlines() if not line.startswith(("<<<<<<<", "=======", ">>>>>>>"))
+                for m in re.findall(r'"([^"\\]+)"', line)}
+
+
 def load_state():
-    if STATE_FILE.exists():
-        return set(json.loads(STATE_FILE.read_text()))
-    return set()
+    return read_id_set(STATE_FILE)
 
 
 def save_state(done):
@@ -293,7 +306,7 @@ def post_reply(yt, parent_id, text):
 
 # ---------- learn your style from your old replies ----------
 def load_json_set(path):
-    return set(json.loads(path.read_text())) if path.exists() else set()
+    return read_id_set(path)
 
 
 def collect_my_past_replies(yt, channel_id, bot_ids, max_pages):
