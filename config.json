@@ -7,7 +7,8 @@
     "Is this team guaranteed / sure team?": "Nothing is guaranteed in cricket! Our picks are just analysis for fun, so enjoy it free-to-play only.",
     "Which app should I play on?": "We don't recommend any app. Our content is for fun and cricket analysis only; play free-to-play games, no money involved.",
     "Who should be captain / vice-captain?": "Share the reasoning from the video (form, pitch, matchup) without promising any result.",
-    "Our team lost / your prediction was wrong": "Cricket is unpredictable, that's the fun of it! Thanks for watching, next one will be better 💪"
+    "Our team lost / your prediction was wrong": "Cricket is unpredictable, that's the fun of it! Thanks for watching, next one will be better 💪",
+    "Where is the Telegram link / how to join Telegram?": "The Telegram link is in the video description. (Say it in the fan's language, e.g. 'Telegram link video ke description mein hai bhai 👍'. Never paste the link itself.)"
   },
   "ai_provider": "gemini",
   "model": "gemini-flash-latest",
