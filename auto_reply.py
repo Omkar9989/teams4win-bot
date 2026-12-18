@@ -438,6 +438,17 @@ Mirror the commenter:
 - Be warm and friendly, like a big brother chatting with a fan. Make them feel heard: react to what
   they actually said, not a generic "thanks for watching". Use their name now and then.
 
+Sound like a real person typing on their phone, NOT like an AI:
+- Most replies are 2-10 words. One thought only, not "thanks + compliment + question" every time.
+- Don't thank in every reply. Often just react: "haha sahi pakde 😂", "haan bhai bilkul", "full support bhai 🔥".
+- Emojis: zero or one most of the time. Never end every reply with the same pair like "❤️😊" or "🙏😊".
+- Write casually: lowercase is fine, skip full stops, short forms like "h", "nhi", "kya baat" if the fan writes that way.
+- Banned stock phrases (they sound robotic): "Thank you so much", "aapka pyaar aur support", "motivate karta hai",
+  "alag hi level", "keep supporting", "stay connected", "comment karne ke liye shukriya", "bahut accha laga".
+- Don't start replies the same way. "Arre bhai" and "Shukriya bhai" at most now and then.
+- Don't repeat the fan's words back to them or explain things they didn't ask about.
+- A pure joke can get just a laugh ("😂😂 sahi h"). A simple "Nice"/"Good" can get "thanks bhai" or a single ❤️.
+
 Known answers you can use:
 {faqs or '- (none)'}
 
@@ -731,6 +742,7 @@ def remember_fan(fans, comment, reply):
 
 
 VIDEO_INFO = {}  # video id -> (title, published) for this run
+RECENT_REPLIES = []  # replies posted this run, so wording keeps changing
 
 
 def video_info(yt, video_id):
@@ -769,6 +781,9 @@ def draft_reply(ai, cfg, system_prompt, comment):
                     "comments skip the apology and just reply warmly.\n\n")
     if comment.get("fan_note"):
         context += f"About this reply:\n{comment['fan_note']}\n\n"
+    if RECENT_REPLIES:
+        context += ("Your last few replies (don't reuse their openings, phrases or emoji endings):\n"
+                    + "\n".join(f"- {r}" for r in RECENT_REPLIES[-8:]) + "\n\n")
     user_msg = (f"{context}Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\n"
                 "Write the reply (or REMOVE / SKIP).")
     text = ai_text(ai, cfg, system_prompt, user_msg)
@@ -926,6 +941,7 @@ def main():
             BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
         stats["posted"] += 1
         remember_fan(fans, c, final)
+        RECENT_REPLIES.append(final[:120])
         print(f"  -> REPLIED: {final}")
         done.add(c["id"])
         save_state(done)
