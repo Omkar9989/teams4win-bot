@@ -116,6 +116,7 @@ def thread_replies(yt, thread):
     return sorted(replies, key=lambda r: r["snippet"].get("publishedAt", ""))
 
 
+MAX_THREAD_REPLIES = 4  # most replies the channel posts in one comment thread (config "max_replies_per_thread")
 FOLLOW_UPS = True  # set from config "reply_to_followups": answer a fan who writes back after our reply
 
 
@@ -147,7 +148,8 @@ def thread_items(yt, thread, channel_id, done):
     s = top["snippet"]
     if _author(top) == channel_id or not thread["snippet"].get("canReply", True):
         return
-    base = {"video_id": s.get("videoId", ""), "parent_id": top["id"], "published": s.get("publishedAt", "")}
+    base = {"video_id": s.get("videoId", ""), "parent_id": top["id"], "published": s.get("publishedAt", ""),
+            "author_id": _author(top) or ""}
     replies = thread.get("replies", {}).get("comments", [])
     mine = [r for r in replies if _author(r) == channel_id]
 
@@ -165,16 +167,20 @@ def thread_items(yt, thread, channel_id, done):
                    "text": s.get("textDisplay", ""), "context": ""}
         return
     done.add(top["id"])
-    if not FOLLOW_UPS:
-        return  # one reply per comment thread, never a second one
+    if not FOLLOW_UPS or len(my_idx) >= MAX_THREAD_REPLIES:
+        return  # one reply per thread, or the conversation is already long enough: let it end naturally
     last_mine = all_replies[my_idx[-1]]
+    convo = [("Fan", s.get("textDisplay", ""))] + [
+        ("You" if _author(r) == channel_id else "Fan", r["snippet"].get("textDisplay", ""))
+        for r in all_replies[: my_idx[-1] + 1] if _author(r) in (channel_id, _author(top))]
+    convo_text = "\n".join(f"{who}: {t[:200]}" for who, t in convo[-6:])
     for r in all_replies[my_idx[-1] + 1:]:
         if r["id"] in done or _author(r) != _author(top):
             continue  # only the original fan, not strangers chatting in the thread
         yield {**base, "id": r["id"], "followup": True, "author": r["snippet"].get("authorDisplayName", ""),
                "text": r["snippet"].get("textDisplay", ""), "published": r["snippet"].get("publishedAt", ""),
-               "context": f'Their earlier comment: {s.get("textDisplay", "")[:300]}\n'
-                          f'Your earlier reply: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
+               "context": f"Conversation so far (oldest first):\n{convo_text}\n"
+                          f'Your last reply was: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
 
 
 def list_threads(yt, channel_id, page_token):
@@ -268,7 +274,7 @@ def fetch_held_comments(yt, channel_id, done, max_pages):
             s = top["snippet"]
             if top["id"] in done or _author(top) == channel_id:
                 continue
-            yield {"id": top["id"], "parent_id": top["id"], "video_id": s.get("videoId", ""),
+            yield {"id": top["id"], "parent_id": top["id"], "video_id": s.get("videoId", ""), "author_id": _author(top) or "",
                    "author": s.get("authorDisplayName", ""), "text": s.get("textDisplay", ""),
                    "published": s.get("publishedAt", ""), "context": "", "held": True}
         page_token = res.get("nextPageToken")
@@ -428,6 +434,13 @@ Read the comment carefully and answer what it actually says:
   "haha"), gently suggest stepping away from money games and taking care of themselves.
 - Jokes and teasing about the creator: laugh along lightly, without inventing facts.
 - Requests for a specific video/match: thank them for the request without saying it will or won't come.
+
+When a fan replies to you (there is a "Conversation so far"):
+- React to their actual answer: agree or playfully disagree, add one small cricket thought, or appreciate it,
+  and close warmly. Example: You asked "Aaj kaun chalega?" -> Fan: "Kohli" -> "Kohli ka form toh solid hai bhai,
+  dekhte hain aaj kitne banata hai 🔥". Don't fire another question back right away.
+- If they ask you something back, answer it within these rules.
+- If the conversation is just thanks/emojis, end it with a short warm line (or SKIP if nothing is left to say).
 
 Indian law compliance (this channel is run from India; these rules override everything else):
 - Promotion and Regulation of Online Gaming Act, 2025 (PROGA): never promote, recommend, name,
@@ -594,6 +607,74 @@ def ai_text(ai, cfg, system_prompt, user_msg, temperature=0.9):
     return text.strip().strip('"')
 
 
+# ---------- remembering fans (private: only a hash of their channel id is stored) ----------
+FAN_FILE = BASE / "fan_memory.json"
+
+
+def load_fans():
+    try:
+        data = json.loads(FAN_FILE.read_text(encoding="utf-8")) if FAN_FILE.exists() else {}
+    except ValueError:
+        data = {}
+    data.setdefault("started", time.strftime("%Y-%m-%d", time.gmtime()))
+    data.setdefault("fans", {})
+    return data
+
+
+def save_fans(data):
+    FAN_FILE.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def fan_key(comment):
+    import hashlib
+    who = comment.get("author_id") or comment.get("author", "")
+    return hashlib.sha1(who.encode()).hexdigest()[:12] if who else ""
+
+
+def fan_note(fans, comment, cfg):
+    """Extra guidance for this reply: ask a question (about 1 in 3), regular fan, or a newcomer."""
+    import hashlib
+    key, fan = fan_key(comment), None
+    fan = fans["fans"].get(key) if key else None
+    days = age_days(comment.get("published", ""))
+    notes = []
+    every = max(1, int(cfg.get("question_every", 3)))
+    ask = (not comment.get("followup") and days <= 7 and not comment.get("held")
+           and int(hashlib.sha1(comment["id"].encode()).hexdigest(), 16) % every == 0)
+    if ask:
+        asked = (fan or {}).get("q", [])
+        notes.append(
+            "End your reply with ONE short, friendly question that invites them to reply, linked to what they said "
+            "or to cricket in general (favourite player, who they think will do well, what they liked in the video, "
+            "which match they're watching, a fun cricket memory). Never ask about captain/vice-captain, teams, "
+            "contests, apps or money. If the comment is a complaint, about money or losses, sad, or something you'd "
+            "remove or skip, don't ask anything." +
+            (" You already asked this fan these, so ask something clearly different: " + " | ".join(asked[-8:])
+             if asked else ""))
+    else:
+        notes.append("Don't end this reply with a question.")
+    if fan and fan.get("n", 0) >= int(cfg.get("regular_after", 4)) and not comment.get("followup"):
+        notes.append(f"This fan is a regular (you've replied to them {fan['n']} times). Now and then (not every time) "
+                     "warmly show you recognise them, e.g. 'aap toh har video pe hote ho ❤️' or using their name.")
+    warm = age_days(fans.get("started", "") + "T00:00:00Z") >= int(cfg.get("newcomer_after_days", 14))
+    if not fan and warm and days <= 2 and not comment.get("followup") and not comment.get("held"):
+        notes.append("This looks like a new commenter. Give them a short warm welcome in their language "
+                     "(e.g. 'Welcome to the family bhai 🙌').")
+    return "\n".join(notes)
+
+
+def remember_fan(fans, comment, reply):
+    key = fan_key(comment)
+    if not key:
+        return
+    fan = fans["fans"].setdefault(key, {"n": 0, "q": []})
+    fan["n"] = fan.get("n", 0) + 1
+    fan["last"] = time.strftime("%Y-%m-%d", time.gmtime())
+    questions = [q.strip() for q in re.findall(r"[^.!?\n]*\?", reply) if len(q.strip()) > 3]
+    if questions:
+        fan["q"] = (fan.get("q", []) + [questions[-1][:120]])[-10:]
+
+
 def draft_reply(ai, cfg, system_prompt, comment):
     """Returns the reply text, "REMOVE: reason", or None (skip)."""
     context = f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
@@ -605,6 +686,8 @@ def draft_reply(ai, cfg, system_prompt, comment):
                     "'video kab aayega') as if they were current. A short 'late reply ke liye sorry' is fine but use it "
                     "in at most half of late replies and word it differently each time; for emoji-only or greeting "
                     "comments skip the apology and just reply warmly.\n\n")
+    if comment.get("fan_note"):
+        context += f"About this reply:\n{comment['fan_note']}\n\n"
     user_msg = (f"{context}Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\n"
                 "Write the reply (or REMOVE / SKIP).")
     text = ai_text(ai, cfg, system_prompt, user_msg)
@@ -657,6 +740,9 @@ def main():
     if args.relearn and STYLE_FILE.exists():
         STYLE_FILE.unlink()
     style_examples = get_style_examples(yt, channel_id, cfg, bot_ids)
+    fans = load_fans()
+    global MAX_THREAD_REPLIES
+    MAX_THREAD_REPLIES = int(cfg.get("max_replies_per_thread", 4))
     system_prompt = build_system_prompt(cfg, style_examples)
     limit = cfg.get("max_replies_per_run", 50)
 
@@ -672,6 +758,7 @@ def main():
         old = age_days(c.get("published", ""))
         print(f"\nComment by {c['author']}" + (f" ({old} days old)" if old > 7 else "") + f": {c['text'][:200]}")
         try:
+            c["fan_note"] = fan_note(fans, c, cfg)
             draft = draft_reply(ai, cfg, system_prompt, c)
             to_remove = bool(draft) and draft.upper().startswith("REMOVE")
             if to_remove and not confirm_removal(ai, cfg, c):
@@ -755,6 +842,7 @@ def main():
             bot_ids.add(new_id)
             BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
         stats["posted"] += 1
+        remember_fan(fans, c, final)
         print(f"  -> REPLIED: {final}")
         done.add(c["id"])
         save_state(done)
@@ -829,6 +917,7 @@ def main():
         backlog["quota_actions"] = backlog.get("quota_actions", 0) + actions()
         save_state(done)
         save_backlog(backlog)
+        save_fans(fans)
 
     posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
     print(f"\nDone. Replied {posted}, approved {stats.get('approved', 0)}, removed {removed}, skipped {skipped}.")
