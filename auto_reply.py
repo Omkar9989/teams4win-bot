@@ -696,7 +696,13 @@ def fan_note(fans, comment, cfg):
             "if they're watching it live; they liked the analysis -> ask which part helped most. If no question fits "
             "(emoji-only, a greeting, thanks, a complaint, money or losses, sad, advice, or anything you'd remove or "
             "skip), don't ask one. Never ask about captain/vice-captain, teams, contests, apps or money. "
+            "The question must be about something SPECIFIC in their comment (a player, match, team, part of the video "
+            "or feeling they mentioned). Never tack on a generic question that ignores what they said, like "
+            "'aaj kaun sabse zyada run banayega?' on a comment that isn't about today's players. If they asked YOU "
+            "something, just answer it well and don't add a question of your own. If you're unsure it fits, don't ask. "
             "The same question can be used for different fans, but this fan must never get one they already got." +
+            (" Recently asked to other fans, so prefer fresh wording: " + " | ".join(fans.get("recent_q", [])[-6:])
+             if fans.get("recent_q") else "") +
             (" Already asked to this fan, so don't repeat these or close variations: " + " | ".join(asked[-8:])
              if asked else ""))
     else:
@@ -721,6 +727,7 @@ def remember_fan(fans, comment, reply):
     questions = [q.strip() for q in re.findall(r"[^.!?\n]*\?", reply) if len(q.strip()) > 3]
     if questions:
         fan["q"] = (fan.get("q", []) + [questions[-1][:120]])[-10:]
+        fans["recent_q"] = (fans.get("recent_q", []) + [questions[-1][:120]])[-12:]
 
 
 def draft_reply(ai, cfg, system_prompt, comment):
