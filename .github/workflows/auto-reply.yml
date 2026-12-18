@@ -17,6 +17,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Start from the latest saved progress (a queued run may have been triggered earlier)
+        run: git pull --ff-only || true
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -41,8 +44,15 @@ jobs:
         run: |
           git config user.name "auto-reply-bot"
           git config user.email "auto-reply-bot@users.noreply.github.com"
-          git pull --rebase --autostash || true
           for f in replied.json bot_replies.json my_style_examples.json removed_comments.json backlog_progress.json; do
             [ -f "$f" ] && git add -f "$f"
           done
-          git diff --cached --quiet || (git commit -m "Update reply progress" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Update reply progress"
+          # Save safely: if another run saved in the meantime, keep this run's files (they already include
+          # everything up to the start of this run) instead of leaving conflict markers in them.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs; then git push && exit 0; else git rebase --abort || true; fi
+            sleep 5
+          done
+          exit 1
