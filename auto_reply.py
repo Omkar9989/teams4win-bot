@@ -696,8 +696,8 @@ def fan_note(fans, comment, cfg):
             "if they're watching it live; they liked the analysis -> ask which part helped most. If no question fits "
             "(emoji-only, a greeting, thanks, a complaint, money or losses, sad, advice, or anything you'd remove or "
             "skip), don't ask one. Never ask about captain/vice-captain, teams, contests, apps or money. "
-            "The question must be about something SPECIFIC in their comment (a player, match, team, part of the video "
-            "or feeling they mentioned). Never tack on a generic question that ignores what they said, like "
+            "The question must be about something SPECIFIC in their comment or this video's title (a player, match, "
+            "team, part of the video or feeling they mentioned). Never tack on a generic question that ignores what they said, like "
             "'aaj kaun sabse zyada run banayega?' on a comment that isn't about today's players. If they asked YOU "
             "something, just answer it well and don't add a question of your own. If you're unsure it fits, don't ask. "
             "The same question can be used for different fans, but this fan must never get one they already got." +
@@ -730,9 +730,35 @@ def remember_fan(fans, comment, reply):
         fans["recent_q"] = (fans.get("recent_q", []) + [questions[-1][:120]])[-12:]
 
 
+VIDEO_INFO = {}  # video id -> (title, published) for this run
+
+
+def video_info(yt, video_id):
+    """Title and upload time of the video a comment is on. 1 quota unit, cached for the run."""
+    if not video_id:
+        return "", ""
+    if video_id not in VIDEO_INFO:
+        try:
+            items = yt.videos().list(part="snippet", id=video_id).execute().get("items", [])
+            sn = items[0]["snippet"] if items else {}
+            VIDEO_INFO[video_id] = (sn.get("title", ""), sn.get("publishedAt", ""))
+        except HttpError as e:
+            if "quotaExceeded" in str(e):
+                raise
+            VIDEO_INFO[video_id] = ("", "")
+    return VIDEO_INFO[video_id]
+
+
 def draft_reply(ai, cfg, system_prompt, comment):
     """Returns the reply text, "REMOVE: reason", or None (skip)."""
-    context = f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
+    context = ""
+    if comment.get("video_title"):
+        vdays = age_days(comment.get("video_published", ""))
+        context += (f'This comment is on your video: "{comment["video_title"]}" (uploaded {vdays} days ago). '
+                    "Use the title to understand what match, teams or players they're talking about, and to make "
+                    "your reply and any question specific. Don't state match results or facts that aren't in the "
+                    "title or the comment.\n\n")
+    context += f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
     days = age_days(comment.get("published", ""))
     if days > 7:
         context += (f"NOTE: this comment is {days} days old and you are replying late. Write a warm, timeless reply "
@@ -814,6 +840,7 @@ def main():
         old = age_days(c.get("published", ""))
         print(f"\nComment by {c['author']}" + (f" ({old} days old)" if old > 7 else "") + f": {c['text'][:200]}")
         try:
+            c["video_title"], c["video_published"] = video_info(yt, c.get("video_id", ""))
             c["fan_note"] = fan_note(fans, c, cfg)
             draft = draft_reply(ai, cfg, system_prompt, c)
             to_remove = bool(draft) and draft.upper().startswith("REMOVE")
