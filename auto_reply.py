@@ -167,6 +167,7 @@ def thread_items(yt, thread, channel_id, done):
                    "text": s.get("textDisplay", ""), "context": ""}
         return
     done.add(top["id"])
+    note_what_worked(all_replies, my_idx, top)
     if not FOLLOW_UPS or len(my_idx) >= MAX_THREAD_REPLIES:
         return  # one reply per thread, or the conversation is already long enough: let it end naturally
     last_mine = all_replies[my_idx[-1]]
@@ -181,6 +182,49 @@ def thread_items(yt, thread, channel_id, done):
                "text": r["snippet"].get("textDisplay", ""), "published": r["snippet"].get("publishedAt", ""),
                "context": f"Conversation so far (oldest first):\n{convo_text}\n"
                           f'Your last reply was: {last_mine["snippet"].get("textDisplay", "")[:300]}'}
+
+
+# ---------- self-improvement: learn from replies fans loved ----------
+GOOD_FILE = BASE / "good_replies.json"
+GOOD = {}  # reply id -> {fan, reply, likes, fan_back}
+
+
+def note_what_worked(all_replies, my_idx, top):
+    """A reply 'worked' if fans liked it or the fan wrote back. Uses data already fetched: costs no quota."""
+    fan_text = top["snippet"].get("textDisplay", "")[:200]
+    for n, i in enumerate(my_idx):
+        r = all_replies[i]
+        likes = int(r["snippet"].get("likeCount", 0) or 0)
+        end = my_idx[n + 1] if n + 1 < len(my_idx) else len(all_replies)
+        fan_back = any(_author(x) == _author(top) for x in all_replies[i + 1:end])
+        if likes or fan_back:
+            GOOD[r["id"]] = {"fan": fan_text, "reply": r["snippet"].get("textDisplay", "")[:200],
+                             "likes": likes, "fan_back": fan_back,
+                             "at": r["snippet"].get("publishedAt", "")}
+
+
+def load_good():
+    try:
+        GOOD.update(json.loads(GOOD_FILE.read_text(encoding="utf-8")) if GOOD_FILE.exists() else {})
+    except ValueError:
+        pass
+
+
+def save_good():
+    best = sorted(GOOD.items(), key=lambda kv: (kv[1]["likes"] + 2 * kv[1]["fan_back"], kv[1]["at"]),
+                  reverse=True)[:60]
+    GOOD_FILE.write_text(json.dumps(dict(best), ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def good_examples_block(n=15):
+    best = sorted(GOOD.values(), key=lambda g: (g["likes"] + 2 * g["fan_back"], g["at"]), reverse=True)[:n]
+    if not best:
+        return ""
+    ex = "\n".join(f'Fan: {g["fan"]}\nYou: {g["reply"]}  ({g["likes"]} likes'
+                   + (", fan replied" if g["fan_back"] else "") + ")" for g in best)
+    return ("\nReplies of yours that fans loved (they liked them or wrote back). Notice what made them work "
+            "(being specific, warm, playful, a good question) and do more of that. Learn the style, don't copy "
+            "the words or old match facts:\n" + ex + "\n")
 
 
 def list_threads(yt, channel_id, page_token):
@@ -383,6 +427,7 @@ About the channel: {cfg['channel_description']}
 Tone: {cfg['tone']}
 
 {style_block}
+{good_examples_block()}
 
 Mirror the commenter:
 - Reply in the SAME language AND script they used. Hindi in Devanagari -> reply in Devanagari.
@@ -644,12 +689,15 @@ def fan_note(fans, comment, cfg):
     if ask:
         asked = (fan or {}).get("q", [])
         notes.append(
-            "End your reply with ONE short, friendly question that invites them to reply, linked to what they said "
-            "or to cricket in general (favourite player, who they think will do well, what they liked in the video, "
-            "which match they're watching, a fun cricket memory). Never ask about captain/vice-captain, teams, "
-            "contests, apps or money. If the comment is a complaint, about money or losses, sad, or something you'd "
-            "remove or skip, don't ask anything." +
-            (" You already asked this fan these, so ask something clearly different: " + " | ".join(asked[-8:])
+            "You MAY end this reply with ONE short, friendly question, but only if a question naturally fits what "
+            "this fan actually wrote. First read their comment and the situation (which video, the match, their "
+            "mood), then ask something that follows from it. Examples: they praise a prediction -> ask who they "
+            "think will star today; they name a player -> ask what they like about him; they mention a match -> ask "
+            "if they're watching it live; they liked the analysis -> ask which part helped most. If no question fits "
+            "(emoji-only, a greeting, thanks, a complaint, money or losses, sad, advice, or anything you'd remove or "
+            "skip), don't ask one. Never ask about captain/vice-captain, teams, contests, apps or money. "
+            "The same question can be used for different fans, but this fan must never get one they already got." +
+            (" Already asked to this fan, so don't repeat these or close variations: " + " | ".join(asked[-8:])
              if asked else ""))
     else:
         notes.append("Don't end this reply with a question.")
@@ -741,6 +789,7 @@ def main():
         STYLE_FILE.unlink()
     style_examples = get_style_examples(yt, channel_id, cfg, bot_ids)
     fans = load_fans()
+    load_good()
     global MAX_THREAD_REPLIES
     MAX_THREAD_REPLIES = int(cfg.get("max_replies_per_thread", 4))
     system_prompt = build_system_prompt(cfg, style_examples)
@@ -918,6 +967,7 @@ def main():
         save_state(done)
         save_backlog(backlog)
         save_fans(fans)
+        save_good()
 
     posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
     print(f"\nDone. Replied {posted}, approved {stats.get('approved', 0)}, removed {removed}, skipped {skipped}.")
