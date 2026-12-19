@@ -867,7 +867,8 @@ def match_hours(fmt, title):
 def lookup_match_time(ai, cfg, video_id, title, published):
     """Ask Gemini with Google Search when this video's match starts. Our videos come out at most ~24h before
     the match, so only a start time between upload and upload + 26h is accepted. Looked up once per video."""
-    if not video_id or video_id in MATCH_TIMES or ai[0] != "gemini" or age_hours(published) > 48:
+    if (not cfg.get("match_time_search") or not video_id or video_id in MATCH_TIMES or ai[0] != "gemini"
+            or age_hours(published) > 48):  # off by default: Google Search isn't in the free Gemini plan
         return
     MATCH_TIMES[video_id] = {"start": None, "fmt": ""}  # don't try again even if the search fails
     try:
@@ -931,7 +932,8 @@ def match_over(title, published, video_id=None):
     if d:
         end = datetime.datetime.combine(d + datetime.timedelta(days=days), datetime.time(2, 0), IST)
         return now >= end
-    return age_hours(published or "") >= MATCH_OVER_HOURS + (24 * (days - 1))
+    # our videos come out at most 24h before the match, so it ends by upload + 24h + the match length
+    return age_hours(published or "") >= 24 + match_hours("", title or "")
 
 
 def age_hours(published):
@@ -976,6 +978,9 @@ def draft_reply(ai, cfg, system_prompt, comment):
                     "comments skip the apology and just reply warmly.\n\n")
     if comment.get("fan_note"):
         context += f"About this reply:\n{comment['fan_note']}\n\n"
+    if MONEY_WIN.search(comment.get("text", "")):
+        context += ("This fan talks about winning money. Do NOT congratulate or celebrate it in any way (no 'waah', "
+                    "'badhai', 'kya baat', 🎉). Stay neutral: talk about the match or players, nothing about money.\n\n")
     if RECENT_REPLIES:
         context += ("Your last few replies (don't reuse their openings, phrases or emoji endings):\n"
                     + "\n".join(f"- {r}" for r in RECENT_REPLIES[-8:]) + "\n\n")
@@ -992,15 +997,25 @@ def draft_reply(ai, cfg, system_prompt, comment):
     text = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", text)).strip()
     if not text or text.upper().startswith("SKIP"):
         return None
-    if not text.upper().startswith("REMOVE") and too_similar(text):
-        print(f"  (draft too similar to an earlier reply, rewriting: {text[:80]})")
-        retry = ai_text(ai, cfg, system_prompt, user_msg + f"\n\nYour draft \"{text}\" is almost the same as one of your "
-                        "earlier replies. Write a completely different reply that reacts to what THIS fan said.") or ""
+    over = bool(comment.get("video_title")) and match_over(comment["video_title"], comment.get("video_published", ""),
+                                                           comment.get("video_id"))
+    for _ in range(2):  # up to two rewrites when a draft breaks a style rule
+        if text.upper().startswith("REMOVE"):
+            break
+        problem = ("it is almost the same as one of your earlier replies; write something completely different"
+                   if too_similar(text) else quality_problem(text, comment, over))
+        if not problem:
+            break
+        print(f"  (rewriting draft: {problem[:70]} | {text[:70]})")
+        retry = ai_text(ai, cfg, system_prompt, user_msg + f"\n\nYour draft \"{text}\" has a problem: {problem}. "
+                        "Write a better reply that reacts to what THIS fan said, in two lines as before.") or ""
         m = re.search(r"REPLY:\s*(.+)", retry, re.S)
         retry = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", retry)).strip()
-        if retry and not retry.upper().startswith(("SKIP", "REMOVE")):
-            text = retry
+        if not retry or retry.upper().startswith(("SKIP", "REMOVE")):
+            break
+        text = retry
     if not text.upper().startswith("REMOVE"):
+        text = fix_names(text, comment.get("author", ""))
         bad = proga_problem(text)
         if bad:
             print(f"  (PROGA check: draft mentions '{bad}', rewriting: {text[:80]})")
@@ -1013,7 +1028,7 @@ def draft_reply(ai, cfg, system_prompt, comment):
             if not retry or retry.upper().startswith(("SKIP", "REMOVE")) or proga_problem(retry):
                 print("  (PROGA check: still not safe, so no reply is posted)")
                 return None
-            text = retry
+            text = fix_names(retry, comment.get("author", ""))
     return text
 
 
@@ -1032,6 +1047,52 @@ def proga_problem(text):
     safe = re.sub(r"pais[ae]? (mat|na|nahi|nahin|bilkul mat) lag\w*|free[- ]to[- ]play", "", text, flags=re.I)
     m = PROGA_TERMS.search(safe)
     return m.group(0) if m else ""
+
+
+PROMISE = re.compile(r"agli baar|agle (match|video) (mein|me|se)|aage se|next time|dhyan rakh(unga|enge|ege)|"
+                     r"koshish (rahegi|karunga|karenge)|zaroor (karunga|karenge|laaunga|layenge)|note kar liya|"
+                     r"behtar (karenge|karunga)|time pe upload karenge", re.I)
+STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse badi (taakat|motivation)|"
+                   r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
+                   r"stay connected|feedback ke liye shukriya|bohot khushi hui|din ban gaya", re.I)
+FUTURE = re.compile(r"\baaj\b|dekhte hain|all the best|best of luck|kal ka match|kaun chalega|kitne banayega", re.I)
+CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|great job|well done|🎉|🥳", re.I)
+MONEY_WIN = re.compile(r"(jit|jeet|jita|jeeta|win|won|profit|fayda|kamaye?)\w*.{0,25}(\d+\s*(k|lakh|lac|cr|crore|"
+                       r"rs|rupee|rupay|₹)|\d{3,})|(\d+\s*(k|lakh|lac|rs|rupee|rupay|₹)|\d{3,}).{0,25}"
+                       r"(jit|jeet|jita|jeeta|win|won|profit)", re.I)
+
+
+def quality_problem(text, comment, over):
+    """Catches the mistakes that make replies sound wrong or robotic. Returns a reason or ''."""
+    if PROMISE.search(text):
+        return f"it promises something ('{PROMISE.search(text).group(0)}'); never promise, just acknowledge it"
+    if STOCK.search(text):
+        return f"it uses the robotic stock phrase '{STOCK.search(text).group(0)}'; say it the way a real person would"
+    if MONEY_WIN.search(comment.get("text", "")) and CHEER.search(text):
+        return "it celebrates someone winning money, which you must never do; stay neutral and talk about the match"
+    if over and FUTURE.search(text):
+        return f"this match is already over but the reply says '{FUTURE.search(text).group(0)}' as if it were upcoming"
+    dev = len(re.findall(r"[\u0900-\u097F]", comment.get("text", "")))
+    if dev > 8 and dev > len(re.findall(r"[A-Za-z]", comment.get("text", ""))) and \
+            len(re.findall(r"[\u0900-\u097F]", text)) < 3:
+        return "the fan wrote in Hindi (Devanagari script), so reply in Devanagari too"
+    if len(text) > 160 and len(comment.get("text", "")) < 60:
+        return "it is too long for such a short comment; keep it to a few words"
+    return ""
+
+
+NOT_NAMES = {"arre", "haan", "sahi", "thanks", "thank", "shukriya", "love", "good", "hello", "namaste", "are", "oye",
+             "mere", "yaar", "pyare", "pyaare", "dear", "big", "bade", "bhai", "jai", "ram", "radhe", "hi", "hey", "ji"}
+
+
+def fix_names(text, author):
+    """Drop a name the AI copied from another fan ('Arre Naresh bhai' to someone who isn't Naresh)."""
+    a = author.lower()
+
+    def keep(m):
+        name = m.group(1)
+        return m.group(0) if name.lower() in NOT_NAMES or name.lower() in a else "bhai"
+    return re.sub(r"\b([A-Z][a-z]{2,})\s+bhai\b", keep, text)
 
 
 def too_similar(text):
