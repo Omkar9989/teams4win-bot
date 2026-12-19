@@ -727,6 +727,8 @@ def fan_note(fans, comment, cfg):
             "team, part of the video or feeling they mentioned). Never tack on a generic question that ignores what they said, like "
             "'aaj kaun sabse zyada run banayega?' on a comment that isn't about today's players. If they asked YOU "
             "something, just answer it well and don't add a question of your own. If you're unsure it fits, don't ask. "
+            "Never ask something the comment already answers (if they said what they liked, don't ask what they "
+            "liked), and don't use the overused 'video ka kaunsa part sabse zyada achha laga?'. "
             "The same question can be used for different fans, but this fan must never get one they already got." +
             (" Recently asked to other fans, so prefer fresh wording: " + " | ".join(fans.get("recent_q", [])[-6:])
              if fans.get("recent_q") else "") +
@@ -840,7 +842,23 @@ def draft_reply(ai, cfg, system_prompt, comment):
     text = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", text)).strip()
     if not text or text.upper().startswith("SKIP"):
         return None
+    if not text.upper().startswith("REMOVE") and too_similar(text):
+        print(f"  (draft too similar to an earlier reply, rewriting: {text[:80]})")
+        retry = ai_text(ai, cfg, system_prompt, user_msg + f"\n\nYour draft \"{text}\" is almost the same as one of your "
+                        "earlier replies. Write a completely different reply that reacts to what THIS fan said.") or ""
+        m = re.search(r"REPLY:\s*(.+)", retry, re.S)
+        retry = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", retry)).strip()
+        if retry and not retry.upper().startswith(("SKIP", "REMOVE")):
+            text = retry
     return text
+
+
+def too_similar(text):
+    """True if a reply is (nearly) the same as one posted recently, ignoring emojis and punctuation."""
+    import difflib
+    norm = lambda t: re.sub(r"[^\w\s]", "", t.lower()).strip()
+    t = norm(text)
+    return len(t) > 12 and any(difflib.SequenceMatcher(None, t, norm(r)).ratio() > 0.75 for r in RECENT_REPLIES)
 
 
 def confirm_removal(ai, cfg, comment):
