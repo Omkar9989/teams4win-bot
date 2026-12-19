@@ -227,6 +227,83 @@ def good_examples_block(n=15):
             "the words or old match facts:\n" + ex + "\n")
 
 
+# ---------- self-improvement: learning what fans really mean ----------
+LESSONS_FILE = BASE / "lessons.json"
+LEARN = {"lessons": [], "exchanges": [], "last_review": ""}
+BASE_GLOSSARY = [
+    "Fans call the creator bhai, bhaiya, sir, dada or by name; 'Vishu bhai' means the creator.",
+    "Fantasy slang: GL = grand league, SL = small league, H2H = head to head, C/VC = captain/vice-captain, "
+    "trump = a key pick, 'fix player' = a sure-shot pick, 'black/dark ghoda' = a surprise team or player. Understand "
+    "them, but never discuss contests or picks for money.",
+    "Player names are often misspelt: match them to the teams in the video title (in a game with England, "
+    "'D villi' is David Willey, not AB de Villiers).",
+    "'Screen pe aa jao' = show your face on camera; 'face se screen/naam chhup raha' = your face-cam hides the info.",
+    "'Mehnat ko salam' or 'salute' = praise for your hard work.",
+    "'1st like / 1st comment' = they're proud to be early.",
+    "'Aaj' and 'kal' in a comment mean relative to when THEY wrote it, not today.",
+]
+
+
+def load_lessons():
+    try:
+        LEARN.update(json.loads(LESSONS_FILE.read_text(encoding="utf-8")) if LESSONS_FILE.exists() else {})
+    except ValueError:
+        pass
+
+
+def save_lessons():
+    LEARN["exchanges"] = LEARN["exchanges"][-60:]
+    LEARN["lessons"] = LEARN["lessons"][-40:]
+    LESSONS_FILE.write_text(json.dumps(LEARN, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def record_exchange(comment, reply):
+    """Remember what a fan wrote, how it was understood and what was replied (no names), for the daily review."""
+    LEARN["exchanges"].append({"comment": comment.get("text", "")[:250], "video": comment.get("video_title", "")[:90],
+                               "meaning": comment.get("meaning", ""), "reply": reply[:200]})
+
+
+def lessons_block():
+    lines = BASE_GLOSSARY + [x["lesson"] if isinstance(x, dict) else x for x in LEARN["lessons"]]
+    return ("How to read what fans mean (learned from past mistakes; use these when understanding a comment):\n"
+            + "\n".join(f"- {x}" for x in lines) + "\n")
+
+
+def review_understanding(ai, cfg):
+    """Once a day, the AI re-reads yesterday's comments, the meaning it took and its replies, spots
+    misunderstandings, and writes short lessons that are added to the prompt from then on."""
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    ex = LEARN["exchanges"]
+    if LEARN.get("last_review") == today or len(ex) < 10:
+        return
+    LEARN["last_review"] = today
+    sample = ex[-40:]
+    listing = "\n".join(f"{i + 1}. Video: {e['video']}\n   Fan: {e['comment']}\n   Understood as: {e['meaning']}\n"
+                         f"   Reply: {e['reply']}" for i, e in enumerate(sample))
+    known = "\n".join(f"- {x}" for x in BASE_GLOSSARY + [y["lesson"] if isinstance(y, dict) else y
+                                                       for y in LEARN["lessons"]])
+    prompt = ("You check a cricket YouTube channel's comment replies (fans write Hindi, Hinglish, English and "
+              "regional languages). For each item, decide if the fan's meaning was MISUNDERSTOOD: wrong player, "
+              "slang or tone, a joke taken literally, a complaint taken as praise, a question missed, etc.\n\n"
+              f"{listing}\n\nLessons already known:\n{known}\n\n"
+              "Write up to 6 NEW short, general lessons that would prevent these misunderstandings in future (one line "
+              "each, like: \"'X' means Y\" or \"When a fan says ..., they usually mean ...\"). Only real, reusable "
+              "lessons; nothing about money games beyond understanding them; no fan names. If there were no "
+              "misunderstandings, answer NONE. Answer with one lesson per line starting with '- '.")
+    try:
+        text = ai_text(ai, cfg, "You are a careful reviewer of Indian cricket fan comments.", prompt, temperature=0.3)
+    except Exception as e:
+        print(f"(Understanding review skipped: {str(e)[:100]})")
+        return
+    new = [ln.strip()[2:].strip() for ln in (text or "").splitlines() if ln.strip().startswith("- ")]
+    new = [x[:220] for x in new if x and "NONE" not in x.upper()][:6]
+    if new:
+        LEARN["lessons"].extend({"lesson": x, "added": today} for x in new)
+        print("Learned from yesterday's replies:\n" + "\n".join(f"  - {x}" for x in new))
+    else:
+        print("Understanding review: no new misunderstandings found.")
+
+
 def list_threads(yt, channel_id, page_token):
     return yt.commentThreads().list(
         part="snippet,replies",
@@ -428,6 +505,7 @@ Tone: {cfg['tone']}
 
 {style_block}
 {good_examples_block()}
+{lessons_block()}
 
 Mirror the commenter:
 - Reply in the SAME language AND script they used. Hindi in Devanagari -> reply in Devanagari.
@@ -993,6 +1071,7 @@ def draft_reply(ai, cfg, system_prompt, comment):
     meaning = re.search(r"MEANING:\s*(.+)", text)
     if meaning:
         print(f"  (understood as: {meaning.group(1).strip()[:120]})")
+        comment["meaning"] = meaning.group(1).strip()[:120]
     m = re.search(r"REPLY:\s*(.+)", text, re.S)
     text = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", text)).strip()
     if not text or text.upper().startswith("SKIP"):
@@ -1173,6 +1252,8 @@ def main():
     RECENT_REPLIES.extend(fans.get("recent_r", [])[-8:])  # wording from earlier runs too
     load_good()
     load_match_times()
+    load_lessons()
+    review_understanding(ai, cfg)
     global MAX_THREAD_REPLIES
     MAX_THREAD_REPLIES = int(cfg.get("max_replies_per_thread", 4))
     system_prompt = build_system_prompt(cfg, style_examples)
@@ -1277,6 +1358,7 @@ def main():
             BOT_REPLIES_FILE.write_text(json.dumps(sorted(bot_ids)))
         stats["posted"] += 1
         remember_fan(fans, c, final)
+        record_exchange(c, final)
         RECENT_REPLIES.append(final[:120])
         print(f"  -> REPLIED: {final}")
         done.add(c["id"])
@@ -1355,6 +1437,7 @@ def main():
         save_fans(fans)
         save_good()
         save_match_times()
+        save_lessons()
 
     posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
     print(f"\nDone. Replied {posted}, approved {stats.get('approved', 0)}, removed {removed}, skipped {skipped}.")
