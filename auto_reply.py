@@ -1019,6 +1019,9 @@ def draft_reply(ai, cfg, system_prompt, comment):
         if MONEY_WIN.search(comment.get("text", "")) and CHEER.search(text):
             print("  (still celebrating a money win after rewrites, so no reply is posted)")
             return None
+        text = scrub(text)
+        if not text:
+            return None
         bad = proga_problem(text)
         if bad:
             print(f"  (PROGA check: draft mentions '{bad}', rewriting: {text[:80]})")
@@ -1054,7 +1057,8 @@ def proga_problem(text):
 
 PROMISE = re.compile(r"agli baar|agle (match|video) (mein|me|se)|aage se|next time|dhyan rakh(unga|enge|ege)|"
                      r"koshish (rahegi|karunga|karenge)|zaroor (karunga|karenge|laaunga|layenge)|note kar liya|"
-                     r"behtar (karenge|karunga)|time pe upload karenge", re.I)
+                     r"behtar (karenge|karunga)|time pe upload karenge|try kar(te|enge|unga)|agle wale|"
+                     r"jaldi (laayenge|layenge|aayega|daalenge)|video (banayenge|laayenge|aayegi)", re.I)
 STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse badi (taakat|motivation)|"
                    r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
                    r"stay connected|feedback ke liye shukriya|bohot khushi hui|din ban gaya", re.I)
@@ -1063,7 +1067,8 @@ CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|
                    r"बधाई|मुबारक|वाह|खुशी|ख़ुशी|क्या बात|🎉|🥳|👏", re.I)
 _WINW = r"(jit|jeet|jita|jeeta|win|won|profit|fayda|kamaye?|जीत|जीता|जीते|जिता|जिते|कमा|प्रॉफिट|फायदा)"
 _AMT = r"(\d[\d,]*\s*(k|lakh|lac|cr|crore|rs|rupee|rupay|₹|लाख|करोड़|रुपये|रुपए)|\d{3,}|[०-९]{3,})"
-MONEY_WIN = re.compile(_WINW + r"\w*.{0,40}" + _AMT + "|" + _AMT + r".{0,40}" + _WINW, re.I)
+MONEY_WIN = re.compile(_WINW + r"\w*.{0,40}(" + _AMT + r"|\d{2,}|rank|\bgl\b|grand|league)|" + _AMT + r".{0,40}" + _WINW
+                       + r"|\b(i|maine|mai|main|me|hum|humne)\b.{0,15}\b(won|win|jeet\w*|jit\w*)\b", re.I)
 
 
 def quality_problem(text, comment, over):
@@ -1083,6 +1088,19 @@ def quality_problem(text, comment, over):
     if len(text) > 160 and len(comment.get("text", "")) < 60:
         return "it is too long for such a short comment; keep it to a few words"
     return ""
+
+
+def scrub(text):
+    """Last resort if rewrites didn't help: cut out any sentence or clause that promises something or uses a
+    robotic stock phrase."""
+    if not (PROMISE.search(text) or STOCK.search(text)):
+        return text
+    parts = re.split(r"(?<=[.!?,।])\s+", text)
+    kept = [x for x in parts if not (PROMISE.search(x) or STOCK.search(x))]
+    out = " ".join(kept).strip(" ,")
+    if out != text:
+        print(f"  (removed a promise/stock phrase: {text[:80]} -> {out[:80]})")
+    return out if len(out.split()) >= 3 else ("🙏" if PROMISE.search(text) else "❤️")
 
 
 NOT_NAMES = {"arre", "haan", "sahi", "thanks", "thank", "shukriya", "love", "good", "hello", "namaste", "are", "oye",
