@@ -711,7 +711,9 @@ def fan_note(fans, comment, cfg):
     days = age_days(comment.get("published", ""))
     notes = []
     every = max(1, int(cfg.get("question_every", 3)))
-    ask = (not comment.get("followup") and days <= 7 and not comment.get("held")
+    video_fresh = (not comment.get("video_published")
+                   or age_hours(comment["video_published"]) < MATCH_OVER_HOURS)
+    ask = (not comment.get("followup") and days <= 7 and video_fresh and not comment.get("held")
            and int(hashlib.sha1(comment["id"].encode()).hexdigest(), 16) % every == 0)
     if ask:
         asked = (fan or {}).get("q", [])
@@ -806,15 +808,34 @@ def video_info(yt, video_id):
     return VIDEO_INFO[video_id]
 
 
+MATCH_OVER_HOURS = 20  # a pre-match video is out of date this long after upload (config "match_over_hours")
+
+
+def age_hours(published):
+    try:
+        t = datetime.datetime.fromisoformat(published.replace("Z", "+00:00"))
+        return max(0, int((datetime.datetime.now(datetime.timezone.utc) - t).total_seconds() // 3600))
+    except (ValueError, AttributeError):
+        return 0
+
+
 def draft_reply(ai, cfg, system_prompt, comment):
     """Returns the reply text, "REMOVE: reason", or None (skip)."""
     context = ""
     if comment.get("video_title"):
-        vdays = age_days(comment.get("video_published", ""))
-        context += (f'This comment is on your video: "{comment["video_title"]}" (uploaded {vdays} days ago). '
-                    "Use the title to understand what match, teams or players they're talking about, and to make "
-                    "your reply and any question specific. Don't state match results or facts that aren't in the "
-                    "title or the comment.\n\n")
+        vh = age_hours(comment.get("video_published", ""))
+        context += (f'This comment is on your video: "{comment["video_title"]}" (uploaded {vh // 24} days '
+                    f'{vh % 24} hours ago). Use the title to understand what match, teams or players they\'re talking '
+                    "about. Don't state match results or facts that aren't in the title or the comment.\n")
+        if vh >= MATCH_OVER_HOURS:
+            context += ("Your videos are pre-match analysis, so THIS MATCH IS ALREADY OVER and the video's picks are "
+                        "out of date. Don't talk about the match as upcoming or live ('aaj kaun chalega', 'dekhte hain "
+                        "kya hota hai', 'all the best'), and don't send them to this video for current info. React to "
+                        "what they said in past tense or keep it timeless; for questions about a new match, say the "
+                        "latest match video is on the channel.\n")
+        else:
+            context += "This video's match is upcoming or happening now, so talking about it as today's match is fine.\n"
+        context += "\n"
     context += f"Conversation so far:\n{comment['context']}\n\n" if comment.get("context") else ""
     days = age_days(comment.get("published", ""))
     if days > 7:
