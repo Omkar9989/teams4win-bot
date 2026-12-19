@@ -711,8 +711,8 @@ def fan_note(fans, comment, cfg):
     days = age_days(comment.get("published", ""))
     notes = []
     every = max(1, int(cfg.get("question_every", 3)))
-    video_fresh = (not comment.get("video_published")
-                   or age_hours(comment["video_published"]) < MATCH_OVER_HOURS)
+    video_fresh = not comment.get("video_published") or not match_over(comment.get("video_title", ""),
+                                                                         comment["video_published"])
     ask = (not comment.get("followup") and days <= 7 and video_fresh and not comment.get("held")
            and int(hashlib.sha1(comment["id"].encode()).hexdigest(), 16) % every == 0)
     if ask:
@@ -808,7 +808,56 @@ def video_info(yt, video_id):
     return VIDEO_INFO[video_id]
 
 
-MATCH_OVER_HOURS = 20  # a pre-match video is out of date this long after upload (config "match_over_hours")
+MATCH_OVER_HOURS = 30  # fallback: uploaded up to 24h before the match + ~6h of play
+IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct",
+                                          "nov", "dec"])}
+
+
+def title_match_date(title, published):
+    """Find a match date written in the video title ('19 Dec', '19th December', 'Dec 19', '19/12', 'today',
+    'tomorrow'). Returns a date or None."""
+    try:
+        up = datetime.datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(IST).date()
+    except (ValueError, AttributeError):
+        return None
+    t = title.lower()
+    m = (re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?[\s\-/.]*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*", t)
+         or re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s\-/.]*(\d{1,2})(?:st|nd|rd|th)?\b", t))
+    day = mon = None
+    if m:
+        a, b = m.groups()
+        day, mon = (int(a), MONTHS[b]) if a.isdigit() else (int(b), MONTHS[a])
+    else:
+        m = re.search(r"\b(\d{1,2})[/.\-](\d{1,2})(?:[/.\-]\d{2,4})?\b", t)
+        if m and 1 <= int(m.group(2)) <= 12:
+            day, mon = int(m.group(1)), int(m.group(2))
+    if day and mon:
+        for year in (up.year, up.year + 1, up.year - 1):
+            try:
+                d = datetime.date(year, mon, day)
+            except ValueError:
+                return None
+            if -3 <= (d - up).days <= 10:
+                return d
+        return None
+    if re.search(r"\btomorrow\b|\bkal\b", t):
+        return up + datetime.timedelta(days=1)
+    if re.search(r"\btoday\b|\baaj\b", t):
+        return up
+    return None
+
+
+def match_over(title, published):
+    """Has the match this pre-match video is about finished? Uses the date in the title when there is one
+    (match day + until 2 AM IST next day; Test matches 5 days), otherwise upload time + MATCH_OVER_HOURS."""
+    now = datetime.datetime.now(IST)
+    days = 5 if re.search(r"\btest\b", title or "", re.I) else 1
+    d = title_match_date(title or "", published or "")
+    if d:
+        end = datetime.datetime.combine(d + datetime.timedelta(days=days), datetime.time(2, 0), IST)
+        return now >= end
+    return age_hours(published or "") >= MATCH_OVER_HOURS + (24 * (days - 1))
 
 
 def age_hours(published):
@@ -824,10 +873,12 @@ def draft_reply(ai, cfg, system_prompt, comment):
     context = ""
     if comment.get("video_title"):
         vh = age_hours(comment.get("video_published", ""))
+        now_ist = datetime.datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST")
         context += (f'This comment is on your video: "{comment["video_title"]}" (uploaded {vh // 24} days '
-                    f'{vh % 24} hours ago). Use the title to understand what match, teams or players they\'re talking '
-                    "about. Don't state match results or facts that aren't in the title or the comment.\n")
-        if vh >= MATCH_OVER_HOURS:
+                    f'{vh % 24} hours ago; now it is {now_ist}). Use the title to understand what match, teams or '
+                    "players they're talking about. Don't state match results or facts that aren't in the title or "
+                    "the comment.\n")
+        if match_over(comment["video_title"], comment.get("video_published", "")):
             context += ("Your videos are pre-match analysis, so THIS MATCH IS ALREADY OVER and the video's picks are "
                         "out of date. Don't talk about the match as upcoming or live ('aaj kaun chalega', 'dekhte hain "
                         "kya hota hai', 'all the best'), and don't send them to this video for current info. React to "
