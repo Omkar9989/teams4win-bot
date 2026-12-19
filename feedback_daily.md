@@ -1,38 +1,36 @@
 # Daily viewer review
 
-_18 Dec 2026, 02:47 PM IST · 112 comments · last 1 days_
+_19 Dec 2026, 02:11 PM IST · 96 comments · last 1 days_
 
 ## Overall mood
-The mood is supportive and concerned about your health, mixed with frustration and political venting about fantasy app bans. 
+Viewers appreciate the detailed stats and match previews, but many are anxious and frustrated about recent fantasy app bans and regulations.
 
 ## What viewers love
-- Match analysis and consistency ("Good analysis", "Consistency videos love from gujarat").
-- Recent winning advice and stat breakdowns ("BBL me GL... 20x win kiya").
+- Last 5 matches record and venue/H2H stats additions ("Thanks Bro last 5matches record show karne ke liye.")
+- Detailed player stats and good predictions ("Aapka video rank improve mein bahut helpful hota is.")
 
 ## Complaints and problems
-- **Venue and pitch accuracy:** One viewer noted you mixed up Dubai and Abu Dhabi venues; another criticized spin vs. pace wicket data.
-- **Injury updates:** Missing Riley Meredith's injury update hurt viewers' lineups.
-- **Production issues:** Viewers noticed a tilted camera angle and you struggling with a cold/sneezing in earlier videos.
+- Pitch/wicket reading mismatches in some leagues ("Bhai tum ho bol rahe ho BBL me ulta ho raha h").
+- Audio volume too low in parts ("Voice or tej bolo").
+- Missing impact player details in team previews.
 
 ## Requests and suggestions
-1. **Match Previews:** IND vs SL ODI, SA-W vs IND-W, and upcoming BBL/ILT20 fixtures.
-2. **Timing:** Upload BBL and ILT20 previews earlier (by 5:00–7:00 PM).
-3. **Content formats:** Add 1st vs. 2nd innings stats by venue and explain the new "card" system.
-4. *Note on paid contests:* Viewers asked for specific fantasy platform picks and contest tips; remind them this cannot be covered due to PROGA regulations.
+- Cover more domestic leagues like Australian Women's WNCL.
+- Upload videos earlier (specifically BBL videos by 9:00 PM).
+- Investment strategy and league budget guidance (Note: Paid contest content cannot be covered under PROGA).
+- Clearer breakdown of latest scores vs older venue scores.
 
 ## Common questions
-- "Where should we make teams now that apps are banned?" (about 5 comments)
-- "Which TV/mobile channel is broadcasting BBL?" (about 2 comments)
-- "What is the update on Dream11 returning?" (about 4 comments)
+- What app are you currently using to play? ("Abhi konसे एप्लिकेशन पर खेल रहे हो")
+- Will fantasy apps like Dream11 return?
 
 ## Video-by-video notes
-- **MIE vs DC Eliminator:** Multiple comments pointed out your heavy cold, camera angle, and an error with the match venue.
-- **STA vs STR / HUR vs HEA (BBL):** High engagement; demands for earlier uploads and accurate injury alerts.
-- **Dream 11 Wapas nhi aaega:** Drew political anger, complaints about app closures, and confusion over the legality of alternative platforms.
+- **Dream 11 Wapas nhi aaega #dream11**: High engagement around app bans, government policies, and legal hearings.
+- **THU vs SIX BBL Match**: Praise for recent stat additions, but complaints about missed impact player updates and unpredictable match outcomes.
 
 ## Top 5 things to do next
-1. Double-check all match venues and playing conditions before recording.
-2. Verify player injury news (e.g., Meredith) closer to match time.
-3. Add a standard disclaimer that content is purely cricket analysis under Indian regulations.
-4. Upload BBL and evening match previews earlier in the day.
-5. Take rest to fully recover your voice and health before long recording sessions.
+1. Speak louder and clearly check microphone levels before exporting videos.
+2. Clearly label venue score timelines (newest vs oldest scores) during pitch reports.
+3. Include impact player options and role breakdowns consistently in probable XIs.
+4. Upload overseas league and Big Bash previews earlier (target 9:00 PM).
+5. Address app ban updates briefly to reassure fans without promoting any real-money gaming apps.
