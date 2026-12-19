@@ -850,7 +850,38 @@ def draft_reply(ai, cfg, system_prompt, comment):
         retry = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", retry)).strip()
         if retry and not retry.upper().startswith(("SKIP", "REMOVE")):
             text = retry
+    if not text.upper().startswith("REMOVE"):
+        bad = proga_problem(text)
+        if bad:
+            print(f"  (PROGA check: draft mentions '{bad}', rewriting: {text[:80]})")
+            retry = ai_text(ai, cfg, system_prompt, user_msg + f"\n\nYour draft \"{text}\" breaks the PROGA rules "
+                            f"(it mentions '{bad}'). Rewrite it without naming any app or platform and without any "
+                            "talk of contests, leagues, C/VC picks, prizes, money, deposits, withdrawals, referrals "
+                            "or bonuses.") or ""
+            m = re.search(r"REPLY:\s*(.+)", retry, re.S)
+            retry = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", retry)).strip()
+            if not retry or retry.upper().startswith(("SKIP", "REMOVE")) or proga_problem(retry):
+                print("  (PROGA check: still not safe, so no reply is posted)")
+                return None
+            text = retry
     return text
+
+
+# Hard PROGA safety net: every reply is checked in code before posting, whatever the AI wrote.
+PROGA_TERMS = re.compile(
+    r"dream ?11|my ?11 ?circle|11 ?circle|\bmpl\b|winzo|win ?11|howzat|vision ?11|fan ?fight|ballebaazi|"
+    r"\ba23\b|junglee|rummy|poker|teen ?patti|satta|\bbet(ting|s)?\b|bet365|1xbet|parimatch|casino|\bstake\b|"
+    r"deposit|withdraw|winning amount|cash ?prize|\bprize|refer(ral)? ?code|promo ?code|\bbonus|"
+    r"grand league|\bgl\b|small league|\bh2h\b|head[- ]to[- ]head|mega contest|\bcontest|"
+    r"\bc ?/ ?vc\b|\bcvc\b|c vc|captain[ -]vice|sure team|rank ?1 team|lakh jeet|crore jeet|paisa jeet|"
+    r"paise? (lagao|lagaiye|laga do)|invest karo|telegram pe team|team join karo", re.I)
+
+
+def proga_problem(text):
+    """Returns the risky words if a reply could read as promoting real-money gaming, else ''."""
+    safe = re.sub(r"pais[ae]? (mat|na|nahi|nahin|bilkul mat) lag\w*|free[- ]to[- ]play", "", text, flags=re.I)
+    m = PROGA_TERMS.search(safe)
+    return m.group(0) if m else ""
 
 
 def too_similar(text):
