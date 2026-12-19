@@ -1104,7 +1104,7 @@ def too_similar(text):
     import difflib
     norm = lambda t: re.sub(r"[^\w\s]", "", t.lower()).strip()
     t = norm(text)
-    return len(t) > 12 and any(difflib.SequenceMatcher(None, t, norm(r)).ratio() > 0.75 for r in RECENT_REPLIES)
+    return len(t.split()) > 5 and any(difflib.SequenceMatcher(None, t, norm(r)).ratio() > 0.75 for r in RECENT_REPLIES)
 
 
 def confirm_removal(ai, cfg, comment):
