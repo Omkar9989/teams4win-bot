@@ -1061,7 +1061,7 @@ PROMISE = re.compile(r"agli baar|agle (match|video) (mein|me|se)|aage se|next ti
                      r"jaldi (laayenge|layenge|aayega|daalenge)|video (banayenge|laayenge|aayegi)", re.I)
 STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse badi (taakat|motivation)|"
                    r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
-                   r"stay connected|feedback ke liye shukriya|bohot khushi hui|din ban gaya", re.I)
+                   r"stay connected|feedback ke liye shukriya|bohot khushi hui|din (hi )?ban gaya|pyaar dene ke liye", re.I)
 FUTURE = re.compile(r"\baaj\b|dekhte hain|all the best|best of luck|kal ka match|kaun chalega|kitne banayega", re.I)
 CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|great job|well done|khushi|"
                    r"बधाई|मुबारक|वाह|खुशी|ख़ुशी|क्या बात|🎉|🥳|👏", re.I)
