@@ -712,7 +712,8 @@ def fan_note(fans, comment, cfg):
     notes = []
     every = max(1, int(cfg.get("question_every", 3)))
     video_fresh = not comment.get("video_published") or not match_over(comment.get("video_title", ""),
-                                                                         comment["video_published"])
+                                                                         comment["video_published"],
+                                                                         comment.get("video_id"))
     ask = (not comment.get("followup") and days <= 7 and video_fresh and not comment.get("held")
            and int(hashlib.sha1(comment["id"].encode()).hexdigest(), 16) % every == 0)
     if ask:
@@ -848,10 +849,83 @@ def title_match_date(title, published):
     return None
 
 
-def match_over(title, published):
-    """Has the match this pre-match video is about finished? Uses the date in the title when there is one
-    (match day + until 2 AM IST next day; Test matches 5 days), otherwise upload time + MATCH_OVER_HOURS."""
+MATCH_FILE = BASE / "match_times.json"
+MATCH_TIMES = {}  # video id -> {"start": "YYYY-MM-DDTHH:MM+05:30" or None, "fmt": "T20"...}
+
+
+def match_hours(fmt, title):
+    t = f"{fmt} {title}".lower()
+    if "test" in t:
+        return 5 * 24
+    if "odi" in t or "one day" in t or "50" in fmt:
+        return 9
+    if "t10" in t or "hundred" in t:
+        return 2.5
+    return 4.5  # T20 and default
+
+
+def lookup_match_time(ai, cfg, video_id, title, published):
+    """Ask Gemini with Google Search when this video's match starts. Our videos come out at most ~24h before
+    the match, so only a start time between upload and upload + 26h is accepted. Looked up once per video."""
+    if not video_id or video_id in MATCH_TIMES or ai[0] != "gemini" or age_hours(published) > 48:
+        return
+    MATCH_TIMES[video_id] = {"start": None, "fmt": ""}  # don't try again even if the search fails
+    try:
+        from google.genai import types
+        up = datetime.datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(IST)
+    except (ImportError, ValueError):
+        return
+    question = (f'A cricket YouTube video titled "{title}" was uploaded on {up:%d %b %Y at %I:%M %p} IST. '
+                "It previews a match that starts within about 24 hours after the upload. Search the web for that "
+                "match's scheduled start time. Answer with only one line of JSON: "
+                '{"start_ist": "YYYY-MM-DD HH:MM", "format": "T20|ODI|Test|T10|Hundred"} '
+                'or {"start_ist": null} if you cannot find it.')
+    for model in gemini_models(ai[1], cfg)[:3]:
+        if _MODEL_BLOCKED_UNTIL.get(model, 0) > time.time():
+            continue
+        try:
+            res = ai[1].models.generate_content(
+                model=model, contents=question,
+                config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())],
+                                                   temperature=0, max_output_tokens=1024))
+            m = re.search(r'"start_ist"\s*:\s*"(\d{4}-\d{2}-\d{2}) (\d{1,2}):(\d{2})"', res.text or "")
+            fmt = re.search(r'"format"\s*:\s*"([^"]*)"', res.text or "")
+            if m:
+                start = datetime.datetime.fromisoformat(f"{m.group(1)}T{int(m.group(2)):02d}:{m.group(3)}:00+05:30")
+                if up - datetime.timedelta(hours=2) <= start <= up + datetime.timedelta(hours=26):
+                    MATCH_TIMES[video_id] = {"start": start.isoformat(), "fmt": fmt.group(1) if fmt else ""}
+                    print(f"  (match start found by search: {start:%d %b %I:%M %p} IST)")
+                else:
+                    print(f"  (search gave {start:%d %b %I:%M %p}, not within 24h of upload; ignoring it)")
+            else:
+                print("  (search couldn't find the match time; using upload time instead)")
+            return
+        except Exception as e:
+            print(f"  [{model}] match-time search error: {str(e)[:100]}")
+    time.sleep(cfg.get("seconds_between_ai_calls", 5))
+
+
+def load_match_times():
+    try:
+        MATCH_TIMES.update(json.loads(MATCH_FILE.read_text(encoding="utf-8")) if MATCH_FILE.exists() else {})
+    except ValueError:
+        pass
+
+
+def save_match_times():
+    keep = dict(list(MATCH_TIMES.items())[-300:])
+    MATCH_FILE.write_text(json.dumps(keep, indent=1), encoding="utf-8")
+
+
+def match_over(title, published, video_id=None):
+    """Has the match this pre-match video is about finished? Best: the start time found by web search + the
+    match length. Then a date in the title (until 2 AM IST next day). Else upload time + MATCH_OVER_HOURS."""
     now = datetime.datetime.now(IST)
+    info = MATCH_TIMES.get(video_id or "") or {}
+    if info.get("start"):
+        end = datetime.datetime.fromisoformat(info["start"]) + datetime.timedelta(
+            hours=match_hours(info.get("fmt", ""), title or ""))
+        return now >= end
     days = 5 if re.search(r"\btest\b", title or "", re.I) else 1
     d = title_match_date(title or "", published or "")
     if d:
@@ -878,7 +952,11 @@ def draft_reply(ai, cfg, system_prompt, comment):
                     f'{vh % 24} hours ago; now it is {now_ist}). Use the title to understand what match, teams or '
                     "players they're talking about. Don't state match results or facts that aren't in the title or "
                     "the comment.\n")
-        if match_over(comment["video_title"], comment.get("video_published", "")):
+        info = MATCH_TIMES.get(comment.get("video_id", "")) or {}
+        if info.get("start"):
+            context += (f'The match starts {datetime.datetime.fromisoformat(info["start"]):%d %b at %I:%M %p} IST '
+                        "(found by web search).\n")
+        if match_over(comment["video_title"], comment.get("video_published", ""), comment.get("video_id")):
             context += ("Your videos are pre-match analysis, so THIS MATCH IS ALREADY OVER and the video's picks are "
                         "out of date. Don't talk about the match as upcoming or live ('aaj kaun chalega', 'dekhte hain "
                         "kya hota hai', 'all the best'), and don't send them to this video for current info. React to "
@@ -1011,6 +1089,7 @@ def main():
     fans = load_fans()
     RECENT_REPLIES.extend(fans.get("recent_r", [])[-8:])  # wording from earlier runs too
     load_good()
+    load_match_times()
     global MAX_THREAD_REPLIES
     MAX_THREAD_REPLIES = int(cfg.get("max_replies_per_thread", 4))
     system_prompt = build_system_prompt(cfg, style_examples)
@@ -1029,6 +1108,7 @@ def main():
         print(f"\nComment by {c['author']}" + (f" ({old} days old)" if old > 7 else "") + f": {c['text'][:200]}")
         try:
             c["video_title"], c["video_published"] = video_info(yt, c.get("video_id", ""))
+            lookup_match_time(ai, cfg, c.get("video_id", ""), c["video_title"], c["video_published"])
             c["fan_note"] = fan_note(fans, c, cfg)
             draft = draft_reply(ai, cfg, system_prompt, c)
             to_remove = bool(draft) and draft.upper().startswith("REMOVE")
@@ -1191,6 +1271,7 @@ def main():
         save_backlog(backlog)
         save_fans(fans)
         save_good()
+        save_match_times()
 
     posted, removed, skipped = stats["posted"], stats["removed"], stats["skipped"]
     print(f"\nDone. Replied {posted}, approved {stats.get('approved', 0)}, removed {removed}, skipped {skipped}.")
