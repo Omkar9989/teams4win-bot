@@ -1016,6 +1016,9 @@ def draft_reply(ai, cfg, system_prompt, comment):
         text = retry
     if not text.upper().startswith("REMOVE"):
         text = fix_names(text, comment.get("author", ""))
+        if MONEY_WIN.search(comment.get("text", "")) and CHEER.search(text):
+            print("  (still celebrating a money win after rewrites, so no reply is posted)")
+            return None
         bad = proga_problem(text)
         if bad:
             print(f"  (PROGA check: draft mentions '{bad}', rewriting: {text[:80]})")
@@ -1056,10 +1059,11 @@ STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse bad
                    r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
                    r"stay connected|feedback ke liye shukriya|bohot khushi hui|din ban gaya", re.I)
 FUTURE = re.compile(r"\baaj\b|dekhte hain|all the best|best of luck|kal ka match|kaun chalega|kitne banayega", re.I)
-CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|great job|well done|🎉|🥳", re.I)
-MONEY_WIN = re.compile(r"(jit|jeet|jita|jeeta|win|won|profit|fayda|kamaye?)\w*.{0,25}(\d+\s*(k|lakh|lac|cr|crore|"
-                       r"rs|rupee|rupay|₹)|\d{3,})|(\d+\s*(k|lakh|lac|rs|rupee|rupay|₹)|\d{3,}).{0,25}"
-                       r"(jit|jeet|jita|jeeta|win|won|profit)", re.I)
+CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|great job|well done|khushi|"
+                   r"बधाई|मुबारक|वाह|खुशी|ख़ुशी|क्या बात|🎉|🥳|👏", re.I)
+_WINW = r"(jit|jeet|jita|jeeta|win|won|profit|fayda|kamaye?|जीत|जीता|जीते|जिता|जिते|कमा|प्रॉफिट|फायदा)"
+_AMT = r"(\d[\d,]*\s*(k|lakh|lac|cr|crore|rs|rupee|rupay|₹|लाख|करोड़|रुपये|रुपए)|\d{3,}|[०-९]{3,})"
+MONEY_WIN = re.compile(_WINW + r"\w*.{0,40}" + _AMT + "|" + _AMT + r".{0,40}" + _WINW, re.I)
 
 
 def quality_problem(text, comment, over):
