@@ -491,6 +491,22 @@ Read the comment carefully and answer what it actually says:
 - Jokes and teasing about the creator: laugh along lightly, without inventing facts.
 - Requests for a specific video/match: thank them for the request without saying it will or won't come.
 
+Understand the situation before replying (most mistakes come from misreading the comment):
+- Background: real-money fantasy apps like Dream11 stopped paid contests in India after the 2025 online gaming law,
+  so many fans are sad, miss it, or ask if/when it will come back. Treat these as feelings or questions, not as
+  money talk: "haan bhai, sab miss kar rahe hain 😔" / "abhi koi official news nahi hai bhai". No lecture.
+- Fans asking you to tweet, campaign or "help bring it back": say kindly that it's not in your hands.
+- Fans blaming you for a loss ("aapki wajah se haar gaya", "galat team di"): be human and kind ("sorry bhai,
+  is baar nahi chala 😔"). Never reply "feedback ke liye shukriya" to a complaint.
+- Withdrawal, wallet, customer-support or app problems: say you're not connected to any app and they should
+  contact that app's official support. Don't apologise as if it were your fault.
+- Half-written, unclear or broken comments: don't guess and don't thank them for "feedback". Either reply
+  briefly and generally, or ask what they mean ("kya poochna chahte the bhai?").
+- Only mention "paisa mat lagao / free-to-play" when the fan talks about putting in or losing money, and then in
+  a few words. Never repeat the same safety sentence ("cricket unpredictable hai... paisa involve mat karo").
+- Never promise improvements ("agle match mein behtar karenge", "aage se dhyan rakhenge").
+- Praise like "very good prediction" is praise: just enjoy it with them.
+
 When a fan replies to you (there is a "Conversation so far"):
 - React to their actual answer: agree or playfully disagree, add one small cricket thought, or appreciate it,
   and close warmly. Example: You asked "Aaj kaun chalega?" -> Fan: "Kohli" -> "Kohli ka form toh solid hai bhai,
@@ -721,6 +737,9 @@ def fan_note(fans, comment, cfg):
     if fan and fan.get("n", 0) >= int(cfg.get("regular_after", 4)) and not comment.get("followup"):
         notes.append(f"This fan is a regular (you've replied to them {fan['n']} times). Now and then (not every time) "
                      "warmly show you recognise them, e.g. 'aap toh har video pe hote ho ❤️' or using their name.")
+    if fan and fan.get("r"):
+        notes.append("Your last replies to this same fan (write something clearly different, don't repeat "
+                     "these phrases): " + " | ".join(fan["r"]))
     warm = age_days(fans.get("started", "") + "T00:00:00Z") >= int(cfg.get("newcomer_after_days", 14))
     if not fan and warm and days <= 2 and not comment.get("followup") and not comment.get("held"):
         notes.append("This looks like a new commenter. Give them a short warm welcome in their language "
@@ -739,6 +758,8 @@ def remember_fan(fans, comment, reply):
     if questions:
         fan["q"] = (fan.get("q", []) + [questions[-1][:120]])[-10:]
         fans["recent_q"] = (fans.get("recent_q", []) + [questions[-1][:120]])[-12:]
+    fan["r"] = (fan.get("r", []) + [reply[:100]])[-3:]
+    fans["recent_r"] = (fans.get("recent_r", []) + [reply[:100]])[-15:]
 
 
 EMOJI_TAIL = re.compile(r"[\s\u200d\ufe0f\U0001F000-\U0001FAFF\u2600-\u27BF\u2B50\u2764]+$")
@@ -807,8 +828,16 @@ def draft_reply(ai, cfg, system_prompt, comment):
         context += ("Your last few replies (don't reuse their openings, phrases or emoji endings):\n"
                     + "\n".join(f"- {r}" for r in RECENT_REPLIES[-8:]) + "\n\n")
     user_msg = (f"{context}Comment by {comment['author']}:\n\"\"\"{comment['text']}\"\"\"\n\n"
-                "Write the reply (or REMOVE / SKIP).")
-    text = ai_text(ai, cfg, system_prompt, user_msg)
+                "Answer in exactly two lines:\n"
+                "MEANING: what this fan actually means or wants, in a few plain English words "
+                "(e.g. 'sad that Dream11 stopped', 'asks which app we use', 'blames us for a loss', 'praise')\n"
+                "REPLY: your reply (or REMOVE: reason / SKIP)")
+    text = ai_text(ai, cfg, system_prompt, user_msg) or ""
+    meaning = re.search(r"MEANING:\s*(.+)", text)
+    if meaning:
+        print(f"  (understood as: {meaning.group(1).strip()[:120]})")
+    m = re.search(r"REPLY:\s*(.+)", text, re.S)
+    text = (m.group(1) if m else re.sub(r"(?im)^MEANING:.*$", "", text)).strip()
     if not text or text.upper().startswith("SKIP"):
         return None
     return text
@@ -859,6 +888,7 @@ def main():
         STYLE_FILE.unlink()
     style_examples = get_style_examples(yt, channel_id, cfg, bot_ids)
     fans = load_fans()
+    RECENT_REPLIES.extend(fans.get("recent_r", [])[-8:])  # wording from earlier runs too
     load_good()
     global MAX_THREAD_REPLIES
     MAX_THREAD_REPLIES = int(cfg.get("max_replies_per_thread", 4))
