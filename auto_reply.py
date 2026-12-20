@@ -240,6 +240,10 @@ BASE_GLOSSARY = [
     "'Screen pe aa jao' = show your face on camera; 'face se screen/naam chhup raha' = your face-cam hides the info.",
     "'Mehnat ko salam' or 'salute' = praise for your hard work.",
     "'1st like / 1st comment' = they're proud to be early.",
+    "App problems (withdrawal stuck, money not credited, account frozen, app not opening, which app to use): the "
+    "channel promotes no gaming app and gives no app support, because of PROGA. Reply briefly and kindly that you "
+    "aren't connected to any app and can't help with it; they can contact that app's own support. Never give "
+    "troubleshooting tips, never name or discuss the app, and no anti-gambling lecture.",
     "'Money' or 'Mony' next to a player is usually Beth Mooney's name misspelt, not money: only treat it as money talk "
     "when the fan clearly talks about rupees, winning or losing.",
     "For a regular fan's usual 'good morning' or 'nice', a short, normal reply is best; don't praise their loyalty "
@@ -270,8 +274,18 @@ def record_exchange(comment, reply):
                                "meaning": comment.get("meaning", ""), "reply": reply[:200]})
 
 
+def safe_lessons():
+    """Learned lessons, minus any that touch apps, money or contests: PROGA rules are fixed and can't be learned away."""
+    out = []
+    for x in LEARN["lessons"]:
+        t = x["lesson"] if isinstance(x, dict) else x
+        if not proga_problem(t) and not re.search(r"tech support|troubleshoot|glitch|platform|\bapps?\b", t, re.I):
+            out.append(t)
+    return out
+
+
 def lessons_block():
-    lines = BASE_GLOSSARY + [x["lesson"] if isinstance(x, dict) else x for x in LEARN["lessons"]]
+    lines = BASE_GLOSSARY + safe_lessons()
     return ("How to read what fans mean (learned from past mistakes; use these when understanding a comment):\n"
             + "\n".join(f"- {x}" for x in lines) + "\n")
 
@@ -297,7 +311,9 @@ def review_understanding(ai, cfg):
               f"{listing}\n\nLessons already known:\n{known}\n\n"
               "Write up to 6 NEW short, general lessons that would prevent these misunderstandings in future (one line "
               "each, like: \"'X' means Y\" or \"When a fan says ..., they usually mean ...\"). Only real, reusable "
-              "lessons; nothing about money games beyond understanding them; no fan names. Be strict: also count "
+              "lessons; no fan names. Never write a lesson about helping with, explaining, recommending or "
+              "troubleshooting any gaming or fantasy app (withdrawals, glitches, accounts): the channel gives no app "
+              "support and promotes no app because of PROGA, and those rules are fixed. Be strict: also count "
               "replies that missed the point, lectured when nobody asked, were over-the-top or generic, or didn't fit "
               "the fan's tone, and write lessons for those too. If there were no "
               "misunderstandings, answer NONE. Answer with one lesson per line starting with '- '.")
