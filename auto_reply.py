@@ -256,7 +256,10 @@ def load_lessons():
 
 
 def save_lessons():
-    LEARN["exchanges"] = LEARN["exchanges"][-60:]
+    extra = len(LEARN["exchanges"]) - 60
+    if extra > 0:
+        LEARN["exchanges"] = LEARN["exchanges"][-60:]
+        LEARN["reviewed_upto"] = max(0, LEARN.get("reviewed_upto", 0) - extra)
     LEARN["lessons"] = LEARN["lessons"][-40:]
     LESSONS_FILE.write_text(json.dumps(LEARN, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -278,9 +281,11 @@ def review_understanding(ai, cfg):
     misunderstandings, and writes short lessons that are added to the prompt from then on."""
     today = time.strftime("%Y-%m-%d", time.gmtime())
     ex = LEARN["exchanges"]
-    if LEARN.get("last_review") == today or len(ex) < 10:
-        return
-    LEARN["last_review"] = today
+    new_since = len(ex) - LEARN.get("reviewed_upto", 0) if LEARN.get("reviewed_upto", 0) <= len(ex) else len(ex)
+    if time.time() - LEARN.get("last_review_at", 0) < 12 * 3600 or new_since < 10:
+        return  # twice a day at most, and only when there are at least 10 new replies to learn from
+    LEARN["last_review"], LEARN["last_review_at"] = today, time.time()
+    LEARN["reviewed_upto"] = len(ex)
     sample = ex[-40:]
     listing = "\n".join(f"{i + 1}. Video: {e['video']}\n   Fan: {e['comment']}\n   Understood as: {e['meaning']}\n"
                          f"   Reply: {e['reply']}" for i, e in enumerate(sample))
@@ -304,6 +309,8 @@ def review_understanding(ai, cfg):
     new = [ln.strip()[2:].strip() for ln in (text or "").splitlines() if ln.strip().startswith("- ")]
     new = [x[:220] for x in new if x and "NONE" not in x.upper()][:6]
     if new:
+        known_l = {(y["lesson"] if isinstance(y, dict) else y).lower() for y in LEARN["lessons"]}
+        new = [x for x in new if x.lower() not in known_l]
         LEARN["lessons"].extend({"lesson": x, "added": today} for x in new)
         print("Learned from yesterday's replies:\n" + "\n".join(f"  - {x}" for x in new))
     else:
@@ -1159,6 +1166,14 @@ MONEY_WIN = re.compile(_WINW + r"\w*.{0,40}(" + _AMT + r"|\d{2,}|rank|\bgl\b|gra
                        + r"|\b(i|maine|mai|main|me|hum|humne)\b.{0,15}\b(won|win|jeet\w*|jit\w*)\b", re.I)
 
 
+LECTURE = re.compile(r"pais[ae]? (mat|na) (lag|involve)|paisa involve|money involve|free[- ]to[- ]play|bina paise|"
+                     r"paise? (wale|lagane wale) (game|app)|money app|real[- ]money|door (hi )?reh", re.I)
+MONEY_TALK = re.compile(r"pais[ae]|rupe|rupay|₹|\brs\.?\s*\d|\d+\s*(k|lakh|lac|cr)\b|withdraw|deposit|wallet|"
+                        r"\bapp\b|aap pe|platform|dream ?11|my ?11|11 ?circle|\bmpl\b|winzo|win ?11|hero ?11|"
+                        r"\bbet|satta|jeet|jit|\bwin|\bwon|loss|haar|ban\b|band|bank|freez|account|kamai|"
+                        r"पैस|रुपय|जीत|ऐप|बैंक", re.I)
+
+
 def quality_problem(text, comment, over):
     """Catches the mistakes that make replies sound wrong or robotic. Returns a reason or ''."""
     if PROMISE.search(text):
@@ -1167,6 +1182,9 @@ def quality_problem(text, comment, over):
         return f"it uses the robotic stock phrase '{STOCK.search(text).group(0)}'; say it the way a real person would"
     if MONEY_WIN.search(comment.get("text", "")) and CHEER.search(text):
         return "it celebrates someone winning money, which you must never do; stay neutral and talk about the match"
+    if LECTURE.search(text) and not MONEY_TALK.search(comment.get("text", "")):
+        return ("it lectures about money ('" + LECTURE.search(text).group(0) + "') but the fan never talked about "
+                "money; re-read what they actually said (a player name like 'Mooney' is not money) and reply to that")
     if over and FUTURE.search(text):
         return f"this match is already over but the reply says '{FUTURE.search(text).group(0)}' as if it were upcoming"
     dev = len(re.findall(r"[\u0900-\u097F]", comment.get("text", "")))
