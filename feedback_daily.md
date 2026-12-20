@@ -1,36 +1,37 @@
 # Daily viewer review
 
-_19 Dec 2026, 02:47 PM IST · 102 comments · last 1 days_
+_20 Dec 2026, 02:16 PM IST · 64 comments · last 1 days_
 
 ## Overall mood
-Viewers appreciate the detailed stats and player analysis, though many are frustrated and anxious due to recent fantasy app suspensions in India. 
+Appreciative and supportive, though viewers express strong anxiety about fantasy app bans, withdrawal issues, and bank account freezes.
 
 ## What viewers love
-- Adding last 5 matches and venue head-to-head records: *"Thanks Bro last 5matches record show karne ke liye"*
-- Brave and accurate player predictions that help improve fantasy ranks.
+- Detailed stats like *"Last 5 AT VENUE"* and head-to-head records.
+- Loyal fans who drop early likes and comments: *"mai sabse pahle mai like ka button dabata hu"*
 
 ## Complaints and problems
-- Confusion about pitch behavior going opposite to predictions (e.g., expecting pace and spinners taking wickets).
-- Frustration over missing impact players or specific squad details in team analysis.
-- Low audio volume in some segments.
+- About 10 comments complain about fantasy apps withholding money or failing to process payouts: *"withdrawal nhi de raha eska app mere pese nhi nikal rahe"*.
+- Worries that recent regulations caused a *"downfall"*.
+- Video pacing issues: *"aap ki स्पीड ज्यादा है बोलने की थोड़ा आराम से बता दिया करो"*.
 
 ## Requests and suggestions
-- Women's domestic cricket coverage: *"Ek australian women domestic WNCL odi chal raha uspe bhi video chahiye bhai"*
-- Investment and bankroll strategy advice for leagues.
-- Clearer venue score breakdowns (highlighting latest scores).
-- Earlier upload timings for BBL and international matches (by 9 PM).
+- Clearer visual markers for 1st vs 2nd innings data in player stats: *"kon se inning ka hai ye samaj aaya to thoda to farak padega"*
+- Coverage for specific series like India Women vs South Africa Women.
+- Guidance on legal fantasy platforms and avoiding bank freezes (Note: Cannot be covered under India's online gaming law, PROGA).
 
 ## Common questions
-- Which apps to use now that Dream11 is unavailable? (Note: Paid-contest recommendations cannot be covered under India's online gaming law PROGA).
-- When will the suspended fantasy apps return?
+- Which apps are safe to play on now?
+- How to avoid bank account freezes?
+- Will stuck fantasy funds be recovered?
 
 ## Video-by-video notes
-- **THU vs SIX / ILT20 matches**: Viewers discussed incorrect pitch reads and missing impact player mentions.
-- **Dream 11 status videos**: High engagement regarding app bans and legal updates.
+- **SCO vs HUR BBL:** Viewers discussed player injuries (*"R.meredith nahi khelega"*) and suggested adding inning-wise stat markers.
+- **Dream 11 Wapas nhi aaega:** Sparked heavy discussions about platform shutdowns and trapped user funds.
+- **SA-W vs IND-W ODI:** Multiple comments asking which alternative apps to use safely.
 
 ## Top 5 things to do next
-1. Explain venue stats clearly by highlighting the most recent scores first.
-2. Double-check pitch conditions and include impact player predictions.
-3. Increase voice volume during recording.
-4. Upload preview videos earlier (around 9 PM).
-5. Address app-ban concerns gently by reminding viewers that the channel focuses strictly on entertainment and cricket analysis.
+1. Speak a bit slower in match analysis videos.
+2. Add clear brackets or markers to distinguish 1st and 2nd innings player stats.
+3. Address the fantasy app ban situation with a general disclaimer advising caution and compliance with local laws.
+4. Continue spotlighting venue stats and head-to-head data, which fans praise.
+5. Remind viewers that the channel focuses purely on cricket analysis and entertainment, steering clear of app promotions.
