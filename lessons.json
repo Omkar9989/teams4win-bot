@@ -27,48 +27,6 @@
  ],
  "exchanges": [
   {
-   "comment": "5 din ho gaye pese ko abi tak nhi nikala",
-   "video": "SCO vs HUR Dream11 Prediction | PS vs HH | BBL 7th Match | Perth Scorchers vs Hobart Hurri",
-   "meaning": "still complaining that their money is stuck and not withdrawing from the app",
-   "reply": "Bhai maine pehle bhi bataya, in sabhi apps aur transactions se mera koi lena-dena nahi hai, unke customer support se baat karo"
-  },
-  {
-   "comment": "Bhai ab match khel kar bhi koi fayda nahi hai.. kuchh milna to hai nahi to kya matlab aapke video dekh ke",
-   "video": "ADF vs RTD Dream11 Team, ADF vs RTD Dream11 Prediction, Amsterdam Flames vs Rotterdam Dock",
-   "meaning": "sad that fantasy apps stopped paid contests",
-   "reply": "Sahi baat hai bhai, ab wo maza nahi raha. Par cricket ka pyaar aur match ka excitement toh wahi hai"
-  },
-  {
-   "comment": "❤",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "praise",
-   "reply": "❤❤"
-  },
-  {
-   "comment": "Lineup aane ke baad bhi upar niche kar dete hai",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "complains that fantasy lineups change even after the toss",
-   "reply": "Arre bhai, toss ke baad changes se toh sabka plan kharab ho jata hai 😄 Cricket mein ye sab chalta rehta hai!"
-  },
-  {
-   "comment": "Match up to hoga na",
-   "video": "GLG vs ECR Dream11 Team, GLG vs ECR Dream11 Prediction, Glasgow Cosmics vs Edinburgh Castl",
-   "meaning": "asking if player matchups are included in the analysis",
-   "reply": "Haan bhai, player matchups aur puri analysis video mein shamil ki hai 👍"
-  },
-  {
-   "comment": "Hi",
-   "video": "ENG-W vs IRE-W Dream11 Team, ENG W vs IRE W Dream11 Prediction, England vs Ireland Dream11",
-   "meaning": "Simple greeting from a fan",
-   "reply": "Hi brother! Hope you are doing well"
-  },
-  {
-   "comment": "Bhai double hadder match me ek hi pich use krte h dono matchs me",
-   "video": "GLG vs ECR Dream11 Team, GLG vs ECR Dream11 Prediction, Glasgow Cosmics vs Edinburgh Castl",
-   "meaning": "Asking if the same pitch is used for both matches in a double-header.",
-   "reply": "Haan bhai, kabhi ek hi pitch use hoti hai aur kabhi alag, ye venue aur pitch conditions pe depend karta hai"
-  },
-  {
    "comment": "सर आपसे बात करनी है कैसे करे",
    "video": "GLG vs ECR Dream11 Team, GLG vs ECR Dream11 Prediction, Glasgow Cosmics vs Edinburgh Castl",
    "meaning": "wants to contact or talk to the creator",
@@ -385,9 +343,51 @@
    "video": "ADKR vs GG Final Dream11 Prediction | Abu Dhabi Knight Riders vs Gulf Giants | ILT20 2026 ",
    "meaning": "fan says they are in total loss in fantasy and wants tips",
    "reply": "Bhai, fantasy mein loss se bura lagta hai, isiliye humesha fun ke liye hi khelo aur paisa mat lagao"
+  },
+  {
+   "comment": "Pak bowling me 35 over ke bad broadcast issue chal Raha tha isliye kahi mention nahi hai",
+   "video": "WI-W vs PAK-W 3rd ODI Dream11 Prediction | West Indies Women vs Pakistan Women Today Match",
+   "meaning": "shares technical info about a broadcast issue during the match",
+   "reply": "Thanks bhai, sahi bataya"
+  },
+  {
+   "comment": "Super ❤❤❤❤",
+   "video": "WI-W vs PAK-W 3rd ODI Dream11 Prediction | West Indies Women vs Pakistan Women Today Match",
+   "meaning": "praise",
+   "reply": "thank you bhai ❤️"
+  },
+  {
+   "comment": "@Teams4win bhai geniunely pata hai kyu apke analysis se pese kamata hu orr bandi sirf udati hai too tabhiii love you soo much bass one lines top 5 prediction",
+   "video": "ADKR vs GG Final Dream11 Prediction | Abu Dhabi Knight Riders vs Gulf Giants | ILT20 2026 ",
+   "meaning": "fan appreciates the analysis saying it helps them save money while joking about their girlfriend spending it",
+   "reply": "❤️"
+  },
+  {
+   "comment": "Very nice🎉🎉🎉",
+   "video": "WI-W vs PAK-W 3rd ODI Dream11 Prediction | West Indies Women vs Pakistan Women Today Match",
+   "meaning": "praise",
+   "reply": "Shukriya Naresh bhai, dil se thanks ❤️"
+  },
+  {
+   "comment": "Good night sir ji👍💯❤❤❤",
+   "video": "WI-W vs PAK-W 3rd ODI Dream11 Prediction | West Indies Women vs Pakistan Women Today Match",
+   "meaning": "wishing good night with heart and thumbs up emojis",
+   "reply": "Good night Naresh bhai, sapne mein bhi cricket chal raha hai kya 😂"
+  },
+  {
+   "comment": "Very nice sir ji👍💯❤❤",
+   "video": "ADKR vs GG Final Dream11 Prediction | Abu Dhabi Knight Riders vs Gulf Giants | ILT20 2026 ",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Aapka support hi humein aur behtar kaam karne ki taqat deta hai! 😊"
+  },
+  {
+   "comment": "Good night sir ji👍💯❤❤",
+   "video": "ADKR vs GG Final Dream11 Prediction | Abu Dhabi Knight Riders vs Gulf Giants | ILT20 2026 ",
+   "meaning": "wishing good night with warm appreciation",
+   "reply": "Good night Naresh bhai, acche se rest karo 🌙"
   }
  ],
  "last_review": "2026-12-20",
  "last_review_at": 1797760462.991011,
- "reviewed_upto": 12
+ "reviewed_upto": 5
 }
