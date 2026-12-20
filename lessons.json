@@ -1,48 +1,31 @@
 {
- "lessons": [],
+ "lessons": [
+  {
+   "lesson": "When a fan types a string of contrasting or mixed emojis (like laughing and crying together), it represents lighthearted banter or a playful mood rather than a serious emotional state.",
+   "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan uses a playful tone about a match being their \"favorite,\" avoid taking it as a serious team loyalty question and match their lighthearted energy.",
+   "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan points out a correction regarding their gender (e.g., \"Main bhai nahi hu\"), ensure the reply acknowledges it smoothly without awkwardly over-explaining.",
+   "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan mentions a specific player's injury reason (\"Right hand pain\"), treat it as a tactical query about the playing XI rather than lecturing on toss updates.",
+   "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan asks a practical question about double-header logistics (like pitch usage), answer the technical query directly rather than giving a generic appreciation reply.",
+   "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan asks about platform features or technical glitches (like app withdrawals), do not default to an anti-gambling disclaimer if they are simply seeking tech support or venting about a third-party app.",
+   "added": "2026-12-20"
+  }
+ ],
  "exchanges": [
-  {
-   "comment": "Dream 11 m kuch rha ni aap kyu perdiction k piche pde ho ..bs kro ar kuch kam dekho ar hme bhi dekhne do",
-   "video": "PAK-W vs HK-W Dream11 Team, PAK W vs HK W Dream11 Prediction, Pakistan vs Hong KongT20 Pre",
-   "meaning": "says fantasy apps have no scope now and tells us to stop making predictions and focus on other work",
-   "reply": "Arre bhai, hum toh bas cricket ki analysis aur fun ke liye videos banate hain, baki aapki baat bilkul sahi hai 🙌"
-  },
-  {
-   "comment": "❤❤",
-   "video": "PAK-W vs HK-W Dream11 Team, PAK W vs HK W Dream11 Prediction, Pakistan vs Hong KongT20 Pre",
-   "meaning": "pure love and appreciation",
-   "reply": "❤️❤️"
-  },
-  {
-   "comment": "Prize money tho hai nahi tho kya faida",
-   "video": "SL-W vs BAN-W Dream11 Team,SL W vs BAN W Dream11 Prediction, Sri Lanka vs Bangladesh T20i ",
-   "meaning": "disappointed that paid contests are not available",
-   "reply": "Arre bhai, asli maza toh bas cricket ka aur game ko enjoy karne ka hota hai 😄"
-  },
-  {
-   "comment": "Bhai bahut loss pr hu",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "says they are in heavy loss",
-   "reply": "Arre bhai, sunkar bura laga 😔 Aise time pe thoda sambhal ke raho aur bas game ko enjoy karo yaar ❤️"
-  },
-  {
-   "comment": "The first two minutes is great analysis😂😂.",
-   "video": "SL-W vs BAN-W Dream11 Team,SL W vs BAN W Dream11 Prediction, Sri Lanka vs Bangladesh T20i ",
-   "meaning": "praise",
-   "reply": "Arre bhai, shuruat achhi ho toh poora maza aa jata hai 😂 Shukriya!"
-  },
-  {
-   "comment": "Good presentation brother I'm from Telangana Hyderabad",
-   "video": "SL-W vs BAN-W Dream11 Team,SL W vs BAN W Dream11 Prediction, Sri Lanka vs Bangladesh T20i ",
-   "meaning": "praise",
-   "reply": "Arre Hyderabad se ho bhai"
-  },
-  {
-   "comment": "Bhai kaha pe khele",
-   "video": "ADF vs RTD Dream11 Team, ADF vs RTD Dream11 Prediction, Amsterdam Flames vs Rotterdam Dock",
-   "meaning": "asks which app to play on",
-   "reply": "Bhai, hum sirf cricket analysis aur fun ke liye videos banate hain. Aap kisi bhi free-to-play app pe bas mazze ke liye khel sakte ho 👍"
-  },
   {
    "comment": "Bhai Ab To Dream11 per Kuch Nahi mil Raha To kyu Video bana raho Ho 😂😂😂😂😂",
    "video": "ADF vs RTD Dream11 Team, ADF vs RTD Dream11 Prediction, Amsterdam Flames vs Rotterdam Dock",
@@ -360,7 +343,51 @@
    "video": "BR vs TKR Dream11 Team, BR vs TKR Dream11 Prediction, Barbados Tridents vs Trinbago Knight",
    "meaning": "requests video coverage for Women CPL matches",
    "reply": "Arre bhai, thoda late ho gaye reply karne mein, par Women CPL ke request ke liye shukriya 🙏"
+  },
+  {
+   "comment": "❤😂🎉🎉😂",
+   "video": "BR vs TKR Dream11 Team, BR vs TKR Dream11 Prediction, Barbados Tridents vs Trinbago Knight",
+   "meaning": "happy reaction and support with playful emojis",
+   "reply": "Arre Subhash bhai, itne saare festive emojis dekh ke ekdum se maza aa gaya ❤️"
+  },
+  {
+   "comment": "😅😮😢🎉😂😂❤😂😂😂🎉🎉",
+   "video": "BR vs TKR Dream11 Team, BR vs TKR Dream11 Prediction, Barbados Tridents vs Trinbago Knight",
+   "meaning": "laughing and joking around with mixed emojis",
+   "reply": "Arre Subhash bhai, lagta hai saare alag-alag expressions ek hi comment mein nikal aaye 😂 Maza aa gaya dekh ke!"
+  },
+  {
+   "comment": "Very nice production 👍👍🤑🤑",
+   "video": "BR vs TKR Dream11 Team, BR vs TKR Dream11 Prediction, Barbados Tridents vs Trinbago Knight",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Production pasand aayi yeh sunkar bahut achha laga!"
+  },
+  {
+   "comment": "❤❤",
+   "video": "BR vs TKR Dream11 Team, BR vs TKR Dream11 Prediction, Barbados Tridents vs Trinbago Knight",
+   "meaning": "love and support through heart emojis",
+   "reply": "❤️❤️"
+  },
+  {
+   "comment": "Bhy ab dream 11 me kuch milta he ya nahi vining 0 dikta he....",
+   "video": "IND-W vs PAK-W Dream11 Team, IND W vs PAK W Dream11 Prediction, India vs Pakistan Women Pr",
+   "meaning": "sad about app changes and zero winnings",
+   "reply": "Arre bhai, ab toh wahan sab band hi ho gaya hai, bas maze ke liye free wale games hi bache hain 😄"
+  },
+  {
+   "comment": "Pitch report dijye sir please",
+   "video": "IND-W vs PAK-W Dream11 Team, IND W vs PAK W Dream11 Prediction, India vs Pakistan Women Pr",
+   "meaning": "asks for the pitch report for the match",
+   "reply": "Pitch report ke liye shukriya bhai, purani video mein details share ki thin"
+  },
+  {
+   "comment": "Bhai women CPL ka video bhi dena",
+   "video": "IND-W vs PAK-W Dream11 Team, IND W vs PAK W Dream11 Prediction, India vs Pakistan Women Pr",
+   "meaning": "requested a video for women CPL",
+   "reply": "Arre bhai, itne din baad reply kar rahe hain, par CPL ke liye request bhejne ke liye shukriya"
   }
  ],
- "last_review": "2026-12-20"
+ "last_review": "2026-12-20",
+ "last_review_at": 1797760462.991011,
+ "reviewed_upto": 53
 }
