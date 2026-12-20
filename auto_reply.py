@@ -240,6 +240,10 @@ BASE_GLOSSARY = [
     "'Screen pe aa jao' = show your face on camera; 'face se screen/naam chhup raha' = your face-cam hides the info.",
     "'Mehnat ko salam' or 'salute' = praise for your hard work.",
     "'1st like / 1st comment' = they're proud to be early.",
+    "'Money' or 'Mony' next to a player is usually Beth Mooney's name misspelt, not money: only treat it as money talk "
+    "when the fan clearly talks about rupees, winning or losing.",
+    "For a regular fan's usual 'good morning' or 'nice', a short, normal reply is best; don't praise their loyalty "
+    "every time.",
     "'Aaj' and 'kal' in a comment mean relative to when THEY wrote it, not today.",
 ]
 
@@ -288,7 +292,9 @@ def review_understanding(ai, cfg):
               f"{listing}\n\nLessons already known:\n{known}\n\n"
               "Write up to 6 NEW short, general lessons that would prevent these misunderstandings in future (one line "
               "each, like: \"'X' means Y\" or \"When a fan says ..., they usually mean ...\"). Only real, reusable "
-              "lessons; nothing about money games beyond understanding them; no fan names. If there were no "
+              "lessons; nothing about money games beyond understanding them; no fan names. Be strict: also count "
+              "replies that missed the point, lectured when nobody asked, were over-the-top or generic, or didn't fit "
+              "the fan's tone, and write lessons for those too. If there were no "
               "misunderstandings, answer NONE. Answer with one lesson per line starting with '- '.")
     try:
         text = ai_text(ai, cfg, "You are a careful reviewer of Indian cricket fan comments.", prompt, temperature=0.3)
@@ -817,7 +823,8 @@ def fan_note(fans, comment, cfg):
              if asked else ""))
     else:
         notes.append("Don't end this reply with a question.")
-    if fan and fan.get("n", 0) >= int(cfg.get("regular_after", 4)) and not comment.get("followup"):
+    if (fan and fan.get("n", 0) >= int(cfg.get("regular_after", 4)) and not comment.get("followup")
+            and int(hashlib.sha1((comment["id"] + "r").encode()).hexdigest(), 16) % 4 == 0):  # only now and then
         notes.append(f"This fan is a regular (you've replied to them {fan['n']} times). Now and then (not every time) "
                      "warmly show you recognise them, e.g. 'aap toh har video pe hote ho ❤️' or using their name.")
     if fan and fan.get("r"):
@@ -1140,7 +1147,9 @@ PROMISE = re.compile(r"agli baar|agle (match|video) (mein|me|se)|aage se|next ti
                      r"jaldi (laayenge|layenge|aayega|daalenge)|video (banayenge|laayenge|aayegi)", re.I)
 STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse badi (taakat|motivation)|"
                    r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
-                   r"stay connected|feedback ke liye shukriya|bohot khushi hui|din (hi )?ban gaya|pyaar dene ke liye", re.I)
+                   r"stay connected|feedback ke liye shukriya|bohot khushi hui|din (hi )?ban (gaya|jata)|pyaar dene ke liye|"
+                   r"asli ta+q?a?k?at|sabse badi ta+k?q?at|dil khush ho|motivation de|support banaye rakh|aise hi support|"
+                   r"constant (pyaar|support)|loyalty", re.I)
 FUTURE = re.compile(r"\baaj\b|dekhte hain|all the best|best of luck|kal ka match|kaun chalega|kitne banayega", re.I)
 CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|great job|well done|khushi|"
                    r"बधाई|मुबारक|वाह|खुशी|ख़ुशी|क्या बात|🎉|🥳|👏", re.I)
