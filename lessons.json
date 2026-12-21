@@ -47,57 +47,33 @@
   {
    "lesson": "When a fan asks for schedules or early morning match updates due to confusion, address the logistics clearly rather than deflecting with a generic template.",
    "added": "2026-12-20"
+  },
+  {
+   "lesson": "When a fan points out an obviously absurd year like 2006 or 2028 in a video title or date, they are joking about a typo or data glitch rather than asking about historical matches.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan says \"points table,\" they are asking for league standings or team rankings to be included, not complaining about fantasy app scoring.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan shares their custom playing XI with trump picks, they are participating in the video's team discussion rather than asking for app validation.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan asks about videos for entirely different upcoming series (like India vs Sri Lanka), they are requesting future content rather than commenting on the current match.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan types just an @ handle and message continuity markers, they are following up on direct business or collaboration messages sent off-platform.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan jokes about players deliberately dropping catches in leagues like the CPL, they are making light of poor fielding standards rather than asking a serious tactical question.",
+   "added": "2026-12-21"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Team khana pe laggaun",
-   "video": "TKR vs ABF Dream11 Team, TKR vs ABF Dream11 Prediction, Trinbago Knight Riders vs Antigua ",
-   "meaning": "fan is playfully joking about betting or gaming on the team",
-   "reply": "Arre bhai, Mooney ka naam sunke khane ki yaad aa gayi lagta hai 😂 Maza aa gaya comment padh ke!"
-  },
-  {
-   "comment": "🎉✌️👍",
-   "video": "TKR vs ABF Dream11 Team, TKR vs ABF Dream11 Prediction, Trinbago Knight Riders vs Antigua ",
-   "meaning": "praise and happiness",
-   "reply": "Shukriya bhai"
-  },
-  {
-   "comment": "Thans भाई",
-   "video": "TKR vs ABF Dream11 Team, TKR vs ABF Dream11 Prediction, Trinbago Knight Riders vs Antigua ",
-   "meaning": "appreciation and thanks",
-   "reply": "bhai"
-  },
-  {
-   "comment": "CPL video sir please ❤🎉",
-   "video": "SL-W vs INA-W Dream11 Team, SL-W vs INA-W Dream11 Prediction, Sri Lanka vs Indonesia T20i ",
-   "meaning": "asking for a video prediction for CPL matches",
-   "reply": "CPL ki video ki demand ke liye shukriya bhai ❤️"
-  },
-  {
-   "comment": "Dream11 टीम बनाकर खेलेंगे कि पर",
-   "video": "SL-W vs INA-W Dream11 Team, SL-W vs INA-W Dream11 Prediction, Sri Lanka vs Indonesia T20i ",
-   "meaning": "asking how to play Dream11 now after paid contests stopped",
-   "reply": "भाई, अब तो सिर्फ फ्री-टू-प्ले का ही मज़ा है, पैसों वाला चक्कर बंद है"
-  },
-  {
-   "comment": "Dream11 टीम बनाकर खेलेंगे कि पर",
-   "video": "SL-W vs INA-W Dream11 Team, SL-W vs INA-W Dream11 Prediction, Sri Lanka vs Indonesia T20i ",
-   "meaning": "asking how or where to play fantasy teams now",
-   "reply": "भाई, अब तो सिर्फ फ्री-टू-प्ले का ही मज़ा है, मनोरंजन के लिए खेलो 😊"
-  },
-  {
-   "comment": "Dream11 टीम बनाकर खेलेंगे कि पर",
-   "video": "SL-W vs INA-W Dream11 Team, SL-W vs INA-W Dream11 Prediction, Sri Lanka vs Indonesia T20i ",
-   "meaning": "asking how or where to play fantasy teams now",
-   "reply": "Arre bhai, ab toh wahi free-to-play apps ka option hai, par hum bas fun ke liye analysis laate hain 👍"
-  },
-  {
-   "comment": "😅😢😂❤😂🎉😢😢",
-   "video": "BWV vs ECR Dream11 Team, BWV vs ECR Dream11 Prediction, Belfast Wolves vs Edinburgh Castle",
-   "meaning": "mixed emotional emojis expressing playful banter or a roller coaster of feelings about an old video",
-   "reply": "Arre Subhash bhai, itne saare mixing emojis dekh ke lagta hai saare emotions ek hi jagah bahar aa gaye 😂"
-  },
   {
    "comment": "Fir se pahale team diya aponet copy kiya 200 point se age chal raha hai pitch report batana hai ap nahi bata rahe ho kuch sikhe ko milega",
    "video": "SL-W vs INA-W Dream11 Team, SL-W vs INA-W Dream11 Prediction, Sri Lanka vs Indonesia T20i ",
@@ -409,9 +385,57 @@
    "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
    "meaning": "Praise",
    "reply": "Shukriya bhai! ❤️ Khushi hui ki aapko analysis pasand aayi."
+  },
+  {
+   "comment": "​@Teams4winhan",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "incomplete or dangling comment",
+   "reply": "Arre bhai, lagta hai comment a adhura reh gaya 😂 Kuch kehna chah rahe the kya?"
+  },
+  {
+   "comment": "@Teams4wintomorrow Se start Hogi bhai",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "informing that the series starts tomorrow",
+   "reply": "Haan bhai, kal se hi maza shuru hone wala hai 🔥"
+  },
+  {
+   "comment": "​@Teams4win haa bhai,pata nehi kab 4 5  cr ka gl contest dekh neko milega,jit nei paya fir bhi dil ko sukoon milta hai,49 to wapas aa hi jata hai🎉😂",
+   "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
+   "meaning": "misses mega contests and entry refund thrill",
+   "reply": "haan bhai, wo waqt hi alag tha, bas cricket aur match ka maza hi sabse upar hai"
+  },
+  {
+   "comment": "Are kya fayda hai tumhari video dekhne kaa??????? Paisa khaa kamaye hum.....paisa to tumhara ban Raha hai youtube se....😡😡😡😡",
+   "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
+   "meaning": "angry about losing money in fantasy apps and blames the creator for making money on YouTube",
+   "reply": "Bhai, hum sirf cricket analysis aur fun ke liye videos banate hain, kisi app ya game se hamara koi lena-dena nahi hai 🙏"
+  },
+  {
+   "comment": "Bhai mat dala karo video ab to dream 11 khtam ho gya ab kya hi fayda koi aur topic pe video Dalo 🙏👍✅",
+   "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
+   "meaning": "says fantasy apps stopped so make videos on other topics",
+   "reply": "bhai abhi toh bas cricket ki analysis aur chat hi chal rahi hai, video dekhne ke liye shukriya 🙏"
+  },
+  {
+   "comment": "Pahle eng wala do bhai",
+   "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
+   "meaning": "asks for the England match video first",
+   "reply": "bhai abhi toh naye matches ki videos aa rahi hain, purani request ke liye shukriya 🙏"
+  },
+  {
+   "comment": "Jab game band ho gaya to fir video.... kyo",
+   "video": "PAK-W vs TL-W Dream11 Team, PAK W vs TL W Dream11 Prediction, Pakistan vs Thailand T20 Pre",
+   "meaning": "wonders why we make videos when fantasy apps are closed",
+   "reply": "Bhai analysis aur fun ke liye videos banate hain, game chale ya na chale cricket ka maza toh chalta rehta hai 😊"
+  },
+  {
+   "comment": "😢🎉😂😂😂😂🎉🎉🎉",
+   "video": "ZIM vs SA Dream11 Team, ZIM vs SA Dream11 Prediction, Zimbabwe vs South Africa T20i Predic",
+   "meaning": "mixed emotional emojis showing a playful and lighthearted mood",
+   "reply": "Arre Subhash bhai, itne saare mixing emojis dekh ke lagta hai saare emotions ek hi jagah bahar aa gaye 😂"
   }
  ],
- "last_review": "2026-12-20",
- "last_review_at": 1797805645.418441,
- "reviewed_upto": 0
+ "last_review": "2026-12-21",
+ "last_review_at": 1797850049.8349664,
+ "reviewed_upto": 52
 }
