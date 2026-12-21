@@ -51,30 +51,6 @@
  ],
  "exchanges": [
   {
-   "comment": "@Teams4winha bhai",
-   "video": "WI-W vs PAK-W 3rd ODI Dream11 Prediction | West Indies Women vs Pakistan Women Today Match",
-   "meaning": "casually acknowledges creator's previous reply",
-   "reply": "👍❤️"
-  },
-  {
-   "comment": "Ap ko bol bol ke thak chuka hun pahale team diya na kare fir loss mere aponet ne esurhzel ko c kiya hai pahale team dene ka natija ap to win kar jayoge hum loss pahale team nahi dete to usko lene ke bare sochta nahi",
-   "video": "UAE-W vs INA-W Dream11 Team, UAE-W vs INA-W Dream11 Prediction, UAE vs Indonesia T20i Pred",
-   "meaning": "blames us for a loss due to early team posting",
-   "reply": "bhai is baar prediction nahi chala toh bura lagta hai, par aisi baaton ka bura mat maano aur apne hisaab se team banaya karo 👍"
-  },
-  {
-   "comment": "😇😇❤️❤️❤️",
-   "video": "UAE-W vs INA-W Dream11 Team, UAE-W vs INA-W Dream11 Prediction, UAE vs Indonesia T20i Pred",
-   "meaning": "pure love and appreciation with emojis",
-   "reply": "❤️❤️"
-  },
-  {
-   "comment": "😢 ,🎉😂❤❤❤❤❤",
-   "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
-   "meaning": "mixed emotional emojis showing sadness and celebration together",
-   "reply": "Arre Subhash bhai, itne saare alag-alag rang dekh ke samajh hi nahi aaya ki khush hona chahiye ya rona 😂 Bas pyaar banaye rakho bhai ❤️"
-  },
-  {
    "comment": "𝙆𝙮𝙖 𝙗𝙝𝙖𝙞 𝙩𝙚𝙡𝙚𝙜𝙧𝙖𝙢 𝙥𝙖𝙧 𝙂𝙖𝙖𝙡𝙞 𝙙𝙚𝙣𝙚 𝙠𝙖 𝙤𝙛𝙛𝙚𝙧 𝙠𝙖𝙗 𝙩𝙖𝙠 𝙖𝙫𝙖𝙞𝙡𝙖𝙗𝙡𝙚 𝙧𝙖𝙝𝙚𝙜𝙖😮😂",
    "video": "UAE-W vs INA-W Dream11 Team, UAE-W vs INA-W Dream11 Prediction, UAE vs Indonesia T20i Pred",
    "meaning": "makes a funny sarcastic joke about getting abused on telegram",
@@ -409,9 +385,33 @@
    "video": "DNG vs RTD Dream11 Team, DNG vs RTD Dream11 Prediction, Dublin Guardians vs Rotterdam Dock",
    "meaning": "asks how the opponent won with fewer points in a fantasy contest",
    "reply": "Bhai, scoring ya points ke rules fantasy app ke apne hote hain, usme mera koi role nahi hai"
+  },
+  {
+   "comment": "Mere points me barbar kar rakha sir aap par pura bharosa karke khela ta hu lekin ab kya karu",
+   "video": "SKNP vs BR Dream11 Team, SKNP vs BR Dream11 Prediction, St Kits Patriots vs Barbados Tride",
+   "meaning": "blames us for a loss and is upset about fantasy points",
+   "reply": "Arre bhai, scoring aur points app ke apne rules hote hain, usme hum kuch nahi kar sakte 🙏"
+  },
+  {
+   "comment": "Sir aap team me 704points mila lekin 426 wale ko jita rakh",
+   "video": "SKNP vs BR Dream11 Team, SKNP vs BR Dream11 Prediction, St Kits Patriots vs Barbados Tride",
+   "meaning": "points out a scoring difference or ranking issue compared to another team",
+   "reply": "Bhai, points aur ranking ke apne rules aur criteria hote hain, usme humara koi role nahi hota 🙏"
+  },
+  {
+   "comment": "Khele toh kis app per...",
+   "video": "SKNP vs BR Dream11 Team, SKNP vs BR Dream11 Prediction, St Kits Patriots vs Barbados Tride",
+   "meaning": "asks which app to play on",
+   "reply": "Bhai hum bas fun aur analysis ke liye videos banate hain, kisi app ko promote nahi karte. Free-to-play hi khelo, paisa mat lagao 🙌"
+  },
+  {
+   "comment": "Bhai analysis me ye v batao ki kitna catch deliberately drop karegi team ... catch drop premier league (CPL)😂😂",
+   "video": "SKNP vs BR Dream11 Team, SKNP vs BR Dream11 Prediction, St Kits Patriots vs Barbados Tride",
+   "meaning": "humorous banter about too many dropped catches in CPL matches",
+   "reply": "Hahaha sahi baat hai bhai, CPL mein fielding ka level hi alag chalta hai 😂 fielding dekh ke hasi aa jati hai!"
   }
  ],
  "last_review": "2026-12-20",
  "last_review_at": 1797805645.418441,
- "reviewed_upto": 30
+ "reviewed_upto": 26
 }
