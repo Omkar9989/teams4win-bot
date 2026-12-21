@@ -51,24 +51,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai 6 match loss hove hai aaj winning tim do bhai saab ultra cleen",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "upset about losing money and asking for a winning team",
-   "reply": "bhai, fantasy games mein haar-jeet chalti rehti hai, isliye sirf fun ke liye khelo aur paisa mat lagao 🙏"
-  },
-  {
-   "comment": "First viewer",
-   "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
-   "meaning": "proud to be the very first viewer",
-   "reply": "Arre waah bhai, sabse pehle aane ke liye shukriya!"
-  },
-  {
-   "comment": "Iski team se khelne aur paise ko Pani me fek dena ek hi baat hai.",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "complains that the team picks didn't work out and playing with them is a waste of money",
-   "reply": "bhai agar prediction pasand nahi aayi toh koi baat nahi, aap free-to-play enjoy karo, paisa bilkul mat lagao 🙏"
-  },
-  {
    "comment": "kl ka prediction bhi gajab rha....... team se flatcher bhar kr diya or pepper team m fsa diya.....",
    "video": "ADKR vs GG Final Dream11 Prediction | Abu Dhabi Knight Riders vs Gulf Giants | ILT20 2026 ",
    "meaning": "praise",
@@ -409,9 +391,27 @@
    "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
    "meaning": "pointing out that the one-liners were missing in the video",
    "reply": "Arre bhai, is baar thoda miss ho gaya, 🙏"
+  },
+  {
+   "comment": "Best afford.. love ❤❤ bro",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "praise for hard work and lots of love",
+   "reply": "Shukriya bhai ❤️ dil se thanks itna support karne ke liye!"
+  },
+  {
+   "comment": "Good morning bhaiya ❤❤❤",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "morning greeting and love from fan",
+   "reply": "Good morning bhai ❤️ Kaise ho?"
+  },
+  {
+   "comment": "Brother last match maxwell score is 55 runs but if u show in the video is just 2",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "points out a mistake in the player stats shown in the video",
+   "reply": "Stats update karne mein thoda farq aa jata hai bhai, thanks batane ke liye 🙏"
   }
  ],
  "last_review": "2026-12-20",
  "last_review_at": 1797805645.418441,
- "reviewed_upto": 15
+ "reviewed_upto": 12
 }
