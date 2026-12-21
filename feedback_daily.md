@@ -1,36 +1,37 @@
 # Daily viewer review
 
-_20 Dec 2026, 02:47 PM IST · 56 comments · last 1 days_
+_21 Dec 2026, 02:47 PM IST · 70 comments · last 1 days_
 
 ## Overall mood
-The mood is highly appreciative and engaged, with fans expressing strong loyalty and affection ("love you bhaiya ji") alongside worries about fantasy app regulations and withdrawals.
+Viewers appreciate the detailed match breakdowns and accurate picks, with some expressing strong personal loyalty ("bhai kaassam se vedio dekh kar team banata hu"). However, recent regulatory restrictions on fantasy apps have caused anxiety among users.
 
 ## What viewers love
-- Detailed stats like "Last 5 AT VENUE" and head-to-head records.
-- Consistent daily video uploads and early likes from dedicated fans.
+- Accurate player form analysis and grand league predictions ("bhai aaj mai aakhri time mai 1 number se hata").
+- In-depth pitch and team-pick breakdowns.
 
 ## Complaints and problems
-- Speaking speed is too fast ("thoda aram se bata diya karo").
-- App withdrawal issues and frozen bank accounts regarding fantasy apps.
-- Confusion over player innings stats (1st vs 2nd innings performance data).
+- About 5 comments complained about missed player updates, missing one-liners, or incorrect past stats ("last match maxwell score is 55 runs but if u show in the video is just 2").
+- Difficulty taking screenshots due to lighting ("Harsh light ke bad thoda side Ho Jaya Karo").
 
 ## Requests and suggestions
-- Clear markers (brackets/stars) for 1st vs 2nd innings batting and bowling stats.
-- Queries about app legality and bank freezes (note: cannot be covered due to India's online gaming law, PROGA).
-- More specific match coverages like AUS-W vs SL-W.
+- IND vs SL T20 previews and WNCL (Australia domestic women) matches.
+- Specific innings performance stats for batsmen and bowlers.
+- Questions regarding app bans and alternative platforms (Note: real-money app and contest suggestions cannot be addressed under PROGA laws).
+- Clear details on pitch conditions (new vs old pitch) and impact players.
+- Telegram channel joining links and slower pacing during player selection advice.
 
 ## Common questions
-- "Sir teem kha aayega" and asking for Captain/Vice-Captain suggestions.
-- Questions on whether fantasy apps are coming back ("Dream 11 Wapas nahi aayega").
-- Questions about player fitness (e.g., R. Meredith).
+- "Sir aap kon sa fantasy app use h?"
+- "Dream11 toh band ho gaya tha kis par khelu?"
+- "Sir telegram kaha par join karna he?"
 
 ## Video-by-video notes
-- **SCO vs HUR BBL Match**: Praised for venue stats, but received constructive feedback to slow down speaking pace and clearly mark 1st/2nd innings data.
-- **Dream 11 status video**: Sparked discussions about trapped funds, app bans, and bank account safety.
+- **ILT20 Final & BBL matches**: High engagement, requests for one-liner tips, impact player details, and better visibility for screenshots.
+- **Dream11 Update videos**: Multiple comments about app bans and regional restrictions in states like Madhya Pradesh.
 
 ## Top 5 things to do next
-1. Speak slightly slower and more clearly in match analysis videos.
-2. Add visual markers (like brackets) to distinguish 1st and 2nd innings player records.
-3. Address player fitness updates (injuries/playing XIs) more proactively.
-4. Issue a brief disclaimer advising viewers to exercise caution with third-party real-money apps, clarifying that the channel only provides entertainment and cricket analysis.
-5. Continue highlighting venue-specific stats and recent player form as requested by fans.
+1. Pin a comment with the official Telegram link for easy access.
+2. Adjust lighting/angles so viewers can take clean screenshots of the slides.
+3. Add a "1st vs 2nd innings performance" segment for key players.
+4. Issue a clarification video or community post addressing fantasy app regulations neutrally without promoting real-money gaming.
+5. Double-check player stats (like recent scores) before rendering video graphics.
