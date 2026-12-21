@@ -1179,7 +1179,9 @@ CHEER = re.compile(r"\bwa+h\b|waah|badhai|congrat|mubarak|kya baat|maza aa gaya|
 _WINW = r"(jit|jeet|jita|jeeta|win|won|profit|fayda|kamaye?|जीत|जीता|जीते|जिता|जिते|कमा|प्रॉफिट|फायदा)"
 _AMT = r"(\d[\d,]*\s*(k|lakh|lac|cr|crore|rs|rupee|rupay|₹|लाख|करोड़|रुपये|रुपए)|\d{3,}|[०-९]{3,})"
 MONEY_WIN = re.compile(_WINW + r"\w*.{0,40}(" + _AMT + r"|\d{2,}|rank|\bgl\b|grand|league)|" + _AMT + r".{0,40}" + _WINW
-                       + r"|\b(i|maine|mai|main|me|hum|humne)\b.{0,15}\b(won|win|jeet\w*|jit\w*)\b", re.I)
+                       + r"|\b(i|maine|mai|main|me|hum|humne)\b.{0,15}\b(won|win|jeet\w*|jit\w*)\b"
+                       + r"|#\s*1\b|rank\s*#?\s*1\b|\b1st\s+(rank|aa\w*|position|prize)|\bfirst rank|top\s*\d+\s*(me|mein|aa)"
+                       + r"|\b(?!(19|20)\d\d\b)\d{4,}|\d[\d,]*\s*(k|lakh|lac|cr)\b", re.I)
 
 
 LECTURE = re.compile(r"pais[ae]? (mat|na) (lag|involve)|paisa involve|money involve|free[- ]to[- ]play|bina paise|"
@@ -1219,7 +1221,7 @@ def scrub(text):
         return text
     parts = re.split(r"(?<=[.!?,।])\s+", text)
     kept = [x for x in parts if not (PROMISE.search(x) or STOCK.search(x))]
-    out = " ".join(kept).strip(" ,")
+    out = re.sub(r"\s*,\s*(?=[^\w\s]*$)", " ", " ".join(kept)).strip(" ,")
     if out != text:
         print(f"  (removed a promise/stock phrase: {text[:80]} -> {out[:80]})")
     return out if len(out.split()) >= 3 else ("🙏" if PROMISE.search(text) else "❤️")
