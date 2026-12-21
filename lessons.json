@@ -71,15 +71,17 @@
   {
    "lesson": "When a fan jokes about players deliberately dropping catches in leagues like the CPL, they are making light of poor fielding standards rather than asking a serious tactical question.",
    "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan asks \"kya fayda video bana ke\" during app ban discussions, they are questioning the point of making videos after app bans, not complaining about a prediction loss.",
+   "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan asks to upload videos or teams earlier (\"thodi pehle de diya karo\"), acknowledge early uploading rather than apologizing for",
+   "added": "2026-12-21"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Power play me wicket gita hai kitna wo bhi daal du bhiya",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "suggests adding powerplay wicket stats in the video",
-   "reply": "Badhiya suggestion hai bhai, powerplay ka data add karne se analysis aur solid ho jayegi 🔥"
-  },
   {
    "comment": "bro you know what you are the most geniune person in this industry .......very very down to earth love you bhai",
    "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
@@ -433,9 +435,15 @@
    "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
    "meaning": "points out a wrong match listing on a fantasy app",
    "reply": "Bhai, hum kisi app se jude nahi hain, aap wahan ki support team se contact karke check karwa lo 👍"
+  },
+  {
+   "comment": "​@Teams4winSir which app to play ?",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "asks which app to play on",
+   "reply": "We don't recommend any app bro, our videos are just for cricket analysis and fun! You can try any free-to-play game just for enjoyment"
   }
  ],
  "last_review": "2026-12-21",
- "last_review_at": 1797850049.8349664,
- "reviewed_upto": 0
+ "last_review_at": 1797896843.08381,
+ "reviewed_upto": 59
 }
