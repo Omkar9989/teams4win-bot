@@ -51,30 +51,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai Withdrawal hi nhi de rhe jis app m tum khelne ko bolte ho uski jimmedari bhi liya kro",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "blames us for withdrawal issues on a fantasy app and asks us to take responsibility",
-   "reply": "Bhai, hum kisi bhi app ko promote nahi karte aur na hi hamara kisi app se koi lena-dena hai. Aap us app ke official support se contact kijiye 🙏"
-  },
-  {
-   "comment": "kl k match m bhi trumplman ko bhar krakr hingo rkha Diya ......iski team se khelna hai to paise kisi ko free de do",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "blames us for a loss and complains about the prediction",
-   "reply": "sorry bhai, is baar prediction nahi chala toh bura lagta hai, par fantasy games mein kuch bhi guaranteed nahi hota isliye free-to-play hi enjoy karo"
-  },
-  {
-   "comment": "Pitch report dijye",
-   "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
-   "meaning": "asks for pitch report for the match",
-   "reply": "Arre bhai, ye thodi purani video hai, isliye abhi naye matches ki videos channel par check kar lo 👍"
-  },
-  {
-   "comment": "हर हर महादेव",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "religious greeting",
-   "reply": "हर हर महादेव भाई 🙏"
-  },
-  {
    "comment": "Kal fix tha match bhai",
    "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
    "meaning": "claims the match was fixed",
@@ -409,9 +385,33 @@
    "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
    "meaning": "pure love and support for the channel",
    "reply": "Love you too bhai ❤️"
+  },
+  {
+   "comment": "Vishesh bhai King11Punjab ne kya jabardasti Advertise banaya he..❤❤❤🎉",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "enjoying a funny or awesome Punjab Kings commercial",
+   "reply": "Hahaha haan bhai, Punjab Kings wale ads me alag hi maza laate hain 😂 Konsa part sabse funny laga aapko?"
+  },
+  {
+   "comment": "Good predictions bhai❤❤❤❤",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Badhiya laga sunkar!"
+  },
+  {
+   "comment": "Super sa bhi uper ho app video best production sir❤❤❤❤❤🎉🎉🎉🎉",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "praise",
+   "reply": "Arre Naresh bhai, aap toh har video pe sabse pehle hote ho ❤️ Shukriya bhai! 🎉"
+  },
+  {
+   "comment": "Hlo",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "simple hello greeting",
+   "reply": "Hello bhai! Kaise ho?"
   }
  ],
  "last_review": "2026-12-20",
  "last_review_at": 1797805645.418441,
- "reviewed_upto": 22
+ "reviewed_upto": 18
 }
