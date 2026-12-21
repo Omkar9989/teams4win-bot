@@ -51,24 +51,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Kal fix tha match bhai",
-   "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
-   "meaning": "claims the match was fixed",
-   "reply": "Arre bhai, cricket mein fix kuch nahi hota, bas unpredictable game hai 😅"
-  },
-  {
-   "comment": "Ye wali series me bhai apan ek bhee match nahi jite hai aaj ultra cleen sweep tim do",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "blames us for a loss in the series",
-   "reply": "Arre bhai, purana series tha wo, sabka din ek jaisa nahi hota 😅 Naye matches ki videos channel par check kar lo!"
-  },
-  {
-   "comment": "Nice 👍🏻",
-   "video": "GLG vs BWV Dream11 Team, GLG vs BWV Dream11 Prediction, Glasgow Cosmics vs Belfast Wolves ",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️"
-  },
-  {
    "comment": "Bhai 6 match loss hove hai aaj winning tim do bhai saab ultra cleen",
    "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
    "meaning": "upset about losing money and asking for a winning team",
@@ -409,9 +391,27 @@
    "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
    "meaning": "simple hello greeting",
    "reply": "Hello bhai! Kaise ho?"
+  },
+  {
+   "comment": "Bhai come aap par koi bhi mat khelo froud aap hai bhai",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "blames us for a loss and calls it fraud",
+   "reply": "Bhai, hum sirf cricket analysis aur fun ke liye videos banate hain, kisi app se koi lena-dena nahi hai 🙏"
+  },
+  {
+   "comment": "Bhai video mai ye add kr dijiye 😢konsa batsman ist innings mai acha khelta hai aur konsa player 2nd innings mai acha khelta hai \nSame condition on bowlers",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "suggests adding 1st and 2nd innings stats for batsmen and bowlers",
+   "reply": "Badhiya suggestion hai bhai, innings-wise stats kaafi helpful rehte hain! 🙏"
+  },
+  {
+   "comment": "one linear nhi ayaaa bhai",
+   "video": "STA vs HEA Dream11 Prediction | MS vs BH | BBL 8th Match | Melbourne Stars vs Brisbane Hea",
+   "meaning": "pointing out that the one-liners were missing in the video",
+   "reply": "Arre bhai, is baar thoda miss ho gaya, 🙏"
   }
  ],
  "last_review": "2026-12-20",
  "last_review_at": 1797805645.418441,
- "reviewed_upto": 18
+ "reviewed_upto": 15
 }
