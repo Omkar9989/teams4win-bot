@@ -83,54 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hello sir",
-   "video": "NAM vs ZIM Dream11 Team, NAM vs ZIM Dream11 Prediction, Namibia vs Zimbabwe T20i Predictio",
-   "meaning": "casual greeting",
-   "reply": "Hello bhai! Kaise ho?"
-  },
-  {
-   "comment": "Sariya awaaz bolate ho Jo screen se hata diya karo screenshot dhang se nahin Le sakte",
-   "video": "SKNP vs ABF Dream11 Team, SKNP vs ABF Dream11 Prediction, St Kits Patriots vs Antigua Falc",
-   "meaning": "wants screenshots of the video without screen blockage",
-   "reply": "Arre Subhash bhai, aap toh regular viewer ho ❤️ screenshot wali baat note kar li hai"
-  },
-  {
-   "comment": "Sir Good",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! ❤️"
-  },
-  {
-   "comment": "Nice video",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️"
-  },
-  {
-   "comment": "😅😢🎉🎉🎉😂😂🎉",
-   "video": "SKNP vs ABF Dream11 Team, SKNP vs ABF Dream11 Prediction, St Kits Patriots vs Antigua Falc",
-   "meaning": "mixed playful emojis reacting to the video",
-   "reply": "Arre Subhash bhai, lagta hai saare emotions ek hi comment mein nikal diye 😂"
-  },
-  {
-   "comment": "Dream 11 free ho gya ab video dekh ke kya fayada",
-   "video": "SKNP vs ABF Dream11 Team, SKNP vs ABF Dream11 Prediction, St Kits Patriots vs Antigua Falc",
-   "meaning": "sad that Dream11 stopped paid contests",
-   "reply": "haan bhai, ab toh free-to-play hi bacha hai, bas cricket ke maza ke liye video dekho 🏏"
-  },
-  {
-   "comment": "Get well  soon dear ❤❤❤",
-   "video": "SKNP vs ABF Dream11 Team, SKNP vs ABF Dream11 Prediction, St Kits Patriots vs Antigua Falc",
-   "meaning": "wishing a speedy recovery and good health",
-   "reply": "Aapki duao ke liye bahut shukriya bhai, ab main kaafi behtar hoon"
-  },
-  {
-   "comment": "Bro, that series already planned who should win who should perform for that particular match everything.. even catches also.\n\nEdit: even if you do analyiss, they have a script in their hand.. according to that only will happen",
-   "video": "SKNP vs ABF Dream11 Team, SKNP vs ABF Dream11 Prediction, St Kits Patriots vs Antigua Falc",
-   "meaning": "claims cricket matches are scripted and pre-planned",
-   "reply": "Arre bhai, itna socho ge toh cricket enjoy hi nahi kar paoge 😄 match mein ups and downs toh game ka hissa hote hain!"
-  },
-  {
    "comment": "Bahi ab tu v aa gaya prediction karne kya fayda kuch nahi hone wala",
    "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
    "meaning": "thinks predictions are useless now that paid fantasy contests stopped",
@@ -441,9 +393,57 @@
    "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
    "meaning": "asks why we were laughing at Hotchandani in the video",
    "reply": "Arre bhai, bas aise hi funny moment lag gaya tha woh match mein 😂"
+  },
+  {
+   "comment": "Super duper very nice👍❤❤❤video🎥❤❤🎉🎉sir ji👍💯",
+   "video": "SA-W vs IND-W 3rd ODI Dream11 Prediction | South Africa Women vs India Women Today Match P",
+   "meaning": "high praise for the video",
+   "reply": "Super duper shukriya Naresh bhai ❤️"
+  },
+  {
+   "comment": "Good morning sir ji❤❤❤❤🎉🎉",
+   "video": "SA-W vs IND-W 3rd ODI Dream11 Prediction | South Africa Women vs India Women Today Match P",
+   "meaning": "warm morning greetings and appreciation",
+   "reply": "Good morning Naresh bhai ❤️ Aapka din shubh ho! 😊"
+  },
+  {
+   "comment": "Good morning sir ap Bahut achchha batate hai usme aur ak chiz jor dijiye sabse jyada maine o chiz rakhti h jaha match ho rahi ho pura all record maine nahi rakhti h esliye special usi stadium ka record bataye jaise bbl match ka special bataye",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "appreciates the analysis and suggests focusing specifically on venue-specific stats rather than overall records",
+   "reply": "Good morning bhai ❤️ Stadium ke specific records ka point bilkul sahi kaha apne!"
+  },
+  {
+   "comment": "Ajkl Iran missile ni fenkra UAE m kya",
+   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
+   "meaning": "makes a joke about current affairs and politics involving UAE",
+   "reply": "Arre bhai, kahan politics aur missiles mein pad rahe ho, bas cricket ka maza lo"
+  },
+  {
+   "comment": "😮😮😮",
+   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
+   "meaning": "expressing pure surprise or shock",
+   "reply": "Arre bhai, kya hua? Itna bada achambha kis baat par 😂"
+  },
+  {
+   "comment": "Screen shot lene me bahut problem ho raha hai bhai jo aap bolte ho wo side me hindi typing hokar aata hai disturb karta hai",
+   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
+   "meaning": "complains that hindi captions on screen block screenshots",
+   "reply": "Arre bhai, woh automatic captions ki wajah se hota hai"
+  },
+  {
+   "comment": "Sl w uae w next video please",
+   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
+   "meaning": "asks for a video on the Sri Lanka women vs UAE women match",
+   "reply": "Arre bhai, itne din baad comment dekh raha hoon, par aisi request ke liye shukriya 🙏"
+  },
+  {
+   "comment": "Mera captain and innocent kaia hai 😂",
+   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
+   "meaning": "shares a funny mix-up or auto-correct in their captain choice",
+   "reply": "Arre bhai, auto-correct ke chakkar mein player ka naam hi badal gaya lagta hai"
   }
  ],
  "last_review": "2026-12-21",
  "last_review_at": 1797896843.08381,
- "reviewed_upto": 51
+ "reviewed_upto": 43
 }
