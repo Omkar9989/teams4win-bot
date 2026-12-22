@@ -83,42 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Pls check",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "asking to check a detail or look at something",
-   "reply": "Kya check karna hai bhai, thoda detail me batao 🙏"
-  },
-  {
-   "comment": "Bhai calc 11 pe galat match hai bhai cpl ka. Pls check",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "points out a wrong match listing on a fantasy app",
-   "reply": "Bhai, hum kisi app se jude nahi hain, aap wahan ki support team se contact karke check karwa lo 👍"
-  },
-  {
-   "comment": "​@Teams4winSir which app to play ?",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "asks which app to play on",
-   "reply": "We don't recommend any app bro, our videos are just for cricket analysis and fun! You can try any free-to-play game just for enjoyment"
-  },
-  {
-   "comment": "आप लोग ऐसा है कि बोलते है कि यही सही है  आप लोगों को क्या बताए नहीं तो हम बंद कर देते",
-   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
-   "meaning": "complains that our prediction went wrong and is frustrated with the outcome",
-   "reply": "भाई, कभी-कभी प्रेडिक्शन सही नहीं बैठता, पर क्रिकेट है ही ऐसा खेल"
-  },
-  {
-   "comment": "​@Teams4winThankyou for your beautiful advice ❤😔🙏🏾",
-   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
-   "meaning": "showing gratitude and appreciating the advice",
-   "reply": "Shukriya bhai ❤️ Aapka support aur pyaar hi sabse badi baat hai!"
-  },
-  {
-   "comment": "Bhai h2h and matchups bhi do cpl me aur jinme available ho",
-   "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
-   "meaning": "suggests adding head-to-head stats and matchups for CPL and other leagues",
-   "reply": "Badhiya feedback hai bhai 🙏"
-  },
-  {
    "comment": "Bina dream 11 ke kuch play karne ka man nhi karta 😢😢",
    "video": "SL-W vs UAE-W Dream11 Team, SL-W vs UAE-W Dream11 Prediction, Sri Lanka vs UAE Women T20i ",
    "meaning": "sad about Dream11 stopping paid contests",
@@ -441,9 +405,45 @@
    "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "Praising the channel's player analysis and skills.",
    "reply": "Shukriya bhai, dil se khushi hui yeh sunkar! Apka support hi aage badhne ki himmat deta hai."
+  },
+  {
+   "comment": "Bhai kya saderland boling krega",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "asks if Logan van Beek / Sutherland will bowl in the match",
+   "reply": "Bhai toss ke baad hi pata chalega ki koun koun bowling karega, playing XI check kar lena 👍"
+  },
+  {
+   "comment": "😭",
+   "video": "Dream 11 Wapas nhi aaega #dream11",
+   "meaning": "sad that Dream11 stopped",
+   "reply": "haan bhai, sabhi ko miss ho raha hai 😔"
+  },
+  {
+   "comment": "Hero11 par aao😂",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "promoting or mentioning a fantasy app",
+   "reply": "Arre bhai, hum kisi app par nahi khelte, bas cricket analysis banate hain"
+  },
+  {
+   "comment": "Dream 11 chalu hoga",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "asks if Dream11 will start working again",
+   "reply": "Bhai abhi toh is baare mein koi official update nahi hai, dekhte hain aage kya hota hai 👍"
+  },
+  {
+   "comment": "Thank 🙏 you brother ❤ keep going on🎉🎉🎉🎉",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "praise and encouragement for the video",
+   "reply": "Arre MGProfessorR bhai, aap toh har video pe nazar aate ho, thank you yaar ❤️"
+  },
+  {
+   "comment": "Love you bhai itna sara risharsh karne ke liye ham logo ke pass toh time hi nhi Ho pata hai subh divti jav khana bnao thanku tim nikal kar video dhek leta hu",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "praises the deep research and hard work put into the video",
+   "reply": "Shukriya bhai, bas aapka yeh support hi aur mehnat karne ki taakat deta hai ❤️ Aur batao, aaj ke match mein kiske upar sabse zyada ummeed hai?"
   }
  ],
  "last_review": "2026-12-21",
  "last_review_at": 1797896843.08381,
- "reviewed_upto": 2
+ "reviewed_upto": 0
 }
