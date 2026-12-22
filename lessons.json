@@ -83,54 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "कौनसे ऐप पर खेलना",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "asks which fantasy app to use",
-   "reply": "भाई हम किसी भी ऐप का इस्तेमाल नहीं करते, बस क्रिकेट एनालिसिस शेयर करते हैं! आप फन के लिए किसी भी फ्री-टू-प्ले ऐप पर खेल सकते हो"
-  },
-  {
-   "comment": "Sl w vs uae w wala prediction do bhaiya",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "asks for a prediction video for Sri Lanka Women vs UAE Women match",
-   "reply": "Arre bhai, woh match toh kabka ho gaya, abhi toh naye matches ki videos channel par mil jayengi 👍"
-  },
-  {
-   "comment": "Nice pridiction bhai aaap bass ase hi video anate rahi support hum karege",
-   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
-   "meaning": "praise",
-   "reply": "Shukriya bhai, aapka yehi pyaar aur support humein aur behtar kaam karne ki taakat deta hai!"
-  },
-  {
-   "comment": "Bhai dream 11 me prize pool hi nahi raha to kya fayda ab prediction dekhne ka😂",
-   "video": "NAM vs SA Dream11 Team, NAM vs SA Dream11 Prediction, Namibia vs South Africa T20i Predict",
-   "meaning": "sad about Dream11 prize pools changing",
-   "reply": "Sahi baat hai bhai, ab scene hi alag ho gaya hai 😅 Bas cricket ke maze ke liye dekhte raho!"
-  },
-  {
-   "comment": "Nice",
-   "video": "TKR vs BR Dream11 Team, TKR vs BR Dream11 Prediction, Trinbago Knight Riders vs Barbados T",
-   "meaning": "praise",
-   "reply": "Shukriya bhai"
-  },
-  {
-   "comment": "Time do",
-   "video": "TKR vs BR Dream11 Team, TKR vs BR Dream11 Prediction, Trinbago Knight Riders vs Barbados T",
-   "meaning": "asks for timings or more time in the video",
-   "reply": "Late reply ke liye sorry bhai, video length thodi lambi ho hi jati hai analysis me"
-  },
-  {
-   "comment": "Time do bariya",
-   "video": "TKR vs BR Dream11 Team, TKR vs BR Dream11 Prediction, Trinbago Knight Riders vs Barbados T",
-   "meaning": "wants timestamps in the video",
-   "reply": "Match timings ka point achha hai bhai"
-  },
-  {
-   "comment": "Jake Fraser-McGurk toh pagal ho gya aaj😅",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "praises jake fraser-mcgurk's explosive batting today",
-   "reply": "bhai form mein ho toh aise hi zabardast shots lagata hai 🔥"
-  },
-  {
    "comment": "Good afternoon bhaiya ❤❤❤❤",
    "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "warm afternoon greeting and appreciation",
@@ -441,9 +393,57 @@
    "video": "SKNP vs JKM Dream11 Team, SKNP vs JKM Dream11 Prediction, St Kits Patriots vs Jamaican Kin",
    "meaning": "sad about Dream11 prize contests being unavailable",
    "reply": "Sahi baat hai bhai, ab pehle jaisa mazaa kahan raha 😔 Bas cricket enjoy karo abhi ke liye!"
+  },
+  {
+   "comment": "Best prediction bhai..ji...",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Aise hi saath bane raho 🔥"
+  },
+  {
+   "comment": "Good job sir ji👍💯❤❤❤",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Video mein kaunsa part sabse zyada mazedaar laga?"
+  },
+  {
+   "comment": "Nice video",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️"
+  },
+  {
+   "comment": "Ty bhai",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "thanks for the video",
+   "reply": "bhai ❤️"
+  },
+  {
+   "comment": "Good night sir 🫡🥱",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "wishing good night with a tired or sleepy mood",
+   "reply": "Good night bhai, aaram karo aur kal milte hain 😴"
+  },
+  {
+   "comment": "Good job sir ji👍💯❤❤❤",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "praise",
+   "reply": "Shukriya Naresh bhai, dil khush kar diya ❤️"
+  },
+  {
+   "comment": "Good night sir ji👍💯❤❤❤❤❤❤🎉🎉🎉🎉",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "wishing good night with heart emojis and celebration symbols",
+   "reply": "Good night Naresh bhai, sweet dreams aur subah milte hain naye match ke sath 🌙"
+  },
+  {
+   "comment": "Best prediction bhai..",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Aapko prediction mein sabse achha kya laga?"
   }
  ],
  "last_review": "2026-12-22",
  "last_review_at": 1797940047.8504198,
- "reviewed_upto": 22
+ "reviewed_upto": 14
 }
