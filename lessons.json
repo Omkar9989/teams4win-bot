@@ -79,45 +79,33 @@
   {
    "lesson": "When a fan asks to upload videos or teams earlier (\"thodi pehle de diya karo\"), acknowledge early uploading rather than apologizing for",
    "added": "2026-12-21"
+  },
+  {
+   "lesson": "When a fan asks why a particular regional or domestic league is being covered (\"europian league to nhi bna rhe the\"), they are expressing surprise or asking about the selection criteria, not requesting it.",
+   "added": "2026-12-22"
+  },
+  {
+   "lesson": "When a fan expresses frustration about real-money gaming laws or government bans, avoid responding with casual statements about free games if they are venting about the policy change itself.",
+   "added": "2026-12-22"
+  },
+  {
+   "lesson": "When a fan asks about specific upcoming regional tournaments like ETPL or Uttar Pradesh local leagues, acknowledge the specific tournament name rather than giving a generic content request reply.",
+   "added": "2026-12-22"
+  },
+  {
+   "lesson": "When a fan complains about losing money on a prediction and claims duplicate Telegram results are shown, respond to the core grievance regarding accuracy rather than giving a standard disclaimer about unpredictable crick",
+   "added": "2026-12-22"
+  },
+  {
+   "lesson": "When a fan comments with simple acknowledgements or short words like \"Ok\", a direct and simple response is sufficient without overly thanking them for long-term support.",
+   "added": "2026-12-22"
+  },
+  {
+   "lesson": "When a fan says \"Bol rhe the app\", they are asking about a specific platform mentioned in the video rather than just asking about apps in general.",
+   "added": "2026-12-22"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Nice video",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️"
-  },
-  {
-   "comment": "Ty bhai",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "thanks for the video",
-   "reply": "bhai ❤️"
-  },
-  {
-   "comment": "Good night sir 🫡🥱",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "wishing good night with a tired or sleepy mood",
-   "reply": "Good night bhai, aaram karo aur kal milte hain 😴"
-  },
-  {
-   "comment": "Good job sir ji👍💯❤❤❤",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "praise",
-   "reply": "Shukriya Naresh bhai, dil khush kar diya ❤️"
-  },
-  {
-   "comment": "Good night sir ji👍💯❤❤❤❤❤❤🎉🎉🎉🎉",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "wishing good night with heart emojis and celebration symbols",
-   "reply": "Good night Naresh bhai, sweet dreams aur subah milte hain naye match ke sath 🌙"
-  },
-  {
-   "comment": "Best prediction bhai..",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! Aapko prediction mein sabse achha kya laga?"
-  },
   {
    "comment": "​@Teams4win chite 🐅 ki chal , baaj  🦅 ki nazar and single boys dimaag par kabhi doubt nahin karte😅😅😅😅",
    "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
@@ -441,9 +429,45 @@
    "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
    "meaning": "mixed emotional emojis showing a playful mix of fun and sadness about how cricket matches go",
    "reply": "Arre Subhash bhai, itne saare mixing emojis dekh kar lagta hai match ne saare emotions bahar nikal diye 😂 Shukriya bhai!"
+  },
+  {
+   "comment": "Bhai kya hua aap ko please btao",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "asking why we stopped uploading or what happened to the channel",
+   "reply": "Arre bhai, kuch nahi bas thoda break liya tha, abhi sab theek hai aur naye matches ki videos aati rahengi! ❤️"
+  },
+  {
+   "comment": "team kis ke liye banaye ge bhai band ho gya hai sab",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "sad that Dream11 stopped",
+   "reply": "Arre bhai, wahi toh, naye rules ke baad sab band ho gaya hai 😅 Ab toh bas bina paise ke match enjoy karne ka maza hai!"
+  },
+  {
+   "comment": "Bas karo bhai jisne subscribe Kiya he woh he unsubscribe karenge",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "unsubscribing due to frustration with fantasy cricket context",
+   "reply": "Arre bhai, agar content pasand nahi aa raha toh koi baat nahi, aapki marzi hai 👍"
+  },
+  {
+   "comment": "बिना टीम के क्या फायदा",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "complains that videos without teams are useless now",
+   "reply": "भाई हम सिर्फ क्रिकेट एनालिसिस और stats शेयर करते हैं, टीम खुद बनानी होती है 👍"
+  },
+  {
+   "comment": "Thanks for the cpl team.",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "praise for the CPL video and team analysis",
+   "reply": "Shukriya bhai! CPL matches ke stats aur analysis pasand aaye yeh jaan kar achha laga 👍"
+  },
+  {
+   "comment": "Thanks ❤❤bro",
+   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
+   "meaning": "appreciation and thanks for the video",
+   "reply": "welcome bro ❤️"
   }
  ],
  "last_review": "2026-12-22",
- "last_review_at": 1797940047.8504198,
- "reviewed_upto": 0
+ "last_review_at": 1797983255.1207054,
+ "reviewed_upto": 54
 }
