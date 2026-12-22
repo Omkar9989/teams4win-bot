@@ -83,48 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Guys ye faltu admi h pisa leta h aur ek team nhi win krti iski isko pucho khud ny kbhi win kiya h kya sale ny muze se 2k ley aur harva diya",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "blames us for a loss and accuses us of taking money",
-   "reply": "Arre bhai, hum koi paise nahi lete aur na hi kisi ko team se win karane ki guarantee dete hain. Hum sirf analysis share karte hain, baaki jeetna ya haarna aapki kismat aur game par depend karta hai!"
-  },
-  {
-   "comment": "काम की बात कर ये लोगो बनाया ओ लोगो बनाया.... फालतू का टाइमपास 😡",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "criticizes video intros and animations as a waste of time",
-   "reply": "bhai seedha content pe dhyan denge ab se, bura laga toh sorry"
-  },
-  {
-   "comment": "Khali time pass mt kro",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "criticizes the content as useless time pass",
-   "reply": "bhai agar pasand nahi aaya toh skip kar sakte ho, sabka apna choice hota hai"
-  },
-  {
-   "comment": "Ab.tum bhi shadi kr lo ar dream 11 ka chakkar rhne hi do \nKya fayda team ka bhad m jane do ab",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "tells us to get married and give up on fantasy cricket since it has stopped",
-   "reply": "Arre bhai, shadi ka toh pata nahi par cricket aur analysis ka safar toh chalta rahega 😄"
-  },
-  {
-   "comment": "Bhai tem banane se kya fayda hai",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "wonders what the use of making teams is now",
-   "reply": "Arre bhai, fun ke liye aur match ka maza lene ke liye hoti hai analysis 👍 Baki game enjoy karna hi sabse important hai."
-  },
-  {
-   "comment": "Bhai tem lagane se kya fayda hai",
-   "video": "ADF vs BWF Dream11 Team, ADF vs BWF Dream11 Prediction, Amsterdam Flames vs Belfast Wolves",
-   "meaning": "asks what is the use of making teams now since paid fantasy apps stopped",
-   "reply": "Sahi baat hai bhai, ab bas match dekhne aur enjoy karne ke liye hi maza hai 🙌"
-  },
-  {
-   "comment": "Abe Bhai Dream 11 ban ho gya hai ab kabhi free money contest ya pad contest kabhi nhi aayga ishliye faltu me video banana band karo koi aur chijh ka video banawo ok bro 💯✅🤣😂",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "says Dream11 is banned and asks to stop making fantasy videos",
-   "reply": "Arre bhai, hum toh sirf cricket analysis aur fun ke liye videos banate hain, game se koi lena-dena nahi hai 😄"
-  },
-  {
    "comment": "Hi sir \n\nETPL match \nSco w vs NED w\n SDS vs CDK Delhi \nPlease video chahiye",
    "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
    "meaning": "asks for match analysis videos for several upcoming series",
@@ -441,9 +399,51 @@
    "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "asks which app to use for fantasy teams",
    "reply": "भाई हम किसी भी ऐप का इस्तेमाल नहीं करते और न ही किसी को रिकमेंड करते हैं। हम सिर्फ क्रिकेट एनालिसिस और फन के लिए वीडियो बनाते हैं, आप फ्री-टू-प्ले खेल सकते हैं! 😊"
+  },
+  {
+   "comment": "भाई fanatacy खेले किस प्लेटफॉर्म पर \nड्रीम 11 तो बंद हो गई",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "asks which app to play on now that Dream11 has stopped",
+   "reply": "हां भाई, अब तो सब लोग यही पूछ रहे हैं 😔 फ्री-टू-प्ले वाले ऐप्स पर मजे के लिए खेल सकते हो, पैसे मत लगाना 👍"
+  },
+  {
+   "comment": "Bro BBL India mai bhi ho raha hai aajkal kiya",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "asks if BBL matches are being played in India nowadays",
+   "reply": "Arre nahi bhai, BBL toh Australia mein hi ho raha hai, bas hum yahan baithkar uski analysis kar rahe hain! 😄"
+  },
+  {
+   "comment": "Telegram ka link do bro",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "asks for the Telegram link",
+   "reply": "Telegram link video ke description mein hai bhai 👍"
+  },
+  {
+   "comment": "MODI 11pe team banao \n15 lakh first prize hai\n😂😂😂",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "jokes about making a team on a funny fictional app for a big prize",
+   "reply": "Arre bhai 😂 Modiji ka toh pata nahi, par free-to-play apps pe hi maza lo, paisa mat lagao 👍"
+  },
+  {
+   "comment": "Bhai sabhi slide ka pdf de Dena chahiye link se.",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "asks for a downloadable PDF of all slides shown in the video",
+   "reply": "Badhiya suggestion hai bhai"
+  },
+  {
+   "comment": "Good morning bro",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "a friendly morning greeting",
+   "reply": "Good morning bhai saab ❤️ Kaise ho?"
+  },
+  {
+   "comment": "❤❤❤ GOOD MORNING SIR ❤❤❤\n❤❤❤ VERY GOOD AND ALL THE BEST VIDEO ANALYSIS SIR JI THANK YOU SIR JI ❤❤❤❤❤❤",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "praise",
+   "reply": "Good morning bhai ❤️ Shukriya bhai!"
   }
  ],
  "last_review": "2026-12-21",
  "last_review_at": 1797896843.08381,
- "reviewed_upto": 22
+ "reviewed_upto": 15
 }
