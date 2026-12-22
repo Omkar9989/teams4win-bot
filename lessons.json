@@ -83,48 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hi sir \n\nETPL match \nSco w vs NED w\n SDS vs CDK Delhi \nPlease video chahiye",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "asks for match analysis videos for several upcoming series",
-   "reply": "Arre bhai, itne saare matches ki request ke liye shukriya! Par abhi schedule alag hai, isliye cover nahi kar payenge 🙏"
-  },
-  {
-   "comment": "Fatlu ka gyan mat pelo or overacting mat karo",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "criticizes the style and presentation of the video",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Are bhai prediction karne se pahle jo knowledge aap de rahe ho bo sahi do match ya highlights to dekh liya karo scorecard dekhane se kuch nhi hota h pura match dekha hai is ground pe 3 match me spin hi ho rahi jab Jake spin ko wicket mile hai batting",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "criticizes pitch analysis and suggests watching full matches instead of just scorecards",
-   "reply": "Pitch aur conditions ki yeh detailed observation share karne ke liye shukriya bhai"
-  },
-  {
-   "comment": "Bhai aap aisi kaun si app Hai jismein 1 karod Jeet paye Ab to aisi koi hai hi nahin",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "notes that big prize pool apps have stopped and asks if any such app still exists",
-   "reply": "Haan bhai, ab to sab jagah wahi scene hai. Bas cricket match ka maza aur analysis enjoy karo, free-to-play hi best hai 👍"
-  },
-  {
-   "comment": "भाई जी बस टीम थोड़ी पहले दे दिया करो ताकि मुझे लगाने❤❤❤❤❤❤❤❤",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "asks for the team earlier so they can use it in contests",
-   "reply": "लेट रिप्लाई के लिए सॉरी भाई, वीडियो हमेशा टाइम से ही अपलोड करने की कोशिश करते हैं 🙏"
-  },
-  {
-   "comment": "Bhai aap ki aaj ki Di Gai TV mast Thi kripya karke morning mein bhi jaldi se jaldi team de dena let mat Karna aapki mini GL aur small GL wali team bahut mast rahti hai❤❤❤❤❤❤❤❤❤",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "praise for small and mini GL team picks and a request for early morning updates",
-   "reply": "Arre bhai, itne saare pyaar ke liye shukriya, koshish toh hamesha best analysis dene ki hi rehti hai ❤️"
-  },
-  {
-   "comment": "Bro c the map of the place where the match is playing no. of island",
-   "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
-   "meaning": "points out a humorous geography detail about the island venue",
-   "reply": "Arre bhai, map ki baat hi alag hai wahan toh islands ka alag hi scene hai 😂"
-  },
-  {
    "comment": "Bahi kon bower kab boling jarega wo to badato yar",
    "video": "TKR vs JKM Dream11 Team, TKR vs JKM Dream11 Prediction, Trinbago Knight Riders vs Jamaican",
    "meaning": "asks for bowler rotation and bowling spell details in the analysis",
@@ -441,9 +399,51 @@
    "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "praise",
    "reply": "Good morning bhai ❤️ Shukriya bhai!"
+  },
+  {
+   "comment": "❤❤❤ love you bhaiya ji ❤❤❤",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "praise and love",
+   "reply": "Love you too bhai ❤️ Bas aise hi apna pyaar banaye rakho!"
+  },
+  {
+   "comment": "Good job",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! ❤️"
+  },
+  {
+   "comment": "👍",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Aapko prediction kaisa laga?"
+  },
+  {
+   "comment": "Bhaiya aap gl ki badiya team de to ho par me harr barr ek player ki vajah se miss ho jata hu..\nMe aap ki hi same team se khel ta hu\nMe 6 team bana ta hu",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "fan says they follow our teams and make 6 teams, but always miss winning by just one player",
+   "reply": "Arre bhai, ek do player ki vajah se miss hona bada dukh deta hai, par kismat bhi sath honi chahiye 😔"
+  },
+  {
+   "comment": "Mast prediction hai bhai❤",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Prediction pasand aayi yeh sunkar khushi hui!"
+  },
+  {
+   "comment": "​@Teams4winek match to ho gya",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "points out that the match has already been played",
+   "reply": "Arre haan bhai, match ho chuka hai, par hum stats aur analysis baad mein bhi discuss kar sakte hain! 😄"
+  },
+  {
+   "comment": "Bhai❤❤❤❤",
+   "video": "IND vs SL 1st T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "praise and love",
+   "reply": "Arre Ramprasad bhai, aap toh har jagah pyaar barsa dete ho ❤️ Shukriya bhai!"
   }
  ],
  "last_review": "2026-12-21",
  "last_review_at": 1797896843.08381,
- "reviewed_upto": 15
+ "reviewed_upto": 8
 }
