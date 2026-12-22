@@ -1,36 +1,38 @@
 # Daily viewer review
 
-_22 Dec 2026, 02:47 PM IST · 75 comments · last 1 days_
+_22 Dec 2026, 03:06 PM IST · 76 comments · last 1 days_
 
 ## Overall mood
-Viewers are highly appreciative of the detailed research and helpful team predictions, though some feel frustrated due to recent fantasy app bans and match losses.
+Appreciative and engaged. Viewers love the detailed stats and match insights, though some are anxious about app bans and real-money gaming laws.
 
 ## What viewers love
-- Detailed player analysis and match statistics ("itna sara risharsh karne ke liye").
-- Accurate match previews and motivational delivery.
+- In-depth player analysis and stats: *"Bhai kya saderland boling krega"* and *"good skills se dream team banake give raha hai"*
+- Hard work and time-saving breakdowns: *"ham logo ke pass toh time hi nhi Ho politely... thank u tim nikal kar video dhek leta hu"*
+- Venue stats and head-to-head records: *"Venue k sath last 5 match at venue aur Head to head ke sath Head to head last 5 match"*
 
 ## Complaints and problems
-- Confusion about fantasy app availability following recent bans ("Dream 11 to band ho gayi").
-- Too many ads during videos.
-- Minor errors in player name pronunciation and missing domestic player records.
+- About 10 comments complain about too many ads in videos ("Too many adds").
+- Confusion about app availability and fantasy rules following recent news ("Dream 11 chalu hoga").
+- A few viewers reported losses in matches ("Aaj ka din bahut bekar tha bahut loss Ho Gaya").
 
 ## Requests and suggestions
-- India vs Sri Lanka match predictions.
-- Specific stadium venue records instead of general stats.
-- Powerplay wicket analysis and providing video slide PDFs via links.
-*(Note: Requests for specific real-money gaming apps or contest types cannot be addressed due to India's online gaming laws under PROGA).*
+- Requests for India vs Sri Lanka match predictions.
+- Requests to provide slide PDFs via links.
+- Suggestions to add powerplay wicket counts and specific stadium records.
+- Questions on where to play and which apps to use (Note: real-money gaming apps and paid contest content cannot be recommended or covered due to India's online gaming law, PROGA).
 
 ## Common questions
-- "Fantasy game konsi app me khelne ka he?"
-- "Bhai kya saderland boling krega?"
+- "Bhai konsa app pe fantasy team banaye?"
+- "Gajab bhaiya kya jeetne par inam milta hai ya nahi"
 
 ## Video-by-video notes
-- **SIX vs REN Dream11 Prediction**: Viewers requested more specific stadium stats and powerplay wicket estimates.
-- **SA-W vs IND-W 3rd ODI**: A viewer corrected the pronunciation of player Wolvaardt.
+- **IND vs SL T20I:** High engagement; users asking for team PDFs and match predictions.
+- **SA-W vs IND-W ODI:** Correction on player pronunciation ("Wolvaardt is pronounced वोल्फार्ट").
+- **SIX vs REN (BBL):** Praised for research, but complaints about high ad frequency.
 
 ## Top 5 things to do next
-1. Remind viewers in videos that the channel is strictly for cricket analysis and entertainment, bypassing any app recommendation questions due to legal restrictions.
-2. Include specific venue/stadium records in upcoming match previews.
-3. Add powerplay wicket analysis to pitch reports.
-4. Double-check player name pronunciations and domestic stats before recording.
-5. Create dedicated prediction videos for upcoming India vs Sri Lanka fixtures.
+1. Reduce mid-roll ad frequency to address viewer complaints.
+2. Publish upcoming IND vs SL match predictions promptly.
+3. Share downloadable PDF links of analysis slides in the description.
+4. Add specific stadium records and powerplay wicket estimates to preview videos.
+5. Address pronunciation feedback (e.g., player names) in future audio.
