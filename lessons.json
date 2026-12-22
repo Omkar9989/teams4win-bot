@@ -83,48 +83,6 @@
  ],
  "exchanges": [
   {
-   "comment": "विडिओ टाइम पर दिया करों भाई",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "wants videos to be uploaded on time",
-   "reply": "थोड़ी देर के लिए माफ़ी भाई, आगे से समय पर वीडियो लाने की पूरी कोशिश रहेगी 👍"
-  },
-  {
-   "comment": "Dream11 ab  nahin aaega bhai",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "sad that Dream11 stopped",
-   "reply": "haan bhai, abhi toh sabhi miss kar rahe hain 😔"
-  },
-  {
-   "comment": "😢🎉😂❤😂😂😂😂🎉",
-   "video": "ECR vs DNG Dream11 Team, ECR vs DNG Dream11 Prediction, Edinburgh Castle Rockers vs Dublin",
-   "meaning": "mixed emotional emojis showing a playful and fun mood",
-   "reply": "Arre Subhash bhai, it saare emojis ek sath dekh ke lagta hai aapke saare emotions ek hi comment mein nikal gaye 😂"
-  },
-  {
-   "comment": "👍👍",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "appreciation",
-   "reply": "👍"
-  },
-  {
-   "comment": "Good",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "praise",
-   "reply": "Shukriya bhai"
-  },
-  {
-   "comment": "अरे भाई ड्रीम 11 बंद हो गया अपना वीडियो बनाने की फिल्म खत्म करो",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "expresses frustration that Dream11 stopped and tells us to stop making videos",
-   "reply": "Arre bhai, humara kaam sirf cricket ka maza aur analysis share karna hai, baki game toh apni jagah hai 👍"
-  },
-  {
-   "comment": "Sir aapka video m hindi word neache aa raha hai use hata degiya pura video nahi dekh pa raha hu kuch cut ho raha hai",
-   "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
-   "meaning": "complains that video captions or text at the bottom are cutting off the view",
-   "reply": "Arre bhai, captions ki problem ke liye sorry"
-  },
-  {
    "comment": "Super sar",
    "video": "IND-W vs TL-W Dream11 Team, IND W vs TL W Dream11 Prediction, India vs Thailand Women T20 ",
    "meaning": "praise",
@@ -441,9 +399,51 @@
    "video": "GLG vs DNG Dream11 Team, GLG vs DNG Dream11 Prediction, Glasgow Cosmics vs Dumblin Guardia",
    "meaning": "praises the prediction and mentions joining an app based on our suggestion",
    "reply": "Bhai hum kisi bhi app ko promote nahi karte, bas analysis aur fun ke liye videos banate hain! Free-to-play hi khelo 👍"
+  },
+  {
+   "comment": "Too many adds....😌😌😌",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "complaining about too many ads in the video",
+   "reply": "Arre bhai caption off karke dekho, ads thode kam lagenge 👍"
+  },
+  {
+   "comment": "Bhai❤❤",
+   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
+   "meaning": "simple love and support through heart emojis",
+   "reply": "Arre Ramprasad bhai, aap toh har video pe nazar aate ho ❤️ Love you too!"
+  },
+  {
+   "comment": "Sir Wolvaardt is pronounced वोल्फार्ट.",
+   "video": "SA-W vs IND-W 3rd ODI Dream11 Prediction | South Africa Women vs India Women Today Match P",
+   "meaning": "pronunciation correction of player Laura Wolvaardt",
+   "reply": "Shukriya bhai, naam ka pronunciation batane ke liye 🙏"
+  },
+  {
+   "comment": "Are khelna konse app par hai ye to btao",
+   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
+   "meaning": "asks which app to play on",
+   "reply": "Bhai hum kisi bhi app ya platform ka naam suggest nahi karte, bas cricket analysis aur fun ke liye videos banate hain"
+  },
+  {
+   "comment": "❤",
+   "video": "SA vs ZIM Dream11 Team, SA vs ZIM Dream11 Prediction, South Africa vs Zimbabwe T20i Predic",
+   "meaning": "Sending love and appreciation",
+   "reply": "Shukriya bhai, aapka support dekh kar bahut khushi hoti hai! ❤️"
+  },
+  {
+   "comment": "जैसे इन टूर्नामेंट में इम्पैक्ट प्लेयर नहीं होते वैसे इपल मैं भी नहीं होने चाहिए ताकि बोलिंग ओल राउंडर या बैटिंग ओल राउंडर मिलेंगे जैसे हार्दिक पंड्या omar zai",
+   "video": "GLG vs DNG Dream11 Team, GLG vs DNG Dream11 Prediction, Glasgow Cosmics vs Dumblin Guardia",
+   "meaning": "Suggests removing impact player rule in IPL to give more value to all-rounders.",
+   "reply": "सही कहा भाई, इम्पैक्ट प्लेयर रूल से ऑलराउंडर्स का असली महत्व छिप जाता है। बिल्कुल सही बात पकड़ी है आपने! 👍"
+  },
+  {
+   "comment": "विशेष बाबू को राम राम",
+   "video": "GLG vs DNG Dream11 Team, GLG vs DNG Dream11 Prediction, Glasgow Cosmics vs Dumblin Guardia",
+   "meaning": "A friendly greeting and respect from a fan.",
+   "reply": "राम राम कृष्ण भाई, कैसे हो आप? काफी दिनों बाद दिखे आप! 😊"
   }
  ],
  "last_review": "2026-12-21",
  "last_review_at": 1797896843.08381,
- "reviewed_upto": 36
+ "reviewed_upto": 29
 }
