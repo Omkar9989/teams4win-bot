@@ -1,38 +1,36 @@
 # Daily viewer review
 
-_21 Dec 2026, 03:16 PM IST · 67 comments · last 1 days_
+_22 Dec 2026, 02:47 PM IST · 75 comments · last 1 days_
 
 ## Overall mood
-Viewers are very appreciative and trusting of the analysis, though a few expressed frustration after missing out on Grand Leagues by narrow margins.
+Viewers are highly appreciative of the detailed research and helpful team predictions, though some feel frustrated due to recent fantasy app bans and match losses.
 
 ## What viewers love
-- Detailed player form breakdowns and reliable match predictions.
-- The helpful community spirit and friendly delivery.
+- Detailed player analysis and match statistics ("itna sara risharsh karne ke liye").
+- Accurate match previews and motivational delivery.
 
 ## Complaints and problems
-- Missing players from playing XIs ("*Livingston nehi khelega shabko maloom thaa*") and stat discrepancies.
-- Queries about app availability due to local gaming laws (PROGA), which cannot be addressed.
-- Screen visibility issues when harsh lighting blocks screenshots.
+- Confusion about fantasy app availability following recent bans ("Dream 11 to band ho gayi").
+- Too many ads during videos.
+- Minor errors in player name pronunciation and missing domestic player records.
 
 ## Requests and suggestions
-- IND vs Sri Lanka T20 videos.
-- Australia Domestic Women's (WNCL) and Bangladesh Women vs New Zealand ODI videos.
-- Including innings-wise performance for batters/bowlers and final pitch details.
-- Slower pacing when explaining playing XIs and impact players.
-- Adding a "one-linear prediction" at the end of videos.
+- India vs Sri Lanka match predictions.
+- Specific stadium venue records instead of general stats.
+- Powerplay wicket analysis and providing video slide PDFs via links.
+*(Note: Requests for specific real-money gaming apps or contest types cannot be addressed due to India's online gaming laws under PROGA).*
 
 ## Common questions
-- How to join the Telegram channel?
-- Which fantasy apps to use and how to play on iOS?
-- How to recover from overall fantasy losses?
+- "Fantasy game konsi app me khelne ka he?"
+- "Bhai kya saderland boling krega?"
 
 ## Video-by-video notes
-- **ADKR vs GG Final:** Viewers asked for pitch condition details and clear screen space for taking screenshots.
-- **STA vs HEA:** Requests for innings-specific stats and one-liners.
+- **SIX vs REN Dream11 Prediction**: Viewers requested more specific stadium stats and powerplay wicket estimates.
+- **SA-W vs IND-W 3rd ODI**: A viewer corrected the pronunciation of player Wolvaardt.
 
 ## Top 5 things to do next
-1. Speak slower and explain playing XIs and impact players step-by-step.
-2. Add a quick "one-linear prediction" segment at the end of videos.
-3. Include innings-wise performance stats for key batters and bowlers.
-4. Step aside from harsh lighting so viewers can easily take screenshots.
-5. Remind viewers how and where to join the official Telegram channel.
+1. Remind viewers in videos that the channel is strictly for cricket analysis and entertainment, bypassing any app recommendation questions due to legal restrictions.
+2. Include specific venue/stadium records in upcoming match previews.
+3. Add powerplay wicket analysis to pitch reports.
+4. Double-check player name pronunciations and domestic stats before recording.
+5. Create dedicated prediction videos for upcoming India vs Sri Lanka fixtures.
