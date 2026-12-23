@@ -107,54 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Sham Tak IND VS SHRILANKA KA Video UPLOAD KAR DO BHAI TOMORROW MATCH HAI",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "asks for the upcoming India vs Sri Lanka match video by evening",
-   "reply": "Arre bhai, schedule ke hisaab se video aati hai, channel par update check karte raho 👍"
-  },
-  {
-   "comment": "Super prediction 🎉",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! Kis player ke stats ne sabse zyada help ki?"
-  },
-  {
-   "comment": "Thank 🙏 you brother keep going on ❤🎉🎉🎉",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "praise and encouragement for the channel",
-   "reply": "Shukriya MGProfessorR bhai, bas aise hi pyaar banaye rakho 🔥"
-  },
-  {
-   "comment": "Str toss winner 🎉",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "guessing Adelaide Strikers will win the toss",
-   "reply": "dekhte hain kiska luck chalta hai toss mein bhai"
-  },
-  {
-   "comment": "bohot Acah bhai",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "praise",
-   "reply": "Shukriya bhai"
-  },
-  {
-   "comment": "Sir app ka link kaha milega",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "asks for the link to the app mentioned in the video title",
-   "reply": "Bhai hum kisi app ko promote nahi karte, bas cricket analysis aur fun ke liye videos banate hain! 😊"
-  },
-  {
-   "comment": "Str match winner 🎉🎉🎉",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "predicts Adelaide Strikers will win the match",
-   "reply": "dekhte hain Strikers kaisa perform karti hai bhai"
-  },
-  {
-   "comment": "Konsi app par khele bhaiya",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "asks which app to use for fantasy play",
-   "reply": "Bhai kisi app ka naam nahi bata sakte, hum sirf cricket analysis dete hain, free-to-play apps pe maze ke liye khelo"
-  },
-  {
    "comment": "Good afternoon sir",
    "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
    "meaning": "greeting",
@@ -465,9 +417,57 @@
    "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
    "meaning": "asks to come live with team provision for the match",
    "reply": "Arre bhai, live aane ka schedule toh nahi hota, bas video ke stats dekh ke khud try karo!"
+  },
+  {
+   "comment": "😅😢 Dream 11 sutter down ho gaya",
+   "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
+   "meaning": "sad that Dream11 stopped",
+   "reply": "Arre bhai, sach mein yaar, sabhi ko iski aadat ho gayi thi 😔 Lekin abhi ke liye bas match ka maza lo aur free-to-play games khelo!"
+  },
+  {
+   "comment": "Smal legue ka app ka link do",
+   "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
+   "meaning": "asks for an app link to play small league fantasy cricket",
+   "reply": "Bhai hum kisi bhi app ka link nahi dete aur na hi kisi app ko promote karte hain, bas free-to-play fun ke liye khelo bas"
+  },
+  {
+   "comment": "😊😮😢😢🎉❤😂🎉😢😢",
+   "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
+   "meaning": "emotional reactions and emojis from a regular fan",
+   "reply": "Arre Subhash bhai, emojis ki poori baarat hi le aaye 😂 Shukriya bhai!"
+  },
+  {
+   "comment": "Bhai dream 11 band hogya hai lakin usme Responsible play ka ek nya option add hua hai wo kiya hai ?",
+   "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
+   "meaning": "asks about the new responsible play option on Dream11",
+   "reply": "Bhai uske baare mein toh mujhe exact idea nahi hai, wahan app pe hi details mil jayengi 👍"
+  },
+  {
+   "comment": "Bhai ab dream 11 band ho gaya hai",
+   "video": "SLK vs JKM Dream11 Team, SLK vs JKM Dream11 Prediction, St Lucia Kings vs Jamaican Kingsme",
+   "meaning": "sad that dream11 stopped",
+   "reply": "Arre bhai, haan yaar, kafi logo ko iski aadat ho gayi thi 😔 bas match ke mazee lo abhi ke liye"
+  },
+  {
+   "comment": "Dream 11 me free contast bandh kyu hua es pe video banaiye sir",
+   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
+   "meaning": "asks why free contests stopped on Dream11",
+   "reply": "Bhai is baare mein mujhe exact idea nahi hai, app ke rules ya updates wahan hi check karne padenge 👍"
+  },
+  {
+   "comment": "Match delay hua kya sir",
+   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
+   "meaning": "asks if the match was delayed",
+   "reply": "Arre bhai, thoda late reply ke liye sorry! Us waqt weather ya ground conditions ki wajah se thoda delay ho gaya tha match mein"
+  },
+  {
+   "comment": "Toss hua ki nahi sir",
+   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
+   "meaning": "asks if the toss has happened yet",
+   "reply": "Arre bhai, woh match toh kaafi pehle ho chuka hai, abhi naye match ke updates channel par mil jayenge 👍"
   }
  ],
  "last_review": "2026-12-23",
  "last_review_at": 1798030060.698297,
- "reviewed_upto": 37
+ "reviewed_upto": 29
 }
