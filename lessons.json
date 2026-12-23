@@ -107,54 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai Uttar Pradesh wali match ki video bna kro",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "requests video coverage for domestic matches from Uttar Pradesh",
-   "reply": "UP ke matches ke baare mein kehne ke liye shukriya bhai, request note kar li hai 👍"
-  },
-  {
-   "comment": "😅😢🎉😂🎉😢🎉😂😂😢😢😢",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "mixed emotional emojis showing a playful mix of fun and sadness about how cricket matches go",
-   "reply": "Arre Subhash bhai, itne saare mixing emojis dekh kar lagta hai match ne saare emotions bahar nikal diye 😂 Shukriya bhai!"
-  },
-  {
-   "comment": "Bhai kya hua aap ko please btao",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "asking why we stopped uploading or what happened to the channel",
-   "reply": "Arre bhai, kuch nahi bas thoda break liya tha, abhi sab theek hai aur naye matches ki videos aati rahengi! ❤️"
-  },
-  {
-   "comment": "team kis ke liye banaye ge bhai band ho gya hai sab",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "sad that Dream11 stopped",
-   "reply": "Arre bhai, wahi toh, naye rules ke baad sab band ho gaya hai 😅 Ab toh bas bina paise ke match enjoy karne ka maza hai!"
-  },
-  {
-   "comment": "Bas karo bhai jisne subscribe Kiya he woh he unsubscribe karenge",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "unsubscribing due to frustration with fantasy cricket context",
-   "reply": "Arre bhai, agar content pasand nahi aa raha toh koi baat nahi, aapki marzi hai 👍"
-  },
-  {
-   "comment": "बिना टीम के क्या फायदा",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "complains that videos without teams are useless now",
-   "reply": "भाई हम सिर्फ क्रिकेट एनालिसिस और stats शेयर करते हैं, टीम खुद बनानी होती है 👍"
-  },
-  {
-   "comment": "Thanks for the cpl team.",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "praise for the CPL video and team analysis",
-   "reply": "Shukriya bhai! CPL matches ke stats aur analysis pasand aaye yeh jaan kar achha laga 👍"
-  },
-  {
-   "comment": "Thanks ❤❤bro",
-   "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
-   "meaning": "appreciation and thanks for the video",
-   "reply": "welcome bro ❤️"
-  },
-  {
    "comment": "Thank you for vidio ❤",
    "video": "ABF vs BR Dream11 Team, ABF vs BR Dream11 Prediction, Antigua Barbuda vs Barbados Tridents",
    "meaning": "praise",
@@ -465,9 +417,57 @@
    "video": "Dream 11 Wapas nhi aaega #dream11",
    "meaning": "has some issue and needs help",
    "reply": "Arre bhai, batao kya problem ho gayi, main kaise help kar sakta hoon?"
+  },
+  {
+   "comment": "Sab badhiya bro but Aaj ka match Kitna ganda Khel rahe hain.",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "disappointed with how the teams are playing in today's match",
+   "reply": "sach mein bhai, umeed ke hisaab se bilkul nahi khel rahe hain 😔"
+  },
+  {
+   "comment": "Bhai is ST vs STR ke match me pehale 5 over me Aisa lag raha tha ki ST apana hi 15 pe allout ka record tod degi 🤣🤣🤣🤣🤣\nAur udhar PSL me hydrabad ka malik bol raha he marsh ko dene ke liye paise nahi he 🤣🤣🤣🤣",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "finds the batting collapse funny and makes a joke about team owners",
+   "reply": "Arre bhai 😂 pehle 5 over dekh ke toh sach mein saans ruk gayi thi, sahi timing pe pakda joke 🔥"
+  },
+  {
+   "comment": "Hello bhai mera deposit issue hai 1win ka 3 din hogye solve Kara do",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "asks for help with a deposit issue on a betting app",
+   "reply": "Bhai, hum kisi bhi app se jude nahi hain, aapko uss app ke official support se hi baat karni padegi 🙏"
+  },
+  {
+   "comment": "😅​@Teams4win",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "tagging us playfully with laughing and sweat emojis",
+   "reply": "Arre bhai 😂 kya chal raha hai, match enjoy kar rahe ho ya nahi? 🔥"
+  },
+  {
+   "comment": "​@Teams4winap bhi Vishesh bhai",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "fan saying \"you too, Vishesh bhai\" in a friendly chat style",
+   "reply": "Aur batao Paras bhai, match ki taiyaari ho gayi ya nahi 🔥"
+  },
+  {
+   "comment": "Vishesh bhai ​Comment dkhke hasi aarhi h itne time baad aarhe h reply​@Teams4win",
+   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
+   "meaning": "Paras is amused and happy to see your replies coming in after a long time",
+   "reply": "Arre Paras bhai bas koshish yahi rehti hai ki sabke comments padh saku, maza aa gaya dekh ke"
+  },
+  {
+   "comment": "Reply 2 sal baad krne ka kya faida ​@Teams4win",
+   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
+   "meaning": "points out that the reply is coming two years late",
+   "reply": "Arre bhai notification late aaya hoga ya comment miss ho gaya hoga, abhi toh sab naye matches chal rahe hain! 👍"
+  },
+  {
+   "comment": "Bhai mujhe to lagat hai run acche bana sakte hai pitch acchi mil rhi hai pta nhi ye kyu nhi bna pa rhe hai",
+   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
+   "meaning": "wonders why players aren't scoring despite good pitch conditions",
+   "reply": "Arre bhai, pitch kitni bhi achhi ho, kai baar players ka form sath nahi deta"
   }
  ],
  "last_review": "2026-12-22",
  "last_review_at": 1797983255.1207054,
- "reviewed_upto": 2
+ "reviewed_upto": 0
 }
