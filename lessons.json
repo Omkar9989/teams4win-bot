@@ -107,48 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hi",
-   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
-   "meaning": "just a casual greeting",
-   "reply": "Hi bhai, kaise ho? 😊"
-  },
-  {
-   "comment": "Sir pcl ka team prediction daliye",
-   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
-   "meaning": "asks for a prediction video for the PCL tournament",
-   "reply": "PCL ke liye request ke liye thanks bhai, aage ke tournaments ke videos channel par milte rahenge"
-  },
-  {
-   "comment": "Raghuveer ko nahi le paya  loss hua 1point se very nice production",
-   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
-   "meaning": "says a player missed out causing a 1-point loss, but praises the prediction",
-   "reply": "Arre bhai 1 point se reh jana bada dukh deta hai, par prediction pasand aane ke liye shukriya 🙏"
-  },
-  {
-   "comment": "😢🎉😂😂😂",
-   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
-   "meaning": "mixed emotional reaction to the match outcome",
-   "reply": "Arre bhai, itne saare alag-alag emojis dekh ke lagta hai match ne saare emotions ek hi baar mein nikalwa diye"
-  },
-  {
-   "comment": "હરે કૃષ્ણ 🌅🌹Զเधॆ  Զเधॆ 🌹",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "religious greeting",
-   "reply": "हरे कृष्ण 🌅 राधेश्याम भाई 🙏"
-  },
-  {
-   "comment": "❤❤❤❤ GOOD MORNING SIR ❤❤❤❤ALL THE BEST VIDEO ANALYSIS SIR JI THANK YOU SIR JI ❤❤❤❤❤❤",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "praise and morning wishes",
-   "reply": "Good morning bhai ❤️ Shukriya bhai!"
-  },
-  {
-   "comment": "Dream 11 Ne price money Kyo wapas le lee",
-   "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
-   "meaning": "asking why Dream11 took back prize money",
-   "reply": "Bhai, in sab cheezon se hamara koi lena-dena nahi hai, hum sirf cricket analysis ke liye videos banate hain 🙏"
-  },
-  {
    "comment": "Bro iam madhav dream leven paisa contest nahi run ho raha hai paid contest chalu nahi ho raha hai phir dream bandh ho raha kaya bro paid contest nahi cricket ka dream team ka videos kaun dektha bro mera paisa three lakh chal gaya 3lakhs loss iam iam ",
    "video": "SMP vs TGC Dream11 Team, SMP vs TGC Dream11 Prediction, Siechem Madurai vs Trichy Grand Ch",
    "meaning": "sad about losing money and paid fantasy contests stopping",
@@ -465,9 +423,51 @@
    "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
    "meaning": "complains about match fixing in the TNPL league",
    "reply": "Arre bhai, TNPL mein toh kai baar close matches aur unexpected turns dekhne ko milte hain, baaki toh game ka maza lo"
+  },
+  {
+   "comment": "Mujhe to win11 ab bakwas lag rha hai",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "Expressing frustration and dislike towards a fantasy gaming app.",
+   "reply": "Match ko bas fun aur entertainment ke liye dekho bhai, wohi sabse sahi hai 👍"
+  },
+  {
+   "comment": "🙏",
+   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
+   "meaning": "sending respect or greetings",
+   "reply": "Namaste Kapur ji"
+  },
+  {
+   "comment": "Hi",
+   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
+   "meaning": "casual greeting from the fan",
+   "reply": "Hello bhai"
+  },
+  {
+   "comment": "Sir Mera win 11 pe withdraw received nhi Hua hai 72 hours se Jada ho gye  help kro\nReply dedo bhai main tumbare reply ka wait kerrha hu",
+   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
+   "meaning": "withdrawal stuck on a gaming app and asking for help",
+   "reply": "Bhai, hum kisi bhi fantasy app se nahi jude hain aur na hi transactions handle karte hain. Aapko us app ke official support se hi contact karna padega 🙏"
+  },
+  {
+   "comment": "Bro rain chances kitna he",
+   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
+   "meaning": "asks about rain chances for the match",
+   "reply": "Match ke time weather conditions change ho sakti hain bhai, official forecast check kar lena 👍"
+  },
+  {
+   "comment": "Fixing bhut hoti hai tnpl me",
+   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
+   "meaning": "claims there is match fixing in the TNPL league",
+   "reply": "Arre bhai, domestic leagues mein kai baar aise close matches dekhne ko milte hain jo thode alag lagte hain, baaki game ko bas sport ki tarah enjoy karo"
+  },
+  {
+   "comment": "Bhaiya up t 20 league ka banavo video",
+   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
+   "meaning": "asks for a video on the Uttar Pradesh T20 league",
+   "reply": "UP T20 league ki request ke liye shukriya bhai 🙏"
   }
  ],
  "last_review": "2026-12-23",
  "last_review_at": 1798030060.698297,
- "reviewed_upto": 52
+ "reviewed_upto": 45
 }
