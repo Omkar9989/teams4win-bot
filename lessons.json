@@ -107,36 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "​@Teams4win fir bhi 1 team banakar muje bata sakte ho kay",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "asks for a custom fantasy team despite earlier refusal",
-   "reply": "Arre bhai samajho, team bananaallowed nahi hai, bas video ke stats dekh ke khud try karo"
-  },
-  {
-   "comment": "इसी वीडियो का इंतजार था\nधन्यवाद भाई ❤❤❤❤",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "praise",
-   "reply": "Arre bhai, late reply ke liye sorry!"
-  },
-  {
-   "comment": "21grem",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "random gibberish or typo",
-   "reply": "bhai sab theek? kya likhna chah rahe the"
-  },
-  {
-   "comment": "Bhai aap sessions bhi dete",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "asks if we provide session betting tips",
-   "reply": "Bhai hum session ya market ki tips nahi dete, sirf match ki analysis aur stats share karte hain! 👍"
-  },
-  {
-   "comment": "​​​@Teams4winhaa bhai apki har video or telegram channel yt channel fantasy ban  ke baad se hi dekh rha h",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "fan appreciates long-term support since fantasy stopped",
-   "reply": "Arre Paras bhai, itne saal se saath ho, yahi sabse badi jeet hai 🔥 Shukriya bhai!"
-  },
-  {
    "comment": "Yes bhai team bana li ab me bbl wala dekh raha hu ...like b kar diya 😆 ​@Teams4win",
    "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
    "meaning": "fan says they made the team, liked the video, and are now watching the BBL match preview",
@@ -465,9 +435,39 @@
    "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
    "meaning": "jokes about a slow runner getting run out and how it helped him win",
    "reply": "Arre bhai 😂 daudne me thoda slow tha toh run out hona hi tha, kismat acchi thi aapki!"
+  },
+  {
+   "comment": "Crornal aur hinks do trum tha very nice production and team",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "Praising the video prediction and trump player picks.",
+   "reply": "Shukriya bhai! Trump picks sahi baith gaye toh maza aa gaya"
+  },
+  {
+   "comment": "Opening over death over bataya Karo, bhai",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "asks for powerplay and death-over bowling details in analysis",
+   "reply": "Badhiya suggestion hai bhai, powerplay aur death overs ka data bhi kafi important hota hai! 👍"
+  },
+  {
+   "comment": "😅😮😢🎉😂😂😂😂🎉",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "mixed emojis reacting playfully to the match",
+   "reply": "Arre Subhash bhai, itne saare emojis dekh ke lagta hai match ke saare rang ek hi jagah dekh liye 😂"
+  },
+  {
+   "comment": "Sir ji thoda  players ke venue stats aur H2H stats and match up add karo toh video aur informative banegi",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "suggests adding venue stats, H2H records, and player matchups to make the video more informative",
+   "reply": "Badhiya suggestion hai bhai, venue aur stats se analysis sach mein aur better ho jati hai! 👍"
+  },
+  {
+   "comment": "Good evening bro",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "greeting",
+   "reply": "Good evening bhai"
   }
  ],
  "last_review": "2026-12-22",
  "last_review_at": 1797983255.1207054,
- "reviewed_upto": 36
+ "reviewed_upto": 31
 }
