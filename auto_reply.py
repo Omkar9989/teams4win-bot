@@ -334,21 +334,36 @@ def review_understanding(ai, cfg):
 
 
 def list_threads(yt, channel_id, page_token):
-    return yt.commentThreads().list(
-        part="snippet,replies",
-        allThreadsRelatedToChannelId=channel_id,
-        order="time",
-        maxResults=100,
-        textFormat="plainText",
-        pageToken=page_token,
-    ).execute()
+    """One page of comment threads. YouTube sometimes fails a page for a moment, so try once more first."""
+    for attempt in range(2):
+        try:
+            return yt.commentThreads().list(
+                part="snippet,replies",
+                allThreadsRelatedToChannelId=channel_id,
+                order="time",
+                maxResults=100,
+                textFormat="plainText",
+                pageToken=page_token,
+            ).execute()
+        except HttpError as e:
+            if "quotaExceeded" in str(e) or attempt == 1:
+                raise
+            print(f"  (YouTube hiccup loading comments, trying again: {str(e)[:80]})")
+            time.sleep(5)
 
 
 def fetch_new_comments(yt, channel_id, done, max_pages):
     """Newest comments that still need attention (newest first). 1 quota unit per page."""
     page_token = None
     for _ in range(max_pages):
-        res = list_threads(yt, channel_id, page_token)
+        try:
+            res = list_threads(yt, channel_id, page_token)
+        except HttpError as e:
+            if "quotaExceeded" in str(e):
+                raise
+            print(f"  (YouTube couldn't load this page of comments right now; the next run will pick them up: "
+                  f"{str(e)[:80]})")
+            return
         for thread in res.get("items", []):
             yield from thread_items(yt, thread, channel_id, done)
         page_token = res.get("nextPageToken")
