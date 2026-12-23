@@ -107,42 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "50000 loss ko kaise cover karu bhai",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "lost money on fantasy and asks how to recover it",
-   "reply": "bhai aise loss ke chakkar mein aur risk mat lo, isse door hi raho toh behtar hai 🙏"
-  },
-  {
-   "comment": "Sir ek baat puchni thi fantasywala ke withdrawal 5  din nhii h ye galat baat h na unki",
-   "video": "SIX vs REN Dream11 Prediction | SS vs MR | BBL 9th Match | Sydney Sixers vs Melbourne Rene",
-   "meaning": "asks about a withdrawal delay on a specific fantasy app",
-   "reply": "Bhai, main bas cricket analysis aur predictions deta hoon, transactions aur apps se mera koi lena-dena nahi hai 🙏"
-  },
-  {
-   "comment": "Nzw vs Banw ki team aayegi teligram pe",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "asks if the team for New Zealand Women vs Bangladesh Women will be posted on Telegram",
-   "reply": "Bhai, telegram par sirf match analysis aur stats share hote hain 👍"
-  },
-  {
-   "comment": "Awesome video",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "praise",
-   "reply": "Arre Paras bhai, aap toh har video pe milte ho ❤️ Shukriya bhai!"
-  },
-  {
-   "comment": "Video dekh raha tha ​@Teams4win",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "casual watch or greeting",
-   "reply": "are waah Anil bhai, video enjoy karo mast 🔥"
-  },
-  {
-   "comment": "Apke videos dekh dekh ke sikh raha bhai❤",
-   "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️ aise hi sikhate raho aur video enjoy karo 🔥"
-  },
-  {
    "comment": "​@Teams4win fir bhi 1 team banakar muje bata sakte ho kay",
    "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
    "meaning": "asks for a custom fantasy team despite earlier refusal",
@@ -465,9 +429,45 @@
    "video": "LKK vs ITT Dream11 Team, LKK vs ITT Dream11 Prediction, Vida Kovai Kings vs Idream Tiruppu",
    "meaning": "praise for getting a big win using the demo team from the old video",
    "reply": "Arre bhai, purane din yaad dila diye! Woh waqt hi alag tha"
+  },
+  {
+   "comment": "Kya fyda bro..Dream11 bhi ban hogya",
+   "video": "LKK vs ITT Dream11 Team, LKK vs ITT Dream11 Prediction, Vida Kovai Kings vs Idream Tiruppu",
+   "meaning": "sad that fantasy apps are banned",
+   "reply": "Arre bhai, woh time hi alag tha, ab toh bas free-to-play ke maze lo 😄"
+  },
+  {
+   "comment": "Vkk win",
+   "video": "LKK vs ITT Dream11 Team, LKK vs ITT Dream11 Prediction, Vida Kovai Kings vs Idream Tiruppu",
+   "meaning": "predicting a win for Vida Kovai Kings",
+   "reply": "bhai purana match hai, par wo match bhi kafi mazedaar tha! 👍"
+  },
+  {
+   "comment": "Abe dream 11 ka price contest band hua hai free me koi nahi khelaga bhai band kar tera channal 😡",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "angry that paid contests stopped and telling the channel to close",
+   "reply": "Arre bhai, hum toh sirf cricket stats aur analysis dete hain, free-to-play ya maze ke liye dekh sakte ho"
+  },
+  {
+   "comment": "😮😢🎉😂😂🎉😢",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "mixing emotional emojis reflecting a roller coaster of feelings about cricket",
+   "reply": "Arre Subhash bhai, lagta hai is match ne aapko saare emotions ek saath de diye 😂 Shukriya bhai!"
+  },
+  {
+   "comment": "Modi gaya bhai",
+   "video": "Bye Bye Dream11 || Dream11 Ban News | Online Real Money Gaming Bill 2025 || Dream11 Wapas ",
+   "meaning": "political comment on government regulations",
+   "reply": "Arre bhai, politics se door hi raho toh behtar hai, hum toh bas cricket ki baat karte hain"
+  },
+  {
+   "comment": "Crornal run out hua hai hathi ko  tej daudega nahi daud payega 30 gaj se run liya aur out ho gaya usi ne mujhe win karaya",
+   "video": "ABF vs GAW Dream11 Team, ABF vs GAW Dream11 Prediction, Antigua Barbuda vs Guyana Amazon W",
+   "meaning": "jokes about a slow runner getting run out and how it helped him win",
+   "reply": "Arre bhai 😂 daudne me thoda slow tha toh run out hona hi tha, kismat acchi thi aapki!"
   }
  ],
  "last_review": "2026-12-22",
  "last_review_at": 1797983255.1207054,
- "reviewed_upto": 42
+ "reviewed_upto": 36
 }
