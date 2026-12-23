@@ -107,30 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Ok",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "acknowledgement or neutral agreement",
-   "reply": "Thik hai bhai, aise hi saath bane rahiye 👍"
-  },
-  {
-   "comment": "Nice video",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "praise",
-   "reply": "Arre Paras bhai, itne time baad bhi aapka comment dekh ke maza aa gaya, shukriya bhai!"
-  },
-  {
-   "comment": "Bhai dream 11 paisa rakhna band kar diya h",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "sad that Dream11 stopped paid contests",
-   "reply": "haan bhai, ab zyadatar log free-to-play pe hi shift ho gaye hain 😔 match enjoy karna hi asli maza hai!"
-  },
-  {
-   "comment": "Bol rhe the app",
-   "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
-   "meaning": "asking about the gaming app mentioned or used in the video",
-   "reply": "Bhai hum kisi bhi app ko promote nahi karte, bas cricket analysis share karte hain!"
-  },
-  {
    "comment": "Bhai europian league to nhi bna rhe the",
    "video": "ECR vs GLG Dream11 Team, ECR vs GLG Dream11 Prediction, Edinburgh Castle Rockers vs Glasgo",
    "meaning": "asking why we are covering European league matches instead of bigger ones",
@@ -465,9 +441,33 @@
    "video": "NZ-W vs BAN-W 3rd ODI Dream11 Prediction | New Zealand Women vs Bangladesh Women Today Mat",
    "meaning": "asks for the upcoming India vs Sri Lanka match video by evening",
    "reply": "Arre bhai, schedule ke hisaab se video aati hai, channel par update check karte raho 👍"
+  },
+  {
+   "comment": "Super prediction 🎉",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Kis player ke stats ne sabse zyada help ki?"
+  },
+  {
+   "comment": "Thank 🙏 you brother keep going on ❤🎉🎉🎉",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "praise and encouragement for the channel",
+   "reply": "Shukriya MGProfessorR bhai, bas aise hi pyaar banaye rakho 🔥"
+  },
+  {
+   "comment": "Str toss winner 🎉",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "guessing Adelaide Strikers will win the toss",
+   "reply": "dekhte hain kiska luck chalta hai toss mein bhai"
+  },
+  {
+   "comment": "bohot Acah bhai",
+   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
+   "meaning": "praise",
+   "reply": "Shukriya bhai"
   }
  ],
  "last_review": "2026-12-22",
  "last_review_at": 1797983255.1207054,
- "reviewed_upto": 14
+ "reviewed_upto": 10
 }
