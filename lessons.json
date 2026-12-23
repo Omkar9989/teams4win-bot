@@ -107,48 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bro remember me?",
-   "video": "ABF vs TKR Dream11 Team, ABF vs TKR Dream11 Prediction, Antigua Barbuda vs Trinbago Knight",
-   "meaning": "fan asking if you remember them from past videos",
-   "reply": "Arre bilkul yaad ho bhai! Aapke comments hamesha dikhte hain"
-  },
-  {
-   "comment": "Sab kisme khel rhe ho koi prize kisme h",
-   "video": "ABF vs TKR Dream11 Team, ABF vs TKR Dream11 Prediction, Antigua Barbuda vs Trinbago Knight",
-   "meaning": "asks where people are playing now since prize contests stopped",
-   "reply": "Bhai hum kisi bhi app par nahi khelte, bas cricket ki analysis share karte hain 👍"
-  },
-  {
-   "comment": "@Teams4winplease",
-   "video": "ABF vs TKR Dream11 Team, ABF vs TKR Dream11 Prediction, Antigua Barbuda vs Trinbago Knight",
-   "meaning": "incomplete comment trailing off with a request",
-   "reply": "Arre bhai, lagta hai comment aadha hi reh gaya 😂 Kuch kehna chah rahe the kya?"
-  },
-  {
-   "comment": "दारू पर बॅन लगा दो",
-   "video": "Bye Bye Dream11 || Dream11 Ban News | Online Real Money Gaming Bill 2025 || Dream11 Wapas ",
-   "meaning": "suggests banning alcohol instead of fantasy apps",
-   "reply": "अरे भाई, बात तो बिल्कुल अलग और सही छेड़ दी आपने 😂"
-  },
-  {
-   "comment": "India vs SL 2nd test prediction dijiye",
-   "video": "LIVE : Nellai Royal Kings vs Siechem Madurai Panthers | Live Match Discussion | NRK vs SMP",
-   "meaning": "asks for India vs Sri Lanka 2nd test match prediction",
-   "reply": "Arre bhai, us series ke liye naya video channel par mil jayega, wahan check kar lena 👍"
-  },
-  {
-   "comment": "Sir is information ka kya karu?",
-   "video": "ABF vs TKR Dream11 Team, ABF vs TKR Dream11 Prediction, Antigua Barbuda vs Trinbago Knight",
-   "meaning": "confused about what to do with the stats or info from the old video now",
-   "reply": "Arre bhai, purana video hai toh stats abhi ke matches ke liye kaam nahi aayenge, naya match aane par uska video dekh lena 👍"
-  },
-  {
-   "comment": "Okk",
-   "video": "STR vs THU Dream11 Prediction | AS vs ST | BBL 10th Match | Adelaide Strikers vs Sydney Th",
-   "meaning": "acknowledges the previous reply simply",
-   "reply": "👍"
-  },
-  {
    "comment": "Sir ind vs Srilanka kab ayegi ?",
    "video": "ABF vs TKR Dream11 Team, ABF vs TKR Dream11 Prediction, Antigua Barbuda vs Trinbago Knight",
    "meaning": "asks when the India vs Sri Lanka match video will be uploaded",
@@ -465,9 +423,51 @@
    "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
    "meaning": "fan is asking about missing giveaways in India matches.",
    "reply": "Giveaway abhi hum nahi kar rahe hain bhai, bas analysis enjoy karo"
+  },
+  {
+   "comment": "Thank brother\nAp konsa appps se team banate hoo",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "asks which fantasy app we use to make teams",
+   "reply": "Bhai hum koi app use nahi karte, bas cricket analysis aur stats share karte hain!"
+  },
+  {
+   "comment": "Bhai inning alag alag nahi bata raha Hai",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "points out that individual innings stats are not shown separately",
+   "reply": "❤️"
+  },
+  {
+   "comment": "​@Teams4winyes sir.",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "agreeing with something mentioned previously in the conversation",
+   "reply": "Sahi kaha bhai!"
+  },
+  {
+   "comment": "Please giveaway ind vs sl match apne user ke liye please 😢😢",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "asks for a giveaway for the India vs Sri Lanka match",
+   "reply": "Giveaway ka abhi koi plan nahi hai bhai, bas cricket analysis aur fun ke liye videos enjoy karo!"
+  },
+  {
+   "comment": "🎉",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "celebrating or showing excitement with emojis",
+   "reply": "Arre Rupesh bhai, party mode on hai lagta hai 🎉 Match enjoy karo!"
+  },
+  {
+   "comment": "Bahut Bahut dhanyawad jaldi video ke liye ❤❤❤But no D 11 maza nahi aa raha ❤❤",
+   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "sad that Dream11 stopped",
+   "reply": "haan bhai, bilkul sahi baat hai, bina uske thoda alag toh lagta hi hai 😔"
+  },
+  {
+   "comment": "Radha Radha",
+   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "religious greeting",
+   "reply": "Radhe Radhe bhai 🙏"
   }
  ],
  "last_review": "2026-12-23",
  "last_review_at": 1798030060.698297,
- "reviewed_upto": 14
+ "reviewed_upto": 7
 }
