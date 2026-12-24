@@ -107,54 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "First like comment please giveaway",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "proud to be first to comment and asking for a giveaway",
-   "reply": "Arre Mithilesh bhai, pehla like aur comment karne ke liye shukriya, par hamare channel par koi giveaway nahi hota hai bhai!"
-  },
-  {
-   "comment": "Bat channel per block Kyon Kiya",
-   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
-   "meaning": "asks why they were blocked on the channel",
-   "reply": "Arre bhai, maine kisi ko block nahi kiya hai! Agar comment nahi dikh raha toh shayad YouTube ka koi filter hoga."
-  },
-  {
-   "comment": "Bit channel per block Kyon Kiya",
-   "video": "ITT vs SS Dream11 Team, ITT vs SS Dream11 Prediction, Idream Tiruppur Tamizhans vs Salem S",
-   "meaning": "asks why they are blocked on the channel",
-   "reply": "Arre bhai, maine kisi ko block nahi kiya hai! YouTube ke kuch filters ki wajah se kabhi-kabhi comments hide ho jaate hain."
-  },
-  {
-   "comment": "Bbl ki vedio kab ayegi",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "asking when the BBL match video will be uploaded",
-   "reply": "Arre Rachit bhai, aap toh har video pe hote ho ❤️ BBL ki video jald hi channel par mil jayegi, notifications on rakho 🔔"
-  },
-  {
-   "comment": "🎉❤ alarm ko badhiya film picture",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "praise or a random comment about a film or alarm",
-   "reply": "Arre bhai 😂 yeh film aur alarm ka connection kahan se nikal liya, ekdum alag vibe hai!"
-  },
-  {
-   "comment": "Kya bhai rich 🤑 person koi bhi kapde pahan le uski body par Good lagta hai 🚨 you have like that you 😅",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "a playful compliment about style and appearance",
-   "reply": "Arre bhai 😂 kahan se aisi baatein laate ho, ekdum mast comparison tha!"
-  },
-  {
-   "comment": "Bhai❤❤❤❤🎉🎉🎉",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "pure love and appreciation for the video",
-   "reply": "Arre Ramprasad bhai, aap toh har video pe sabse pehle aa jaate ho ❤️"
-  },
-  {
-   "comment": "Thank you bhai ❤",
-   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
-   "meaning": "thanking the creator for the video/analysis",
-   "reply": "Most welcome brother! Match enjoy karo ❤️"
-  },
-  {
    "comment": "Real channel dalo bhai",
    "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "Asking for the real Telegram channel link",
@@ -465,9 +417,57 @@
    "video": "LKK vs DD Dream11 Team, LKK vs DD Dream11 Prediction, Vida Kovai Kings vs Dindigul Dragons",
    "meaning": "feels it's no longer useful now that paid fantasy contests are gone",
    "reply": "बात तो सही है भाई, पर क्रिकेट का मज़ा और उसकी एनालिसिस देखना अपनी जगह है, बस खेल एंजॉय करो"
+  },
+  {
+   "comment": "Bhai dream 11 to band hogya kiya mutlb hai ab",
+   "video": "LKK vs DD Dream11 Team, LKK vs DD Dream11 Prediction, Vida Kovai Kings vs Dindigul Dragons",
+   "meaning": "sad or confused about Dream11 stopping and asking what the point of videos is now",
+   "reply": "bhai fun aur game ke stats samajhne ke liye analysis dekhne mein alag hi maza hai, bas match enjoy karo"
+  },
+  {
+   "comment": "Bhai dream 11 band ho gaya \nFree to play bhi band kar diya",
+   "video": "LKK vs DD Dream11 Team, LKK vs DD Dream11 Prediction, Vida Kovai Kings vs Dindigul Dragons",
+   "meaning": "sad about Dream11 and free-to-play apps stopping",
+   "reply": "haan bhai, abhi ke rules ki wajah se kaafi changes aa gaye hain, bas cricket ka maza lo aur stats dekho 😊"
+  },
+  {
+   "comment": "Free to play bnd ho gaya jaipur wale sir",
+   "video": "LKK vs DD Dream11 Team, LKK vs DD Dream11 Prediction, Vida Kovai Kings vs Dindigul Dragons",
+   "meaning": "sad that free to play fantasy apps stopped",
+   "reply": "haan bhai, ab sab jagah wahi hal hai, bas cricket ke stats aur analysis enjoy karte raho 👍"
+  },
+  {
+   "comment": "Ek video bana do bhai ab dream 11 puri tarah se band hoga ya phir chance h vapas aane ka 😢",
+   "video": "NRK vs SS Dream11 Team, NRK vs SS Dream11 Prediction, Nellai Royal Kings vs Salem Spartans",
+   "meaning": "sad about Dream11 stopping and asks if it will return",
+   "reply": "bhai abhi toh government rules ke hisaab se band hai, aage ka kuch keh nahi sakte"
+  },
+  {
+   "comment": "Dream 11 mai prize so nhi ho rha h band kr diya kya",
+   "video": "NRK vs SS Dream11 Team, NRK vs SS Dream11 Prediction, Nellai Royal Kings vs Salem Spartans",
+   "meaning": "asks why prize money is not showing on Dream11",
+   "reply": "bhai woh rules ki wajah se band hua hai, hum sirf cricket analysis aur stats share karte hain"
+  },
+  {
+   "comment": "In app free contests are gone as well in d11 😂",
+   "video": "SMP vs ITT Dream11 Team, SMP vs ITT Dream11 Prediction, Siechem Madurai Panthers vs iDream",
+   "meaning": "laughing at Dream11 stopping free contests",
+   "reply": "bhai wahi toh, ab toh bas purane din yaad aate hain 😂"
+  },
+  {
+   "comment": "Bhai dream11 band ho gaya kya use per video bnao",
+   "video": "ABF vs SKN Dream11 Team, ABF vs SKN Dream11 Prediction, Antigua Barbuda vs St Kitts and Pa",
+   "meaning": "asks if Dream11 is closed and wants a video about it",
+   "reply": "bhai wahi toh, government rules ke baad se kaafi kuch change ho gaya hai, hum bas cricket analysis share karte hain"
+  },
+  {
+   "comment": "MODI AB APNA APP LAUNCH KRNE WALA HAI ESI LIYE BANNED KAR DIA .... free mein paise jeet rhe the ... log lakin nhi govt. ko ras nhi aya ... 2000cr maang raha hai govt. ab dream 11 ka patta saaf kar k govt. apni app laye ge usme paid contest bhi chle g",
+   "video": "ABF vs SKN Dream11 Team, ABF vs SKN Dream11 Prediction, Antigua Barbuda vs St Kitts and Pa",
+   "meaning": "thinks government banned the app to launch its own paid version",
+   "reply": "bhai political baaton mein kya padhna, hum toh bas match aur uske stats enjoy karte hain"
   }
  ],
- "last_review": "2026-12-23",
- "last_review_at": 1798030060.698297,
- "reviewed_upto": 0
+ "last_review": "2026-12-24",
+ "last_review_at": 1798073261.9955342,
+ "reviewed_upto": 52
 }
