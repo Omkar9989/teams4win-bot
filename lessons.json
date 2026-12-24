@@ -107,42 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Brish ruk gyi h kya",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "asking if the rain has stopped during the match",
-   "reply": "Arre bhai, woh match toh kab ka khatam ho gaya! Purana comment hai par barish ka scene cricket mein hamesha unpredictable hi rehta hai 😄"
-  },
-  {
-   "comment": "Dream 11 band hogya hai bhai😅😅",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "notes that Dream11 has stopped working",
-   "reply": "haan bhai, ab toh sabhi ko miss ho raha hai 😅 time hi aisa chal raha hai"
-  },
-  {
-   "comment": "😮🎉😂😂🎉😢😮😮😢😢🎉",
-   "video": "TGC vs CSG Dream11 Team, TGC vs CSG Dream11 Prediction, Trichy Grand Cholas vs Chepauk sup",
-   "meaning": "reacting with a mix of playful and emotional emojis on an old video",
-   "reply": "Arre Subhash bhai, lagta hai is purane match ki yaad mein sare emotions ek sath nikal rahe hain 😂 Shukriya bhai!"
-  },
-  {
-   "comment": "Bhia ab kyun faltu ka video banate ho jab dream 11 par free to play bhi band ho gaya",
-   "video": "LKK vs DD Dream11 Team, LKK vs DD Dream11 Prediction, Vida Kovai Kings vs Dindigul Dragons",
-   "meaning": "complains that making videos is pointless now since fantasy apps stopped",
-   "reply": "bhai purana comment hai, jab yeh video banaya tha tab kaafi log khel rahe the, baaki analysis aur fun ke liye hi hai sab"
-  },
-  {
-   "comment": "Yeh team kis par lagaye",
-   "video": "TGC vs CSG Dream11 Team, TGC vs CSG Dream11 Prediction, Trichy Grand Cholas vs Chepauk sup",
-   "meaning": "asks which app or platform to use for the team",
-   "reply": "Bhai hum kisi bhi app ko recommend nahi karte, bas cricket analysis aur fun ke liye videos banate hain"
-  },
-  {
-   "comment": "सरकार के खिलाफ धरना प्रदर्शन करना पड़ेगा। तो फिर से fantacy industries चालू होगी।",
-   "video": "TGC vs CSG Dream11 Team, TGC vs CSG Dream11 Prediction, Trichy Grand Cholas vs Chepauk sup",
-   "meaning": "suggests protesting against the government to bring back fantasy industries",
-   "reply": "भाई सरकार के नियम अपनी जगह हैं, ऐसे मामलों में धरना प्रदर्शन से क्या ही होगा 😅"
-  },
-  {
    "comment": "इंग्लैंड पाकिस्तान के टेस्ट को ड्रद दिख रहा है dream11 यानी प्राइस बंद कर दिया है गेम अभी बाकी है",
    "video": "NRK vs SS Dream11 Team, NRK vs SS Dream11 Prediction, Nellai Royal Kings vs Salem Spartans",
    "meaning": "talks about Dream11 stopping paid contests and matches being drawn",
@@ -465,9 +429,45 @@
    "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
    "meaning": "expression of love and appreciation for the video",
    "reply": "Shukriya bhai ❤️ video kaisi lagi, stats samajh aaye na?"
+  },
+  {
+   "comment": "Bro top 3 predaction diya karo jo apko lage",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "asks for top three player predictions for the match",
+   "reply": "bhai, agli video mein top picks zaroor include karenge"
+  },
+  {
+   "comment": "मुझे जितने वाली टीम चाहिये",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "asking for a winning team prediction for the match",
+   "reply": "भाई हम कोई टीम नहीं बताते, सिर्फ क्रिकेट एनालिसिस और स्टेट्स शेयर करते हैं! 👍"
+  },
+  {
+   "comment": "भाई हमे भी जितनेका एक मोका दो \nमय drim11  फ्री वाली गेम पर टीम लगता  हुं \nभाई एक मोका जरूर देसकते आप प्लीज. 🙏",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "wants help or a chance to win a contest on a fantasy app",
+   "reply": "भाई हम सिर्फ क्रिकेट एनालिसिस और स्टेट्स शेयर करते हैं, फ्री-टू-प्ले मजे के लिए खेलते रहो!"
+  },
+  {
+   "comment": "Thank 🙏 you brother ❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "appreciation and thanks for the cricket analysis video",
+   "reply": "Arre MGProfessorR bhai, aap toh har video pe milte ho ❤️ Shukriya bhai!"
+  },
+  {
+   "comment": "Good morning bhaiya ❤❤❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "regular morning greeting and love for the channel",
+   "reply": "Good morning bhai ❤️ Kaise ho?"
+  },
+  {
+   "comment": "Ha video bahut acchi h ❤​@Teams4win",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "praise",
+   "reply": "Arre Surya bhai ❤️ dil khush kar diya, aise hi pyaar banaye rakho match ke liye! 🔥"
   }
  ],
  "last_review": "2026-12-24",
  "last_review_at": 1798073261.9955342,
- "reviewed_upto": 18
+ "reviewed_upto": 12
 }
