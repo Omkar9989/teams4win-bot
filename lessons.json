@@ -107,24 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Khelty kha ho bhi",
-   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "asks which app we use to play",
-   "reply": "Bhai hum kisi app pe nahi khelte, bas cricket ki analysis aur stats share karte hain! 😊"
-  },
-  {
-   "comment": "Thank you for video ❤",
-   "video": "SLK vs GUY Dream11 Team, SLK vs GUY Dream11 Prediction, St Lucia Kings vs Guyana Amazon Wa",
-   "meaning": "praise",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Bahut achcha video hai bahi ❤❤❤❤",
-   "video": "SLK vs GUY Dream11 Team, SLK vs GUY Dream11 Prediction, St Lucia Kings vs Guyana Amazon Wa",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️ aapka support hi humein aur behtar kaam karne ki taakat deta hai! 😊"
-  },
-  {
    "comment": "Sir video mein players match up diya karo maja ayega",
    "video": "SLK vs GUY Dream11 Team, SLK vs GUY Dream11 Prediction, St Lucia Kings vs Guyana Amazon Wa",
    "meaning": "asks to include player matchups in the video analysis",
@@ -465,9 +447,27 @@
    "video": "JKM vs TKR Dream11 Team, JKM vs TKR Dream11 Prediction, Jamaican Kingsmen vs Trinbago Knig",
    "meaning": "praise",
    "reply": "❤️"
+  },
+  {
+   "comment": "Always support ​@Teams4win",
+   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "praise",
+   "reply": "Arre Paras bhai, bas aapka yeh hi pyaar channel ko aage le ja raha hai"
+  },
+  {
+   "comment": "Sir TRT W vs SUL W ki video pls jaldi dalna. And mens ki bhi.",
+   "video": "JKM vs TKR Dream11 Team, JKM vs TKR Dream11 Prediction, Jamaican Kingsmen vs Trinbago Knig",
+   "meaning": "requests video for TRT W vs SUL W and men's matches",
+   "reply": "Arre Amit bhai, itne time baad bhi aapka comment dekh ke maza aa gaya ❤️ Request ke liye shukriya bhai!"
+  },
+  {
+   "comment": "Death over mein player ka Naam Bata dijiyega",
+   "video": "JKM vs TKR Dream11 Team, JKM vs TKR Dream11 Prediction, Jamaican Kingsmen vs Trinbago Knig",
+   "meaning": "asks to include death over player names in the analysis",
+   "reply": "Arre bhai, death over ke bowlers aur hitters ke stats ka yeh suggestion kaafi acha hai"
   }
  ],
  "last_review": "2026-12-24",
  "last_review_at": 1798120044.1798437,
- "reviewed_upto": 29
+ "reviewed_upto": 26
 }
