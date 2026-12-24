@@ -107,12 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Sir video mein players match up diya karo maja ayega",
-   "video": "SLK vs GUY Dream11 Team, SLK vs GUY Dream11 Prediction, St Lucia Kings vs Guyana Amazon Wa",
-   "meaning": "asks to include player matchups in the video analysis",
-   "reply": "Badhiya idea hai bhai, player matchups se analysis aur bhi interesting ho jaati hai! 👍"
-  },
-  {
    "comment": "Brother telegram k link nhi mil raha h",
    "video": "DD vs TGC Dream11 Team, DD vs TGC Dream11 Prediction, Dindigul Dragons vs Trichy Grand Cho",
    "meaning": "asks for the telegram link",
@@ -465,9 +459,15 @@
    "video": "JKM vs TKR Dream11 Team, JKM vs TKR Dream11 Prediction, Jamaican Kingsmen vs Trinbago Knig",
    "meaning": "asks to include death over player names in the analysis",
    "reply": "Arre bhai, death over ke bowlers aur hitters ke stats ka yeh suggestion kaafi acha hai"
+  },
+  {
+   "comment": "😅😅​@Teams4win",
+   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "laughing along with a funny moment or previous comment",
+   "reply": "Arre Paras bhai 😂 lagta hai comment section mein koi alag hi comedy chal rahi hai!"
   }
  ],
  "last_review": "2026-12-24",
  "last_review_at": 1798120044.1798437,
- "reviewed_upto": 26
+ "reviewed_upto": 25
 }
