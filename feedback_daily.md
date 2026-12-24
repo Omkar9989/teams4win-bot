@@ -1,36 +1,33 @@
 # Daily viewer review
 
-_23 Dec 2026, 02:47 PM IST · 63 comments · last 1 days_
+_24 Dec 2026, 02:47 PM IST · 63 comments · last 1 days_
 
 ## Overall mood
-The mood is highly positive, with viewers appreciating the match predictions and analysis while engaging in lighthearted cricket banter. 
+Extremely positive and affectionate, with fans praising the analysis and early video uploads while sharing personal winning stories.
 
 ## What viewers love
-Viewers appreciate the detailed match predictions, team analysis, and consistent uploads. Comments like *"Best prediction bhai"* and *"Good job sir ji"* highlight this support.
+Detailed stats, early video uploads, and helpful team picks where "7+8 player DT me ate haii."
 
 ## Complaints and problems
-About 4 comments complain about technical or payout issues on external fantasy apps (e.g., *"1win ka 3 din hogye solve Kara do"*, *"win11 app payment nhii dee rhaa"*, *"withdrawal 5 din nhii h"*). Note: These payment and app issues cannot be addressed or promoted due to India's online gaming laws (PROGA).
+About 5 comments mentioned pacing issues ("toda slow batoo") and confusion over joining links or finding the correct channel. App-related payout or withdrawal frustrations also appeared. *(Note: Paid contest or real-money gaming requests cannot be fulfilled due to India's PROGA laws).*
 
 ## Requests and suggestions
-- Bangladesh T20 / league match videos
-- Previews for upcoming matches like India vs Sri Lanka ("IND vs SHRILANKA KA Video UPLOAD KAR DO")
-- Telegram team updates ("Nzw vs Banw ki team aayegi teligram pe")
-- Including boundary dimensions ("Boundry dimensions bhi btaya karo")
-- Session analysis requests
+1. More giveaways for major matches like IND vs SL.
+2. Clear top 3 predictions ("top 3 predaction diya karo").
+3. Including domestic league stats in venue recents.
+4. BBL video schedule updates.
 
 ## Common questions
-- Asking for Telegram links and final team updates
-- Asking about Dream11 updates and app availability ("Dream 11 Wapas nhi aaega")
-- Asking for the creator's real name ("Apna naam bata do")
+- Where is the official Telegram or join link?
+- Which app does the creator use to make teams?
 
 ## Video-by-video notes
-- **STR vs THU BBL Match:** Viewers discussed match flow and joked about player performances ("Hit or Miss type players").
-- **NZ-W vs BAN-W ODI:** Viewers requested Bangladesh league coverage and Telegram teams.
-- **IND vs SL T20I:** Fans asked for captain/vice-captain advice ("P nisanka ko c vc kr skte hai").
+- **IND vs SL 2nd T20I**: Praised for early uploads; requests for venue stats to include both international and domestic matches.
+- **REN vs HUR BBL Match**: Viewers shared winning results ("800 rs win kiya") and asked for clearer delivery pacing.
 
 ## Top 5 things to do next
-1. Remind viewers in videos and descriptions that you do not manage external fantasy apps, so app/withdrawal issues must be taken up with their respective customer supports.
-2. Add boundary dimensions to pitch reports as requested.
-3. Start covering Bangladesh T20 league matches.
-4. Mention Telegram availability clearly for final team updates.
-5. Consider sharing your name or doing a brief intro to connect more personally with fans.
+1. Pin a clear comment with the official channel/Telegram link to stop confusion.
+2. Speak slightly faster and keep explanations concise.
+3. Include both domestic and international venue stats in reports.
+4. Announce clear rules for upcoming giveaways to manage expectations.
+5. Remind viewers that analysis is strictly for entertainment and educational purposes.
