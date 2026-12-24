@@ -107,36 +107,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Match kon jitega",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "asks who will win the match",
-   "reply": "Match ke baad toh pata chal hi gaya hoga bhai, purana match hai ab toh 😄"
-  },
-  {
-   "comment": "❤",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "praise",
-   "reply": "❤❤"
-  },
-  {
-   "comment": "Fantasy app batao small leg ka",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "asks which app to use for fantasy small leagues",
-   "reply": "Bhai hum kisi bhi app ko recommend nahi karte, bas cricket analysis aur fun ke liye videos banate hain! 😊"
-  },
-  {
-   "comment": "App batao",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "asks which app to use for fantasy",
-   "reply": "Bhai hum kisi bhi platform ko recommend nahi karte, bas cricket analysis aur fun ke liye videos banate hain"
-  },
-  {
-   "comment": "Brish ruk gyi h kya bhai",
-   "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
-   "meaning": "asks about rain stoppage during the match",
-   "reply": "Match ke time weather ka to pata nahi chalta bhai, uss waqt ke hisaab se hi update diya tha"
-  },
-  {
    "comment": "Brish ruk gyi h kya",
    "video": "LIVE : Vida Kovai Kings vs Dindigul Dragons | Live Match Discussion | LKK vs DD TNPL Live",
    "meaning": "asking if the rain has stopped during the match",
@@ -465,9 +435,39 @@
    "video": "SMP vs ITT Dream11 Team, SMP vs ITT Dream11 Prediction, Siechem Madurai Panthers vs iDream",
    "meaning": "asks to include bowler roles like powerplay, middle overs, and death overs in the analysis",
    "reply": "Badhiya point hai bhai, powerplay aur death over ke stats se kafi help milti hai"
+  },
+  {
+   "comment": "Nbbv",
+   "video": "IND vs SL 2nd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "random keyboard smash or typo with no clear message",
+   "reply": "Arre bhai, lagta hai pocket se hi type ho gaya"
+  },
+  {
+   "comment": "❤❤❤ love you bhaiya ji ❤❤❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "showing love and support for the channel",
+   "reply": "Arre Jitendra bhai, aap toh har video pe milte ho ❤️ Shukriya bhai!"
+  },
+  {
+   "comment": "Biraather big fan😊❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "expresses love and being a big fan",
+   "reply": "Shukriya bhai ❤️"
+  },
+  {
+   "comment": "Jy Sri Ram ❤❤❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "religious greeting and praise",
+   "reply": "Jai Shree Ram bhai"
+  },
+  {
+   "comment": "Love ❤❤❤",
+   "video": "REN vs HUR Dream11 Prediction | MR vs HH | BBL 11th Match | Melbourne Renegades vs Hobart ",
+   "meaning": "expression of love and appreciation for the video",
+   "reply": "Shukriya bhai ❤️ video kaisi lagi, stats samajh aaye na?"
   }
  ],
  "last_review": "2026-12-24",
  "last_review_at": 1798073261.9955342,
- "reviewed_upto": 23
+ "reviewed_upto": 18
 }
