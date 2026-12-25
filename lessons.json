@@ -151,12 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai ind vs Sri  match video banaya na",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "asking if an India vs Sri Lanka match video was created",
-   "reply": "Bhai late reply ke liye sorry 🙏 Woh match cover nahi ho paaya tha, baki naye matches ki videos channel par check kar sakte ho."
-  },
-  {
    "comment": "Bhai yaar apke hi video ka wait kar raha tha pehle match ka 50 k to gaya ap ke vajah se mera ....kya karta kuch idea hi nahi tha team banane ka",
    "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
    "meaning": "blames us for a loss",
@@ -509,9 +503,15 @@
    "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
    "meaning": "praise for Sean Abbott with high energy",
    "reply": "Sean Abbott ka din hua toh match ka rukh hi badal deta hai bhai 🔥"
+  },
+  {
+   "comment": "25 ko match kyu nhi hote hai ..",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "asks why there are no matches on December 25th",
+   "reply": "Christmas break ki wajah se us din matches nahi hote bhai 🎄"
   }
  ],
  "last_review": "2026-12-25",
  "last_review_at": 1798206459.4957755,
- "reviewed_upto": 30
+ "reviewed_upto": 29
 }
