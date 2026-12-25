@@ -1,35 +1,30 @@
 # Daily viewer review
 
-_24 Dec 2026, 02:59 PM IST · 63 comments · last 1 days_
+_25 Dec 2026, 02:47 PM IST · 11 comments · last 1 days_
 
 ## Overall mood
-The mood is highly affectionate and appreciative, with about 35 comments expressing love, thanks, and excitement for the analysis.
+The overall sentiment across about 11 comments is positive and supportive, though many viewers express confusion regarding gaming platforms.
 
 ## What viewers love
-Fans love the quick upload timings, good match stats, and helpful analysis, with one noting, *"Bhai me apki prediction dekhta hu to 7+8 player DT me ate haii."*
+Viewers appreciate the match analysis and team guidance, leaving supportive messages like "Amazing video" and sharing positive results ("acchi renk aayi he sir thankyou").
 
 ## Complaints and problems
-About 5 comments report issues with app withdrawals, platform blocks, or fast delivery speed, noting *"Bhai toda slow batoo samajo me nahi are."*
+No complaints were raised regarding video quality, presentation, or analysis.
 
 ## Requests and suggestions
-1. Ask for community join links and Telegram channel access.
-2. Requests for match giveaways on India series.
-3. Requests for specific venue stats (e.g., domestic vs. international).
-*(Note: App-related and contest requests cannot be fulfilled due to online gaming laws).*
+- Player credit info: Viewers requested player credits in previews ("Sir credits bhi batao").
+- App suggestions: Viewers asked for safe fantasy app recommendations. *Note: Specific apps cannot be recommended under India's online gaming law (PROGA).*
 
 ## Common questions
-* "Real channel dalo bhai" / "Bro chanaal ka link send karo"
-* "Bbl ki vedio kab ayegi"
-* "Ap konsa appps se team banate hoo"
+Viewers frequently ask where to play ("Khelty kha ho bhi", "किस app पर है") and whether fantasy sports are safe ("fantacy khelna sahi he").
 
 ## Video-by-video notes
-* **IND vs SL 2nd T20I:** Viewers praised fast uploads and good stats, but some missed fantasy elements.
-* **REN vs HUR (BBL):** Viewers discussed match tactics, player picks like Nikhil Chaudhary, and winning experiences.
-* **NZ-W vs BAN-W:** Users raised app withdrawal queries.
+- **IND vs SL 2nd T20I**: Drove the most engagement, receiving praise for team analysis and requests for player credits.
+- **REN vs HUR (BBL 11th Match)**: Generated questions regarding third-party apps seen in ads.
 
 ## Top 5 things to do next
-1. Pin the official Telegram/community link in comments to stop channel search queries.
-2. Speak slightly slower and clearer during player stats breakdown.
-3. Clarify in videos that app-specific withdrawal or contest issues cannot be resolved by the channel.
-4. Continue early uploads for upcoming series like BBL and India matches.
-5. Include both domestic and international recent venue stats when covering matches.
+1. Include player credit values in future team preview slides.
+2. Add a pinned disclaimer stating content is strictly for cricket analysis and entertainment.
+3. Address platform questions broadly by citing PROGA guidelines without naming specific apps.
+4. Continue delivering detailed pre-match stats for the India vs Sri Lanka series.
+5. Heart appreciative comments to boost community engagement.
