@@ -127,42 +127,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Pl",
-   "video": "MO vs SUL Dream11 Team, MO vs SUL Dream11 Prediction, Manchester Super Giants vs Sunrisers",
-   "meaning": "incomplete comment or accidental tap",
-   "reply": "Arre Saurabh bhai, lagta hai galti se comment adha reh gaya"
-  },
-  {
-   "comment": "😊 subah let Ho jaati Hai Bhai",
-   "video": "MO vs SUL Dream11 Team, MO vs SUL Dream11 Prediction, Manchester Super Giants vs Sunrisers",
-   "meaning": "casually commenting on waking up late in the morning",
-   "reply": "Arre Saurabh bhai, subah ki neend ka mazaa hi alag hai 😄 Baaki naye matches ke updates channel par mil jaayenge!"
-  },
-  {
-   "comment": "Raat mein Dal dena",
-   "video": "MO vs SUL Dream11 Team, MO vs SUL Dream11 Prediction, Manchester Super Giants vs Sunrisers",
-   "meaning": "wants the video uploaded at night",
-   "reply": "Arre Saurabh bhai, koshish toh yahi rehti hai ki time se video aa jaaye, naye matches ke updates channel par mil jaayenge! 🙏"
-  },
-  {
-   "comment": "Bhai India aur shrilanka ki video bhi Dal dena",
-   "video": "MO vs SUL Dream11 Team, MO vs SUL Dream11 Prediction, Manchester Super Giants vs Sunrisers",
-   "meaning": "asks for a video on an upcoming India vs Sri Lanka series",
-   "reply": "Ind vs Sri Lanka ki video ki request ke liye shukriya bhai 🙏 Naye matches ke updates channel par mil jaayenge!"
-  },
-  {
-   "comment": "Final kab hu ga",
-   "video": "SUL-W vs SOB-W Dream11 Team, SUL W vs SOB W Dream11 Prediction, Sunrisers Leeds vs Souther",
-   "meaning": "asks when the final match is taking place",
-   "reply": "Bhai ye match toh bohot pehle ho chuka hai, naye matches ke updates channel par mil jaayenge 🙏"
-  },
-  {
-   "comment": "Bhai aap konsa app me khelte ho",
-   "video": "SUL-W vs SOB-W Dream11 Team, SUL W vs SOB W Dream11 Prediction, Sunrisers Leeds vs Souther",
-   "meaning": "asks which app we use",
-   "reply": "Bhai hum kisi app par nahi khelte, bas cricket ki analysis aur fun ke liye videos banate hain! 😊"
-  },
-  {
    "comment": "Namastey sir",
    "video": "SUL-W vs SOB-W Dream11 Team, SUL W vs SOB W Dream11 Prediction, Sunrisers Leeds vs Souther",
    "meaning": "polite greeting",
@@ -485,6 +449,42 @@
    "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
    "meaning": "praise",
    "reply": "Arre bhai, purane aur recent scores ka comparison add karna zaroori tha taaki clear idea mil sake, shukriya!"
+  },
+  {
+   "comment": "🎉🎉🎉",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "celebration or pure excitement using emojis",
+   "reply": "Arre bhai"
+  },
+  {
+   "comment": "Thanks video matche prediction",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "thanks for the match prediction video",
+   "reply": "Shukriya bhai ❤️ video pasand aayi yeh jaan kar bohot accha laga!"
+  },
+  {
+   "comment": "Bhai aaj ladkiyon wali video nhi dali aapne",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "jokes about why a women's match preview video wasn't uploaded",
+   "reply": "Arre Ajay bhai 😂 jab match hi nahi tha toh video kahan se daalte!"
+  },
+  {
+   "comment": "Thank you Bhai",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "appreciation for the video",
+   "reply": "Arre Kamlesh bhai ❤️ bas aapka pyar aur support aise hi bana rahe!"
+  },
+  {
+   "comment": "Bhai TNPL ka video roj banaoo\nPlease 🙏🙏",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "requests daily videos for TNPL matches",
+   "reply": "Arre bhai, TNPL season me jitna ho sake saare matches cover karne ki poori koshish rehti hai! 🙏"
+  },
+  {
+   "comment": "CPL ka video bnaeya",
+   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
+   "meaning": "requests a video for the CPL tournament",
+   "reply": "CPL ke request ke liye shukriya bhai, jab bhi naya tournament aayega updates mil jayenge 👍"
   }
  ],
  "last_review": "2026-12-25",
