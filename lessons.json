@@ -151,18 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai yaar apke hi video ka wait kar raha tha pehle match ka 50 k to gaya ap ke vajah se mera ....kya karta kuch idea hi nahi tha team banane ka",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "blames us for a loss",
-   "reply": "bhai, is baar prediction nahi chala 😔 Cricket bohot unpredictable hota hai, isiliye free-to-play hi rakho."
-  },
-  {
-   "comment": "Bhai cpl ka video ayega kya",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "asks if a video for the CPL match will be uploaded",
-   "reply": "Bhai wo purana match kaafi pehle ka hai, naye matches ke updates ke liye channel par check kar lo 👍"
-  },
-  {
    "comment": "CPL ki bhi vedio banao guru ji",
    "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
    "meaning": "asking for CPL tournament prediction videos",
@@ -509,9 +497,21 @@
    "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
    "meaning": "asks why there are no matches on December 25th",
    "reply": "Christmas break ki wajah se us din matches nahi hote bhai 🎄"
+  },
+  {
+   "comment": "Come application",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "asks for the app name",
+   "reply": "Bhai hum kisi bhi app ko promote nahi karte, bas cricket analysis ke liye video banate hain 👍"
+  },
+  {
+   "comment": "​@Teams4winkyu nhi hote wahi Janna hai",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "wants to know the exact reason why there are no matches on Christmas day",
+   "reply": "us din saare players aur staff ke liye holiday hota hai, isliye festive season mein break rakhte hain bhai"
   }
  ],
  "last_review": "2026-12-25",
  "last_review_at": 1798206459.4957755,
- "reviewed_upto": 29
+ "reviewed_upto": 27
 }
