@@ -151,42 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai india vs srilanka ka test match ka video banao na please",
-   "video": "JKM vs GAW Dream11 Team, JKM vs GAW Dream11 Prediction, Jamaican Kingsmen vs Guyana Amazon",
-   "meaning": "asks for a video on an India vs Sri Lanka test match",
-   "reply": "India vs Sri Lanka test match ki request note kar li bhai, jab bhi series hogi toh zaroor cover karenge"
-  },
-  {
-   "comment": "Bhai. Kalvale. Mech. Me. Luhade pretorius. Ka. Points. Kitnatha. ?",
-   "video": "JKM vs GAW Dream11 Team, JKM vs GAW Dream11 Prediction, Jamaican Kingsmen vs Guyana Amazon",
-   "meaning": "asks how many fantasy points Luhane Pretorius scored in yesterday's match",
-   "reply": "Bhai match ko toh kaafi din ho gaye, points ab exact yaad nahi hain 😄 stats official app par hi check karne padenge!"
-  },
-  {
-   "comment": "Ye mech dreem par nhi he",
-   "video": "JKM vs GAW Dream11 Team, JKM vs GAW Dream11 Prediction, Jamaican Kingsmen vs Guyana Amazon",
-   "meaning": "notes that the match isn't available on Dream11",
-   "reply": "Arre bhai, ab toh wo sab wahan band ho gaya hai, bas match ka mazaa lo 😄"
-  },
-  {
-   "comment": "Thank you for video ❤️",
-   "video": "JKM vs GAW Dream11 Team, JKM vs GAW Dream11 Prediction, Jamaican Kingsmen vs Guyana Amazon",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️ video pasand aayi yeh jaan kar bohot accha laga!"
-  },
-  {
-   "comment": "Happy birthday dear brother ❤😅😅",
-   "video": "JKM vs GAW Dream11 Team, JKM vs GAW Dream11 Prediction, Jamaican Kingsmen vs Guyana Amazon",
-   "meaning": "wish on the creator's birthday with playful mixed emojis",
-   "reply": "Arre bhai birthday nahi hai phir bhi itni pyaari wishes ke liye maza aa gaya"
-  },
-  {
-   "comment": "Bhai aaj to cpl ki video de deate",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "asks for a CPL match video",
-   "reply": "Bhai wo purana match hai, CPL ke latest videos channel par check kar lo 👍"
-  },
-  {
    "comment": "Telegram Channel link",
    "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
    "meaning": "asks for the Telegram channel link",
@@ -509,9 +473,45 @@
    "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
    "meaning": "simple acknowledgment or agreement",
    "reply": "Thik hai bhai, milte hain phir match ke dauran"
+  },
+  {
+   "comment": "जय माता दी भाई",
+   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
+   "meaning": "Religious greeting to the creator.",
+   "reply": "जय माता दी भाई! 🙏 खुश रहो और आज का मैच एन्जॉय करो"
+  },
+  {
+   "comment": "Good video  Best  prediction🎉🎉🎉🎉❤❤❤❤❤❤",
+   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
+   "meaning": "praise for the video and predictions",
+   "reply": "Love the support Naresh bhai! ❤️ Which team are you backing today, Perth or Melbourne?"
+  },
+  {
+   "comment": "Very nice sir ji👍💯❤❤",
+   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
+   "meaning": "praise",
+   "reply": "Arre Naresh bhai, aap toh har video par milte ho ❤️ Shukriya bhai!"
+  },
+  {
+   "comment": "Good night sir ji👍💯❤❤❤",
+   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
+   "meaning": "wishing good night to the creator",
+   "reply": "Good night Naresh bhai, sweet dreams"
+  },
+  {
+   "comment": "Bhai konse app ke khele sl",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "asks which app to play small leagues on",
+   "reply": "Bhai hum kisi bhi app ko promote nahi karte, bas cricket analysis aur fun ke liye videos banate hain. Free-to-play hi khelo, paisa mat lagao bhai 👍"
+  },
+  {
+   "comment": "Bilkul bhai❤❤❤",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "agreement and continued love/support",
+   "reply": "bhai bas aise hi sath bane raho ❤️"
   }
  ],
  "last_review": "2026-12-25",
  "last_review_at": 1798206459.4957755,
- "reviewed_upto": 38
+ "reviewed_upto": 32
 }
