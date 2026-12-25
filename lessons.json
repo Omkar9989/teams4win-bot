@@ -151,18 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Telegram Channel link",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "asks for the Telegram channel link",
-   "reply": "Telegram link video ke description mein hai bhai 👍"
-  },
-  {
-   "comment": "Full TNPL tournament ka video chahiye bhai ..nehi to unsubscribe kar dunga 😁",
-   "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
-   "meaning": "threatens to unsubscribe if full tournament videos aren't uploaded",
-   "reply": "Arre bhai, dhamki mat do yaar 😅 purane tournament ka time nikal gaya, ab naye matches par dhyan do!"
-  },
-  {
    "comment": "Bhai ind vs Sri  match video banaya na",
    "video": "TGC vs ITT Dream11 Team, TGC vs ITT Dream11 Prediction, Trichy Grand Cholas vs iDream Tiru",
    "meaning": "asking if an India vs Sri Lanka match video was created",
@@ -509,9 +497,21 @@
    "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
    "meaning": "agreement and continued love/support",
    "reply": "bhai bas aise hi sath bane raho ❤️"
+  },
+  {
+   "comment": "Paul walter ko nahi nikalna tha kya management hai hadd hai kitne options the hatane ke usko hi qu nikala or kisi ko nikal deta",
+   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
+   "meaning": "Frustrated with team management for dropping Paul Walter.",
+   "reply": "Sahi baat hai bhai, Paul Walter badhiya player hai! Management ke kuch decisions sach mein samajh se bahar hote hain"
+  },
+  {
+   "comment": "Sean Abbott aag laga dega🔥🔥🔥",
+   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
+   "meaning": "praise for Sean Abbott with high energy",
+   "reply": "Sean Abbott ka din hua toh match ka rukh hi badal deta hai bhai 🔥"
   }
  ],
  "last_review": "2026-12-25",
  "last_review_at": 1798206459.4957755,
- "reviewed_upto": 32
+ "reviewed_upto": 30
 }
