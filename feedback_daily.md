@@ -1,30 +1,31 @@
 # Daily viewer review
 
-_25 Dec 2026, 02:47 PM IST · 11 comments · last 1 days_
+_25 Dec 2026, 03:04 PM IST · 11 comments · last 1 days_
 
 ## Overall mood
-The overall sentiment across about 11 comments is positive and supportive, though many viewers express confusion regarding gaming platforms.
+Overall mood is very positive and supportive. Viewers express gratitude for the analysis, though many show confusion around app choices and safety.
 
 ## What viewers love
-Viewers appreciate the match analysis and team guidance, leaving supportive messages like "Amazing video" and sharing positive results ("acchi renk aayi he sir thankyou").
+Viewers love the helpful match analysis ("acchi renk aayi he sir thankyou") and frequently send affectionate greetings ("love you bhaiya ji").
 
 ## Complaints and problems
-No complaints were raised regarding video quality, presentation, or analysis.
+Some viewers noted missing player credit details in your preview visuals ("Sir credits bhi batao").
 
 ## Requests and suggestions
-- Player credit info: Viewers requested player credits in previews ("Sir credits bhi batao").
-- App suggestions: Viewers asked for safe fantasy app recommendations. *Note: Specific apps cannot be recommended under India's online gaming law (PROGA).*
+- Include player credit points on screen during team-pick analyses.
+- App recommendations: Viewers repeatedly ask for safe app suggestions. Note: recommending paid-contest apps cannot be covered under India's online gaming law (PROGA).
 
 ## Common questions
-Viewers frequently ask where to play ("Khelty kha ho bhi", "किस app पर है") and whether fantasy sports are safe ("fantacy khelna sahi he").
+- Is playing fantasy cricket safe? ("fantacy khelna sahi he")
+- Which app should viewers use? ("Khelty kha ho bhi")
 
 ## Video-by-video notes
-- **IND vs SL 2nd T20I**: Drove the most engagement, receiving praise for team analysis and requests for player credits.
-- **REN vs HUR (BBL 11th Match)**: Generated questions regarding third-party apps seen in ads.
+- **IND vs SL 2nd T20I**: About 9 comments featuring warm appreciation, viewer match predictions ("Sri lanka jeetega aaj"), and requests for credit info.
+- **REN vs HUR (BBL)**: About 2 comments asking which apps to download for playing.
 
 ## Top 5 things to do next
-1. Include player credit values in future team preview slides.
-2. Add a pinned disclaimer stating content is strictly for cricket analysis and entertainment.
-3. Address platform questions broadly by citing PROGA guidelines without naming specific apps.
-4. Continue delivering detailed pre-match stats for the India vs Sri Lanka series.
-5. Heart appreciative comments to boost community engagement.
+1. Add a pinned comment clarifying the channel offers cricket analysis only and does not promote real-money gaming (per PROGA).
+2. Include player credits/stats on video graphics.
+3. Maintain your current match preview and probable XI format.
+4. Create community posts asking viewers for their match predictions.
+5. Heart and reply to positive viewer greetings to boost engagement.
