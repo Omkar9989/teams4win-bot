@@ -151,54 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai koun kitna baal dalta hai wobi bhata dijiye...",
-   "video": "ML vs TRT Dream11 Team, ML vs TRT Dream11 Prediction, MI London vs Trent Rockets Live",
-   "meaning": "asks to include bowler over details in analysis",
-   "reply": "Badhiya suggestion hai bhai, overs ka data add karne se analysis aur better ho jaati hai"
-  },
-  {
-   "comment": "Kem so bhai Gujarati",
-   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
-   "meaning": "greeting in Gujarati asking how the creator is",
-   "reply": "Maja ma bhai! Aap batao, sab theek? 👍"
-  },
-  {
-   "comment": "Good afternoon bhaiya ❤❤❤",
-   "video": "SCO vs STA Dream11 Prediction | PS vs MS | BBL 13th Match | Perth Scorchers vs Melbourne S",
-   "meaning": "greets warmly with love",
-   "reply": "Good afternoon Nitish bhai ❤️ Sab theek-thaak?"
-  },
-  {
-   "comment": "Heat jeetega",
-   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
-   "meaning": "predicts Brisbane Heat will win the match",
-   "reply": "dekhte hain bhai, dono hi strong teams hain, kiska din hota hai pata chalega! 🔥"
-  },
-  {
-   "comment": "@Teams4winsixers ne batting li h toss jeetke",
-   "video": "SIX vs HEA Dream11 Prediction | SS vs BH | BBL 12th Match | Sydney Sixers vs Brisbane Heat",
-   "meaning": "informs that Sixers won the toss and chose to bat",
-   "reply": "toss jeet ke pehle batting ka faisla liya hai, dekhte hain kitna bada target set karte hain 🔥"
-  },
-  {
-   "comment": "Bro my circle 11 free join and winter amount milraha he",
-   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "mentions a free contest and bonus on a fantasy app",
-   "reply": "Bhai hum kisi app ko promote nahi karte, bas cricket analysis aur fun ke liye videos banate hain! 😊"
-  },
-  {
-   "comment": "Sir 1 comment sir ji👍💯😊😊😊❤❤❤❤❤🎉🎉🎉",
-   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "simple praise and excitement to comment first",
-   "reply": "Arre Naresh bhai ❤️ aapka comment aate hi maza aa jata hai, shukriya!"
-  },
-  {
-   "comment": "Very nice video🎥 sir ji👍💯❤❤❤🎉🎉🎉",
-   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "praise",
-   "reply": "Arre Naresh bhai ❤️ aap toh har video par sabse pehle milte ho, shukriya!"
-  },
-  {
    "comment": "Bhai❤❤❤❤❤",
    "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
    "meaning": "expression of pure love and support from a regular fan",
@@ -509,9 +461,57 @@
    "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
    "meaning": "predicts that India will lose today's match",
    "reply": "Arre bhai, dekhte hain kya hota hai, cricket mein toh kuch bhi ho sakta hai"
+  },
+  {
+   "comment": "भाई वीमेन सुपर samaash का वीडियो बनाओ 🙏🙏🙏",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "requests a video on the women's Super Smash tournament",
+   "reply": "शुक्रिया भाई, डिमांड नोट कर ली है 🙏 वीडियोज़ देखते रहो बाक़ी मैच एन्जॉय करो"
+  },
+  {
+   "comment": "Bhaiya bigbas lege is sal bahut hi ulta sidha khel rahe hai",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "complains that Big Bash matches are being unpredictable this season",
+   "reply": "Arre Sonu bhai, sach mein, is baar BBL mein kuch bhi ho raha hai 😄"
+  },
+  {
+   "comment": "​❤❤",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "pure love and appreciation for the video",
+   "reply": "Love you too bhai"
+  },
+  {
+   "comment": "Ha but ander se feeling aa rhi h bhai 🤣​@Teams4win",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "playfully insisting his gut feeling about the match result is strong",
+   "reply": "haha dekhte hain bhai, tumhari feeling sach hoti hai ya nahi 😂"
+  },
+  {
+   "comment": "Ty bhi ❤❤❤❤dene k liye video",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "thanking for the video with lots of love and hearts",
+   "reply": "Shukriya bhai ❤️ video enjoy karte raho!"
+  },
+  {
+   "comment": "Telegram link bhejo purana wala link",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "asks for the Telegram link",
+   "reply": "Telegram link video ke description mein hai bhai 👍"
+  },
+  {
+   "comment": "Bhai banao jarur bahot help milta hai teeno matches ka banao ❤",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "asks to make videos for all three matches because it helps a lot",
+   "reply": "❤️"
+  },
+  {
+   "comment": "❤❤❤ love you bhaiya ji ❤❤❤",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "expression of love and support",
+   "reply": "Love you too Jitendra bhai ❤️ aise hi apna pyaar banaye rakho!"
   }
  ],
  "last_review": "2026-12-26",
  "last_review_at": 1798296443.7642567,
- "reviewed_upto": 44
+ "reviewed_upto": 36
 }
