@@ -1182,7 +1182,8 @@ def proga_problem(text):
 PROMISE = re.compile(r"agli baar|agle (match|video) (mein|me|se)|aage se|next time|dhyan rakh(unga|enge|ege)|"
                      r"koshish (rahegi|karunga|karenge)|zaroor (karunga|karenge|laaunga|layenge)|note kar liya|"
                      r"behtar (karenge|karunga)|time pe upload karenge|try kar(te|enge|unga)|agle wale|"
-                     r"jaldi (laayenge|layenge|aayega|daalenge)|video (banayenge|laayenge|aayegi)", re.I)
+                     r"jaldi (laayenge|layenge|aayega|daalenge)|video (banayenge|laayenge|aayegi)|"
+                     r"jaldi (hi )?(mil|aa) jaye?g|mil jayega|upload (karenge|kar denge|ho jayega)", re.I)
 STOCK = re.compile(r"dil se shukriya|thank you so much|support ke liye|sabse badi (taakat|motivation)|"
                    r"aapka (ye |yeh )?pyaar|hamesha jude|jude rehne|motivate kar|alag hi level|keep supporting|"
                    r"stay connected|feedback ke liye shukriya|bohot khushi hui|din (hi )?ban (gaya|jata)|pyaar dene ke liye|"
@@ -1239,7 +1240,8 @@ def scrub(text):
     out = re.sub(r"\s*,\s*(?=[^\w\s]*$)", " ", " ".join(kept)).strip(" ,")
     if out != text:
         print(f"  (removed a promise/stock phrase: {text[:80]} -> {out[:80]})")
-    return out if len(out.split()) >= 3 else ("🙏" if PROMISE.search(text) else "❤️")
+    words = re.findall(r"\w+", out)
+    return out if len(words) >= 4 else ("🙏" if PROMISE.search(text) else "❤️")
 
 
 NOT_NAMES = {"arre", "haan", "sahi", "thanks", "thank", "shukriya", "love", "good", "hello", "namaste", "are", "oye",
