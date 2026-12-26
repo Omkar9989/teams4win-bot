@@ -1,37 +1,35 @@
 # Daily viewer review
 
-_26 Dec 2026, 02:38 PM IST · 66 comments · last 1 days_
+_26 Dec 2026, 02:47 PM IST · 68 comments · last 1 days_
 
 ## Overall mood
-Viewers are very affectionate and appreciative, frequently leaving warm greetings and praising recent accurate match predictions ("ultra clean sweep").
+The mood is highly positive and engaging, with fans sending warm greetings, festive wishes, and praising the accuracy of past match predictions.
 
 ## What viewers love
-*   Accurate match predictions leading to viewer success ("mere 41 rank y आई h").
-*   Clear player form and squad analysis.
+Viewers love the accurate match predictions ("ultra clean sweep") and the friendly, brotherly connection with the host ("love you bhaiya ji").
 
 ## Complaints and problems
-*   Videos uploaded too far in advance (about 2 comments: "do din pahle... bhul jayenge").
-*   Lack of pitch photos and missing player credits in BBL previews.
+About 3 comments mentioned confusion over upload schedules or match timings, with one asking about pitch photos in BBL videos ("bbl me pitch report nahi ati").
 
 ## Requests and suggestions
-*   **SA-W vs IND-W T20I**: Continuous coverage with H2H records and venue stats.
-*   **Super Smash League**: Request to cover upcoming matches ("Super smash league cover karlo").
-*   **Video Features**: Add visual pitch photos, 3-4 C/VC options, player credits, and tag Power Surge bowlers.
-*   **Watch Parties**: Restart live watch parties.
-*   **App Suggestions**: About 2 comments asked for fantasy app suggestions. *Note: Cannot be fulfilled under India's PROGA law.*
+- Cover the Super Smash league.
+- Add player credits, venue stats, and Head-to-Head records.
+- Suggest Captain/Vice-Captain (C/VC) options.
+- Recommendations for fantasy apps and paid-contest strategies (note: paid-contest/betting content cannot be covered under India's online gaming law, PROGA).
+- Restart watch parties.
 
 ## Common questions
-*   Match winner predictions ("konsi team k chance jyada h win k").
-*   Player availability ("Finn allen nhi khelega kya").
-*   Upload timings ("Sir video kab aaega").
+- "Sir video kab aaega?" (asking about upload timings)
+- "Bhai konse app ke khele sl?" (asking for app recommendations)
+- "Kya ham aapse 5m bat kar sakte hai?" (asking to connect personally)
 
 ## Video-by-video notes
-*   **SIX vs HEA**: Received high praise for prediction accuracy; viewers requested pitch photos and Power Surge bowler tags.
-*   **REN vs HUR**: Viewers expressed urgency regarding delayed video uploads ("video abhi upload nahin Hua").
+- **SA-W vs IND-W 1st T20I**: Viewers requested venue details and H2H records.
+- **SIX vs HEA BBL 12th Match**: Praised for a rank 41 finish and requested pitch photos plus Power Surge analysis.
 
 ## Top 5 things to do next
-1. Include visual pitch photos, venue stats, and H2H records.
-2. Mark Power Surge bowlers in the overs section.
-3. Provide 3-4 clear C/VC options and show player credits.
-4. Optimize upload timings (preferably 24 hours before match time).
-5. Expand coverage to include SA-W vs IND-W and Super Smash.
+1. Include venue stats and Head-to-Head records consistently in previews.
+2. Clearly highlight C/VC options and player credits.
+3. Add pitch photos and explain pitch conditions explicitly for BBL matches.
+4. Pin a comment explaining upload schedules and clarifying that paid-contest apps/gaming cannot be promoted due to legal regulations (PROGA).
+5. Address Power Surge details for BBL bowling analysis.
