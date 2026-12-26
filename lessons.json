@@ -151,54 +151,6 @@
  ],
  "exchanges": [
   {
-   "comment": "विशेष भाई साहब का नाम क्या हे",
-   "video": "SUL-W vs WEF-W Dream11 Team, SUL W vs WEF W Dream11 Prediction, Sunrisers Leeds vs Welsh F",
-   "meaning": "asks for the creator's real name",
-   "reply": "भाई मेरा नाम विशेष है, क्रिकेट का मज़ा लो यार 😊"
-  },
-  {
-   "comment": "Sir match ups bhi diya karo",
-   "video": "SUL-W vs WEF-W Dream11 Team, SUL W vs WEF W Dream11 Prediction, Sunrisers Leeds vs Welsh F",
-   "meaning": "wants matchup stats included in the analysis",
-   "reply": "Matchups se analysis aur bhi interesting ho jaati hai bhai 👍"
-  },
-  {
-   "comment": "Nice prediction bhai",
-   "video": "SUL-W vs WEF-W Dream11 Team, SUL W vs WEF W Dream11 Prediction, Sunrisers Leeds vs Welsh F",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️ pichle matches ki analysis pasand aayi yeh sunkar acha laga!"
-  },
-  {
-   "comment": "CPL ka",
-   "video": "SOB vs MO Dream11 Team, SOB vs MO Dream11 Prediction, Southern Brave vs Manchester Super G",
-   "meaning": "asking about coverage for the CPL",
-   "reply": "CPL ke matches ki request ke liye shukriya bhai, purane video ko yaad karne ke liye dil se thanks!"
-  },
-  {
-   "comment": "❤❤❤❤❤❤ nyc ❤❤❤❤❤❤❤",
-   "video": "SOB vs MO Dream11 Team, SOB vs MO Dream11 Prediction, Southern Brave vs Manchester Super G",
-   "meaning": "praise and lots of love with heart emojis",
-   "reply": "Arre Harikesh bhai, purani video par bhi itna saara pyaar dekh ke maza aa gaya ❤️"
-  },
-  {
-   "comment": "Badhiya prediction bhai...❤",
-   "video": "SOB vs MO Dream11 Team, SOB vs MO Dream11 Prediction, Southern Brave vs Manchester Super G",
-   "meaning": "praise",
-   "reply": "Shukriya bhai ❤️ purane video par bhi aapka support dekh ke maza aa gaya!"
-  },
-  {
-   "comment": "❤❤❤❤❤",
-   "video": "SOB vs MO Dream11 Team, SOB vs MO Dream11 Prediction, Southern Brave vs Manchester Super G",
-   "meaning": "pure love and appreciation with heart emojis",
-   "reply": "Arre Jitendra bhai"
-  },
-  {
-   "comment": "Bhiya ek aadi tim to winning do har tim loss ja rahe hai aap ki",
-   "video": "SOB vs MO Dream11 Team, SOB vs MO Dream11 Prediction, Southern Brave vs Manchester Super G",
-   "meaning": "blames us for a loss in fantasy contests",
-   "reply": "Arre Ankit bhai, purane match ki baat hai, cricket unpredictable hai isliye free-to-play maza lo bas 👍"
-  },
-  {
    "comment": "M Bouchier 90-100 run, lizelle lee 100 run maregi, laura wolvaardt 100-110 run maregi, J prodrigues 90-100 run, S molineux 100 run maregi, jodi grewock 80-90 run, issy wong 70-80 run, naomi dattani 60-70 run, sarah glenn 50-60 run ya lauren bell 50 r",
    "video": "SOB-W vs MO-W Dream11 Team, SOB W vs MO W Dream11 Prediction, Southern Brave vs Manchester",
    "meaning": "predicts massive scores and standout performances for multiple players in an old match",
@@ -509,9 +461,57 @@
    "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
    "meaning": "asks for a small league fantasy team",
    "reply": "Bhai fantasy team nahi de sakte, video ke stats dekh ke khud best team banao 👍"
+  },
+  {
+   "comment": "Jigri dost pahle #INDvsSL match ka video upload kar dena",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "asks to upload the India vs Sri Lanka match video first",
+   "reply": "Arre bhai, agle match ka video jaldi hi mil jayega, notification on rakho"
+  },
+  {
+   "comment": "Your video is very good dear my favourite trusted channel",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise",
+   "reply": "Arre Rajput bhai"
+  },
+  {
+   "comment": "❤",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "simply showing love and appreciation with a heart emoji",
+   "reply": "Love you too bhai ❤️"
+  },
+  {
+   "comment": "Super analysis ❤❤❤❤",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ video ka kaunsa stat sabse achha laga?"
+  },
+  {
+   "comment": "भाई वीमेन सुपर samaash का वीडियो बनाये",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "asks for a video on Women's Super Smash",
+   "reply": "Shukriya bhai, women's Super Smash ka suggestion mil gaya hai, dekhte hain aage us par video banani hai ya nahi!"
+  },
+  {
+   "comment": "Bhai women wala bhi",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "asks to cover women's matches too",
+   "reply": "Women's Super Smash par bhi video banayein kya bhai? Batao!"
+  },
+  {
+   "comment": "Bhai aap ka team prediction accha hota hai ❤❤",
+   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Mehnat pasand aayi yeh dekh ke achha laga 🔥"
+  },
+  {
+   "comment": "Ram Ram",
+   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
+   "meaning": "greeting",
+   "reply": "Ram Ram bhai 🙏 Kaise ho?"
   }
  ],
  "last_review": "2026-12-26",
- "last_review_at": 1798253242.1065533,
- "reviewed_upto": 0
+ "last_review_at": 1798296443.7642567,
+ "reviewed_upto": 52
 }
