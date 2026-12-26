@@ -1,31 +1,37 @@
 # Daily viewer review
 
-_25 Dec 2026, 03:04 PM IST · 11 comments · last 1 days_
+_26 Dec 2026, 02:38 PM IST · 66 comments · last 1 days_
 
 ## Overall mood
-Overall mood is very positive and supportive. Viewers express gratitude for the analysis, though many show confusion around app choices and safety.
+Viewers are very affectionate and appreciative, frequently leaving warm greetings and praising recent accurate match predictions ("ultra clean sweep").
 
 ## What viewers love
-Viewers love the helpful match analysis ("acchi renk aayi he sir thankyou") and frequently send affectionate greetings ("love you bhaiya ji").
+*   Accurate match predictions leading to viewer success ("mere 41 rank y आई h").
+*   Clear player form and squad analysis.
 
 ## Complaints and problems
-Some viewers noted missing player credit details in your preview visuals ("Sir credits bhi batao").
+*   Videos uploaded too far in advance (about 2 comments: "do din pahle... bhul jayenge").
+*   Lack of pitch photos and missing player credits in BBL previews.
 
 ## Requests and suggestions
-- Include player credit points on screen during team-pick analyses.
-- App recommendations: Viewers repeatedly ask for safe app suggestions. Note: recommending paid-contest apps cannot be covered under India's online gaming law (PROGA).
+*   **SA-W vs IND-W T20I**: Continuous coverage with H2H records and venue stats.
+*   **Super Smash League**: Request to cover upcoming matches ("Super smash league cover karlo").
+*   **Video Features**: Add visual pitch photos, 3-4 C/VC options, player credits, and tag Power Surge bowlers.
+*   **Watch Parties**: Restart live watch parties.
+*   **App Suggestions**: About 2 comments asked for fantasy app suggestions. *Note: Cannot be fulfilled under India's PROGA law.*
 
 ## Common questions
-- Is playing fantasy cricket safe? ("fantacy khelna sahi he")
-- Which app should viewers use? ("Khelty kha ho bhi")
+*   Match winner predictions ("konsi team k chance jyada h win k").
+*   Player availability ("Finn allen nhi khelega kya").
+*   Upload timings ("Sir video kab aaega").
 
 ## Video-by-video notes
-- **IND vs SL 2nd T20I**: About 9 comments featuring warm appreciation, viewer match predictions ("Sri lanka jeetega aaj"), and requests for credit info.
-- **REN vs HUR (BBL)**: About 2 comments asking which apps to download for playing.
+*   **SIX vs HEA**: Received high praise for prediction accuracy; viewers requested pitch photos and Power Surge bowler tags.
+*   **REN vs HUR**: Viewers expressed urgency regarding delayed video uploads ("video abhi upload nahin Hua").
 
 ## Top 5 things to do next
-1. Add a pinned comment clarifying the channel offers cricket analysis only and does not promote real-money gaming (per PROGA).
-2. Include player credits/stats on video graphics.
-3. Maintain your current match preview and probable XI format.
-4. Create community posts asking viewers for their match predictions.
-5. Heart and reply to positive viewer greetings to boost engagement.
+1. Include visual pitch photos, venue stats, and H2H records.
+2. Mark Power Surge bowlers in the overs section.
+3. Provide 3-4 clear C/VC options and show player credits.
+4. Optimize upload timings (preferably 24 hours before match time).
+5. Expand coverage to include SA-W vs IND-W and Super Smash.
