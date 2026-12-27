@@ -163,42 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "कौन सी टीम मैच जीत सकती है विनर भी बताओ ना हो सके तो",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "asks to predict the match winner",
-   "reply": "भाई हम सिर्फ stats और analysis शेयर करते हैं, winner प्रेडिक्ट करना मुश्किल होता है क्योंकि क्रिकेट बहुत unpredictable है"
-  },
-  {
-   "comment": "Cpl",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "mentioning CPL tournament casually",
-   "reply": "bhai CPL ke matches ka alag hi maza hai"
-  },
-  {
-   "comment": "Cpl",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "mentioning the Caribbean Premier League casually",
-   "reply": "cpl ka alag hi craze hota hai bhai 🔥"
-  },
-  {
-   "comment": "Cpl",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "mentions CPL casually",
-   "reply": "Arre Avtar bhai, aap toh har video pe milte ho ❤️ CPL ka apna hi alag maza hota hai!"
-  },
-  {
-   "comment": "200+ score jayega kya?",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "asks if the match score will cross 200 runs",
-   "reply": "Pitch acchi rahi toh bilkul ban sakta hai bhai, baki T20 hai toh kuch bhi ho sakta hai"
-  },
-  {
-   "comment": "👍👍",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "Simple appreciation using thumbs-up emojis.",
-   "reply": "Shukriya bhai!"
-  },
-  {
    "comment": "100 sal bad chalu hone vala hai",
    "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "teasing or joking about the distant future timing of the match",
@@ -521,9 +485,45 @@
    "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
    "meaning": "shares a massive, highly optimistic list of centuries and multi-wicket hauls for the players",
    "reply": "Arre bhai, sabhi ko century aur 5-5 wickets dilwa diye! 😅 Itni zabardast ummeed thi toh match dekhne ka alag hi maza aaya hoga 🔥"
+  },
+  {
+   "comment": "Bro chal kya raha hai win11 mai",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "asking about issues or status of win11 app",
+   "reply": "Bhai hum kisi bhi app se jude nahi hain, app me koi issue hai toh unki official support team se contact karo"
+  },
+  {
+   "comment": "🎉🎉🎉🎉",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "celebration or pure excitement with party emojis",
+   "reply": "🎉🥂"
+  },
+  {
+   "comment": "Kya bhai Power Play teblet  lekar bowling karte hai kya",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "humorous joke about a bowler bowling exceptionally well in the powerplay",
+   "reply": "Arre bhai 😂 fielding aur bowling ka level hi alag tha, aapke hisaab se kaun sa bowler sabse khatarnak laga aaj?"
+  },
+  {
+   "comment": "​@Teams4winGood night brother.",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "wishing good night to the creator",
+   "reply": "Good night bhai"
+  },
+  {
+   "comment": "Bhai last match ka likh dena kon bowler kon kon sa over dala tha",
+   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
+   "meaning": "asks for bowler over details from the last match",
+   "reply": "Shukriya bhai, bowling over breakdown ka suggestion kaafi achha hai 🙏"
+  },
+  {
+   "comment": "Bhai aaj kal kaunse app me ye sab teams ban rahi hai....please mujhe link provide kar do",
+   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
+   "meaning": "asks which app to use for fantasy teams and wants a link",
+   "reply": "Bhai hum kisi bhi app ko promote nahi karte, bas fun ke liye free-to-play platform ka use kar sakte ho 🙌"
   }
  ],
  "last_review": "2026-12-27",
  "last_review_at": 1798386443.0522451,
- "reviewed_upto": 44
+ "reviewed_upto": 38
 }
