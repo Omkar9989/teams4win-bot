@@ -163,42 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Faltu video",
-   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
-   "meaning": "calls the video useless or bad",
-   "reply": "Koi baat nahi bhai, har video sabko pasand aaye aisa zaroori nahi hai"
-  },
-  {
-   "comment": "❤❤❤",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "praise and pure love through heart emojis",
-   "reply": "Love you too Amar bhai ❤️"
-  },
-  {
-   "comment": "Sir CPL ke matches cover karoge ❤❤❤❤❤❤❤❤❤❤❤❤",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "asks if we will cover CPL matches in the future",
-   "reply": "CPL ki request ke liye shukriya bhai ❤️"
-  },
-  {
-   "comment": "@Teams4win but NO HATE 🙏",
-   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
-   "meaning": "clarifying they are giving honest criticism without any bad intentions or abuse",
-   "reply": "Koi baat nahi bhai, negative ya positive feedback sabhi ka swaagat hai"
-  },
-  {
-   "comment": "Nah bhai  deckhand.   aacha   lagta  hai",
-   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
-   "meaning": "expresses liking for the content despite a small disagreement",
-   "reply": "Arre bhai ❤️ maza aa gaya sun ke"
-  },
-  {
-   "comment": "विशेष भाई को विशेष राम राम",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "warm greeting using the creator's name",
-   "reply": "जय श्री राम भाई 🙏 राम राम!"
-  },
-  {
    "comment": "​@Teams4winOkk",
    "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
    "meaning": "simple acknowledgement or agreement",
@@ -521,9 +485,45 @@
    "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
    "meaning": "praise",
    "reply": "Arre Shiv bhai, aap toh purani videos par bhi apna wahi pyaar leke aa jaate ho ❤️ Shukriya!"
+  },
+  {
+   "comment": "good",
+   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️"
+  },
+  {
+   "comment": "Good morning",
+   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
+   "meaning": "simple morning greeting",
+   "reply": "Good morning bhai ❤️"
+  },
+  {
+   "comment": "Bole to hila dala na 😂😂😂top kiya hai My 11 circle par",
+   "video": "MO vs WEF Dream11 Team, MO vs WEF Dream11 Prediction, Manchester Super Giants vs Welsh Fir",
+   "meaning": "celebrating a top rank win on a fantasy app",
+   "reply": "Arre bhai, top karne ka maza hi alag hai! Bas fun ke liye khelo aur jeet te raho 😄"
+  },
+  {
+   "comment": "Top kiya hai 😂😂😂😂my 11 circle par 😂 bole to hila dala na",
+   "video": "MO vs WEF Dream11 Team, MO vs WEF Dream11 Prediction, Manchester Super Giants vs Welsh Fir",
+   "meaning": "celebrating a top rank on My11Circle with playful excitement",
+   "reply": "Arre bhai, top karne ka maza hi alag hai! Bahut badhiya 😄"
+  },
+  {
+   "comment": "Video joyne mini GL khelata hu",
+   "video": "TRT vs BPH Dream11 Team, TRT vs BPH Dream11 Prediction, Trent Rockets vs Birmingham Phoeni",
+   "meaning": "watches the video to play mini grand leagues",
+   "reply": "Arre bhai, video pasand aane ke liye shukriya, bas fun ke liye enjoy karo 😄"
+  },
+  {
+   "comment": "D Ferreira wk kab se 😢😂",
+   "video": "TRT vs BPH Dream11 Team, TRT vs BPH Dream11 Prediction, Trent Rockets vs Birmingham Phoeni",
+   "meaning": "finds it funny or sad that a player is listed as wicketkeeper",
+   "reply": "Arre bhai, kabhi-kabhi roles ko lekar aisi confusion ho hi jaati hai"
   }
  ],
  "last_review": "2026-12-27",
  "last_review_at": 1798386443.0522451,
- "reviewed_upto": 11
+ "reviewed_upto": 5
 }
