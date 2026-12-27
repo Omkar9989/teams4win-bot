@@ -163,54 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai 40match ki video Dal dena",
-   "video": "SOB-W vs MO-W Dream11 Team, SOB W vs MO W Dream11 Prediction, Southern Brave vs Manchester",
-   "meaning": "asks for a video covering 40 matches",
-   "reply": "Arre Saurabh bhai ❤️ har match ki update time par milti hai channel par, notification on rakhna 👍"
-  },
-  {
-   "comment": "Bhai aap ki video na telegram mein nahin a rahi link",
-   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
-   "meaning": "asks how to join the Telegram channel",
-   "reply": "Telegram link video ke description mein mil jayegi bhai 👍"
-  },
-  {
-   "comment": "Hayley Matthews 100 run maregi, kira chathli 80-90 run, hollie armitage 90-100 , amilia kerr 100-110 run maregi, N Carrey 80-90  run, c henry 90-100 run, A monaghan 70-80 run, AD Richards 60-70 run, A stonehouse 50-60 run ya tara norris 50 run maregi",
-   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
-   "meaning": "shares a massive list of high individual run and wicket predictions for multiple players",
-   "reply": "Arre bhai, poori playing XI se century aur 5-5 wickets ki ummeed laga di! 🔥 itne bade predictions dekh ke maza aa gaya"
-  },
-  {
-   "comment": "kuch bhi kar rahe hai ye log MI -w wale ke pass coach nahi hai koi road pe se utha ke laya hai inko🤣🤣",
-   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
-   "meaning": "jokes about the team's coaching staff",
-   "reply": "Arre wait_4_result bhai 😂 halat hi aisi kar di team ne ki hasi hi nikal aaye!"
-  },
-  {
-   "comment": "❤",
-   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
-   "meaning": "love or appreciation",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Bhai ye calc 11 app chalu hai...other country aap hai kya \nReply do bhai",
-   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
-   "meaning": "asks about a specific app working and if it is from another country",
-   "reply": "Bhai hum kisi app se jude hue nahi hain, na hi kisi app ke baare mein jaankari dete hain 👍"
-  },
-  {
-   "comment": "Good morning sir",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "greeting the creator good morning",
-   "reply": "Good morning bhai ❤️ Have a great day ahead!"
-  },
-  {
-   "comment": "छोड़ो भाई, नाम तुम ही देख लो 😂😂😂😂😂❤❤😂😂🎉",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "making a playful joke about the creator's video name or title with lots of emojis",
-   "reply": "अरे भाई 😂 नाम में क्या रखा है, मज़े लो मैच के 🔥"
-  },
-  {
    "comment": "Good",
    "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
    "meaning": "praise",
@@ -521,9 +473,57 @@
    "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
    "meaning": "asks for updates regarding Dream11",
    "reply": "Bhai is baare mein abhi koi official update nahi hai mere paas 🙏"
+  },
+  {
+   "comment": "Nice video",
+   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "simple praise for the video",
+   "reply": "Thanks Aslam bhai! Aaj ka match full enjoy karo"
+  },
+  {
+   "comment": "Bhai yar under 500 me rank aarhai h par 1 one k liya kya kiya jaye",
+   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
+   "meaning": "asks how to get Rank 1 in fantasy contests",
+   "reply": "Under 500 rank aana bhi bohot badi baat hai bhai! Baaki Rank 1 toh pure luck aur match ke din par depend karta hai, koi fix formula nahi hota"
+  },
+  {
+   "comment": "Apki video se mujhe differential pick lene me asani hoti hai ❤",
+   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
+   "meaning": "Praise for video analysis helping them select differential player picks",
+   "reply": "Shukriya Sumit bhai! Yahi purpose hai ki analysis se aapko sahi clarity mile"
+  },
+  {
+   "comment": "Bhai❤❤🎉🎉",
+   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
+   "meaning": "praise and love with celebration emojis",
+   "reply": "Arre Ramprasad bhai ❤️ har video pe sabse pehle aa jaate ho, dil khush kar dete ho!"
+  },
+  {
+   "comment": "Pattern chalu ho gaya sydney ka 😂😂 win hoga",
+   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
+   "meaning": "finding a trend or pattern in Sydney's matches and predicting a win with a laugh",
+   "reply": "Hahaha pattern pakad liya bhai 😂 dekhte hain aaj kya hota hai"
+  },
+  {
+   "comment": "Fantasy apps pe ,Super Smash,,Hai hi nhi",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "notes that fantasy apps do not have Super Smash matches",
+   "reply": "haan bhai, aajkal kaafi platforms par ye matches available nahi hote 😔"
+  },
+  {
+   "comment": "Bhai hm batting me 4 lakh loss hi gaya hi loss cover per video banaiye full stagy se",
+   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
+   "meaning": "lost money in batting and asks for a video with full strategy to cover losses",
+   "reply": "Bhai loss-profit toh game ka part hai, lekin aisi cheezon mein paisa mat lagao. Cricket ko bas fun ke liye free-to-play khelo 🙏"
+  },
+  {
+   "comment": "Voice फैल रही है, इको बन गई, कुछ अच्छे से सुनाई नहीं दे रहा",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "complains about echo and audio quality in the voiceover",
+   "reply": "Audio ke is issue ke baare mein batane ke liye shukriya bhai 🙏"
   }
  ],
  "last_review": "2026-12-27",
  "last_review_at": 1798339661.5978603,
- "reviewed_upto": 13
+ "reviewed_upto": 5
 }
