@@ -163,48 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Tumhari video banana kabhi band mat karna fantacy ki akhri umid ho tum",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "High praise and emotional appreciation for the channel's content",
-   "reply": "Arre bhai itni badi baat keh di aapne ❤️ Dil khush kar diya, bas cricket aise hi enjoy karte raho!"
-  },
-  {
-   "comment": "Nice ❤❤",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "praise",
-   "reply": "Shukriya Amar bhai ❤️"
-  },
-  {
-   "comment": "Nice bro ❤❤❤\n Es match ki video k liye 1ghante se intezar kr rha tha.",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "praise and waiting eagerly for the video",
-   "reply": "Arre bhai itna intezaar karne ke liye shukriya ❤️ Sorry late reply ke liye!"
-  },
-  {
-   "comment": "आवाज इको हो रही है,,,",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "points out an audio echo issue in the video",
-   "reply": "Audio ke issue ke baare mein batane ke liye shukriya bhai"
-  },
-  {
-   "comment": "1st 2nd 3rd death over bataya karo bhaee",
-   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
-   "meaning": "asks for death over bowler breakdown in the analysis",
-   "reply": "Badhiya suggestion hai bhai, death overs ke bowlers ka mention karne se analysis aur clear ho jaati hai 🙏"
-  },
-  {
-   "comment": "Nice bro 👍👌👍👌👍❤❤❤❤❤❤❤❤❤❤❤❤❤",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "praise",
-   "reply": "Shukriya Kamal bhai ❤️ itne saare pyaar ke liye dil se thank you!"
-  },
-  {
-   "comment": "Dream 11 band Hai to ye aap kaise chalu hai bhai .....other country ka aap hai kyaa.....",
-   "video": "TRT vs BPH Dream11 Team, TRT vs BPH Dream11 Prediction, Trent Rockets vs Birmingham Phoeni",
-   "meaning": "asks how fantasy apps are still running or if this is from another country",
-   "reply": "Bhai ye video purani hai, aur hum kisi app se jude hue nahi hain 🙏"
-  },
-  {
    "comment": "Audien bolta  ha na kon kitna over dalta ha \nPr match me koi vi kitna over dal jata ha koi pta nhi",
    "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
    "meaning": "points out that bowling overs are unpredictable in matches regardless of predictions",
@@ -521,9 +479,51 @@
    "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
    "meaning": "playful tease about tricky match analysis or predictions",
    "reply": "Arre bhai 😂 analysis aisi hi honi chahiye na ki sabhi confusion clear ho jaye 🔥"
+  },
+  {
+   "comment": "Sound प्रॉब्लेम.. Speech स्पीड zero mark",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "complaining about video audio quality and speech speed",
+   "reply": "❤️"
+  },
+  {
+   "comment": "Tq bhai ❤❤❤❤❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praise and gratitude",
+   "reply": "Arre thank you bhai ❤️ maza aa raha hai na video dekh ke?"
+  },
+  {
+   "comment": "Kon se aap par lagate ho",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "asks which app we use",
+   "reply": "Bhai hum kisi app ka istemal nahi karte, bas fun ke liye cricket analysis share karte hain!"
+  },
+  {
+   "comment": "Kal 1st match toss ? Prediction",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "asks for the toss prediction for tomorrow's match",
+   "reply": "Toss ka toh abhi kuch keh nahi sakte bhai, match ke time hi pata chalega 👍"
+  },
+  {
+   "comment": "❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "simple expression of love and support with a heart emoji",
+   "reply": "Love you bhai ❤️"
+  },
+  {
+   "comment": "​@Teams4winAap bhai 6 team Dene ke chakkar me ek SL ki best team nhi de pa rhe hai Shi kha na",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "points out that giving multiple teams affects the quality of a single small league team",
+   "reply": "Har tarah ke fans ki demand hoti hai bhai, isliye mix karke chalna padta hai 👍"
+  },
+  {
+   "comment": "Ve agr camron Green kiya hota toh gl rank 1 pakka tha​@Teams4win",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "regrets not picking Cameron Green for the grand league rank",
+   "reply": "Cameron Green ka form waise badhiya tha, par choice thodi tricky ho jaati hai bhai"
   }
  ],
  "last_review": "2026-12-27",
  "last_review_at": 1798386443.0522451,
- "reviewed_upto": 32
+ "reviewed_upto": 25
 }
