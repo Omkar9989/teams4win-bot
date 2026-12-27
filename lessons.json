@@ -1,30 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan mentions a specific player's injury reason (\"Right hand pain\"), treat it as a tactical query about the playing XI rather than lecturing on toss updates.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan asks a practical question about double-header logistics (like pitch usage), answer the technical query directly rather than giving a generic appreciation reply.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan asks about platform features or technical glitches (like app withdrawals), do not default to an anti-gambling disclaimer if they are simply seeking tech support or venting about a third-party app.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan points out an error in team names or opponent countries (e.g., saying 'South Africa' instead of 'Zimbabwe'), acknowledge the mistake casually instead of ignoring it.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan sarcastically mentions losing money or blames a prediction for a bad pick, avoid taking it as a serious personal attack and respond with light reassurance.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan complains about a missing demo team or video feature, directly acknowledge the oversight rather than giving a generic reply.",
-   "added": "2026-12-20"
-  },
-  {
    "lesson": "When a fan mentions dropping or adding a specific player (e.g., Fletcher or Jordan) while discussing a previous loss, recognize it as specific tactical feedback rather than general praise.",
    "added": "2026-12-20"
   },
@@ -159,57 +135,33 @@
   {
    "lesson": "When a fan includes their personal name alongside a long string of hearts, acknowledge their specific name warmly to match the personal touch.",
    "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan mentions the CPL (Caribbean Premier League) in comments on a completely different tournament's video, they are reminiscing about past leagues rather than asking about current matches.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan jokes about a match starting after \"100 years\", they are exaggerating about the waiting time for the video or match rather than talking about a distant future date.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan mentions a specific team like the Sydney Thunder (SL) in a BBL context, match the exact team name and franchise instead of confusing it with international team codes.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan comments on an archived or old video asking about the match winner or status, gently clarify that the match is already over rather than treating it as a live prediction query.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan asks about alternative fantasy platforms while expressing confusion over app bans, distinguish between genuine technical questions and casual venting.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan asks for death-over bowling breakdowns in their suggestions, acknowledge the specific tactical requirement rather than offering generic video praise.",
+   "added": "2026-12-27"
   }
  ],
  "exchanges": [
-  {
-   "comment": "A little bit suggestions venu ka naam upar middle me rakho niche dikhta nahi he. And me tumahre record dekhke he khelta hu h2h & venue wale 100% Accurate hote he live long stay healthy. \nThank you once again 🎉❤​@Teams4win",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "gives video layout feedback and praises accuracy",
-   "reply": "Badhiya suggestion hai bhai"
-  },
-  {
-   "comment": "Very nice sir👍💯❤❤❤🎉🎉🎉",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "praise",
-   "reply": "Arre Naresh bhai ❤️ dil khush kar diya!"
-  },
-  {
-   "comment": "Good morning sir ji👍💯❤❤❤🎉🎉🎉🎉",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "regular fan sending warm morning wishes and lots of celebration emojis",
-   "reply": "Arre Naresh bhai ❤️ har video pe pehle pahunch jaate ho, good morning!"
-  },
-  {
-   "comment": "Dream11 ke bare mein kuchh bhi news mile to batana sar",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "asks for updates regarding Dream11",
-   "reply": "Bhai is baare mein abhi koi official update nahi hai mere paas 🙏"
-  },
-  {
-   "comment": "Nice video",
-   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
-   "meaning": "simple praise for the video",
-   "reply": "Thanks Aslam bhai! Aaj ka match full enjoy karo"
-  },
-  {
-   "comment": "Bhai yar under 500 me rank aarhai h par 1 one k liya kya kiya jaye",
-   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
-   "meaning": "asks how to get Rank 1 in fantasy contests",
-   "reply": "Under 500 rank aana bhi bohot badi baat hai bhai! Baaki Rank 1 toh pure luck aur match ke din par depend karta hai, koi fix formula nahi hota"
-  },
-  {
-   "comment": "Apki video se mujhe differential pick lene me asani hoti hai ❤",
-   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
-   "meaning": "Praise for video analysis helping them select differential player picks",
-   "reply": "Shukriya Sumit bhai! Yahi purpose hai ki analysis se aapko sahi clarity mile"
-  },
-  {
-   "comment": "Bhai❤❤🎉🎉",
-   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
-   "meaning": "praise and love with celebration emojis",
-   "reply": "Arre Ramprasad bhai ❤️ har video pe sabse pehle aa jaate ho, dil khush kar dete ho!"
-  },
   {
    "comment": "Pattern chalu ho gaya sydney ka 😂😂 win hoga",
    "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
@@ -521,9 +473,57 @@
    "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
    "meaning": "pure love and appreciation with a heart emoji",
    "reply": "❤️"
+  },
+  {
+   "comment": "Great work boss ..",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praise",
+   "reply": "Shukriya Dhansukh bhai! video kaisi lagi?"
+  },
+  {
+   "comment": "Ek no prediction video",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praise",
+   "reply": "Arre Paras bhai, purane khiladi ho, taarif ke liye bohot shukriya ❤️ Match kiska dekh rahe ho aaj?"
+  },
+  {
+   "comment": "Very nice sir ji thank you🌹🌹🌹🌹🙏🙏🙏🙏🌹🌹🌹❤❤❤❤🎉🎉🎉",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praise",
+   "reply": "Shukriya Naresh bhai ❤️"
+  },
+  {
+   "comment": "Good night sir ji👍💯❤❤❤❤🎉🎉🎉",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "sending warm good night wishes and appreciation with lots of hearts and party emojis",
+   "reply": "Good night Naresh bhai ❤️ Sweet dreams!"
+  },
+  {
+   "comment": "Good night bhaiya",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "saying good night warmly",
+   "reply": "Good night bhai ❤️ Sona mat bhoolna!"
+  },
+  {
+   "comment": "Bhai❤❤❤❤❤🎉",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "pure love and excitement with heart and celebration emojis",
+   "reply": "Love you too Ramprasad bhai"
+  },
+  {
+   "comment": "Bro I have a question,\nNew fantasy point system ki team aachi banti hai ya phir old fantasy point ki??\nPlease reply",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
+   "meaning": "asking whether the new or old fantasy point system makes a better team",
+   "reply": "Bhai, naye system mein strategy thodi badalni padti hai, baaki toh apni analysis aur match ke hisab se hi maza aata hai 👍"
+  },
+  {
+   "comment": "Hi",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
+   "meaning": "simple greeting",
+   "reply": "Hello Amar bhai! 👋"
   }
  ],
  "last_review": "2026-12-27",
- "last_review_at": 1798339661.5978603,
- "reviewed_upto": 0
+ "last_review_at": 1798386443.0522451,
+ "reviewed_upto": 52
 }
