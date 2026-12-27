@@ -163,54 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "BPH VS SUL कौन सी DREAM11 टीम जीती",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "asks which team won the match featured in the old video",
-   "reply": "Bhai ye match toh purana ho gaya hai, official scorecard dekh lena chahiye ab toh 👍"
-  },
-  {
-   "comment": "BPH VS SUL कौन सी DREAM11 टीम जीती",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "asks which team won the match",
-   "reply": "Bhai match toh bohot pehle ho chuka hai, official scorecard ya news par result check kar sakte hain"
-  },
-  {
-   "comment": "सर कल कौन सी dream11 टीम जीती नाम बताएंगे प्लीज",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "asks which team won the Dream11 contest for this past match",
-   "reply": "भाई ये मैच काफी पहले हो चुका है, अब तो रिजल्ट ऑफिशियल स्कोरकार्ड पर ही देख सकते हैं 👍"
-  },
-  {
-   "comment": "Kon sa plyar kitni boll kar raha h or kaha midil dath powerplay sab batao bhai",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "asks for detailed phase-wise stats and ball-by-ball analysis for players",
-   "reply": "Bhai detailed stats ke liye video ke beech ke analysis section me saari info mil jaati hai"
-  },
-  {
-   "comment": "Nice bro roj bnao plz super smash ki video's ❤",
-   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
-   "meaning": "praising the video and requesting daily Super Smash match coverage",
-   "reply": "Thanks Ayush bhai, request note kar li maine"
-  },
-  {
-   "comment": "Start aur deth kon karta he vo batav",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "asks who bowls the opening and death overs",
-   "reply": "Bhai, video ke analysis section me powerplay aur death overs ke saare stats cover kiye the, wahan check kar sakte ho 👍"
-  },
-  {
-   "comment": "Bhai accha prediction diya apne..❤",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "praise",
-   "reply": "Arre Vijay bhai ❤️ purane video par aane ke liye shukriya, maza aa gaya dekh ke!"
-  },
-  {
-   "comment": "Thank you so much brother",
-   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
-   "meaning": "praise and appreciation for the video",
-   "reply": "Arre Dhansukh bhai ❤️ bas video pasand aayi, yahi sabse badi baat hai!"
-  },
-  {
    "comment": "भाई तीन चार दिनों से लगातार हर हर जीत देखने को नहीं मिलने देखने को नहीं मिल रही क्या करना चाहिए ब्रदर कुछ रिप्लाई देना 4 sal se aapko follow kar raha hun❤❤❤",
    "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
    "meaning": "fan shares that he hasn't been winning for 3-4 days and asks what to do, mentioning he has been following for 4 years",
@@ -521,6 +473,54 @@
    "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
    "meaning": "mentions CPL casually",
    "reply": "Arre Avtar bhai, aap toh har video pe milte ho ❤️ CPL ka apna hi alag maza hota hai!"
+  },
+  {
+   "comment": "200+ score jayega kya?",
+   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "asks if the match score will cross 200 runs",
+   "reply": "Pitch acchi rahi toh bilkul ban sakta hai bhai, baki T20 hai toh kuch bhi ho sakta hai"
+  },
+  {
+   "comment": "👍👍",
+   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "Simple appreciation using thumbs-up emojis.",
+   "reply": "Shukriya bhai!"
+  },
+  {
+   "comment": "100 sal bad chalu hone vala hai",
+   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "teasing or joking about the distant future timing of the match",
+   "reply": "Arre bhai 😂 itna lamba intezaar thodi hai, bas kuch ghante bache hain!"
+  },
+  {
+   "comment": "Kon se fantasy app me khele ab",
+   "video": "IND vs SL 3rd T20I Dream11 Prediction | India vs Sri Lanka Today Match Prediction",
+   "meaning": "asks which app we use now",
+   "reply": "Bhai hum kisi app par nahi khelte, bas fun ke liye free-to-play games hi recommend karte hain"
+  },
+  {
+   "comment": "Cpl",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "expressing excitement for CPL matches",
+   "reply": "Arre Avtar bhai, CPL ka craze hi alag level ka hota hai 🔥 Purane din yaad dila diye!"
+  },
+  {
+   "comment": "Cpl bro",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "mentioning the CPL format fondly",
+   "reply": "Arre Avtar bhai, CPL ka maza hi kuch aur tha 🔥 yaad dila diya aapne!"
+  },
+  {
+   "comment": "SUL jitega aaj 😂😂😂",
+   "video": "BPH-W vs SUL-W Dream11 Team,BPH W vs SUL W Dream11 Prediction, Birmingham Phoenix vs Sunri",
+   "meaning": "laughing and joking about the team winning an old match",
+   "reply": "Arre bhai, woh match toh bohot pehle ho chuka hai 😂 purane din yaad dila diye!"
+  },
+  {
+   "comment": "Dream 11 band hai to ye  call c 11 chalu kaise hai .....other country aap hai kya bhai ....bharosa kr sakte hai na khelne ko",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "asks how other apps are working while Dream11 is stopped and if they are safe to play on",
+   "reply": "Bhai hum kisi bhi app ke baare mein nahi bata sakte, aur hamara content sirf cricket analysis ke liye hai 🙏"
   }
  ],
  "last_review": "2026-12-27",
