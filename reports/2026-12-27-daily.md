@@ -1,41 +1,37 @@
 # Daily viewer review
 
-_27 Dec 2026, 02:47 PM IST · 139 comments · last 1 days_
+_27 Dec 2026, 03:00 PM IST · 139 comments · last 1 days_
 
 ## Overall mood
-Highly appreciative and loyal fanbase praising the stats and analysis, though some viewers are worried about recent app availability and match results.
+Highly appreciative and trusting, with viewers expressing strong loyalty ("kabhi chod ke mat jana") while asking for strategic adjustments.
 
 ## What viewers love
 - Detailed venue and head-to-head stats ("H2h stats venue stats very helpful").
-- Differential/trump picks and new slide additions.
-- Dedicated daily coverage.
+- Differential/trump player insights and new slide formats.
 
 ## Complaints and problems
-- Small league (SL) performance dropping when providing 6 teams instead of 1.
-- Confusion regarding platform availability and recent app bans/updates.
-- Videos sometimes posted late.
+- About 7 users complained that providing 6 teams ruins the small league (SL) performance, preferring just 1 solid team ("jab ek team the to aapki 1 team best performance karti thi").
+- Confusion over app availability and withdrawals due to recent online gaming regulations.
 
 ## Requests and suggestions
-- Provide only 1 solid Small League (SL) team instead of multiple teams.
-- Suggest 3–4 risky low-selection trump/differential players per video.
-- Cover Super Smash (Men's and Women's matches) consistently.
-- Share strategies to recover losses.
-*(Note: App-related, payout, and paid-contest queries cannot be covered due to Indian gaming laws).*
+- Cover more Super Smash matches (including Women's Super Smash).
+- Suggest risky or low-selection trump players (30-40% or lower) for grand leagues.
+- Provide a single, reliable Small League (SL) team.
+- Cover loss-recovery strategies.
+- Share updated Telegram links.
 
 ## Common questions
-- Where to play now that fantasy apps are restricted/banned?
-- Where is the Telegram link?
-- Who will win the match?
+- Where to play given app restrictions?
+- Is Dream11/fantasy coming back?
+- What are the latest player injury updates?
 
 ## Video-by-video notes
-- **THU vs REN (BBL):** Praised for stats, but requested more low-selection trumps and advice on single-team selection.
-- **CS vs WF / AA vs NB (Super Smash):** High demand to cover all matches, including Women's Super Smash.
-- **SA-W vs IND-W:** Multiple comments asking to revert to a single SL team format.
-- **SCO vs STA (BBL):** Positive feedback on newly added video slides.
+- **Super Smash (CS vs WF, AA vs NB):** High viewer interest and requests to cover all matches consistently.
+- **BBL & India-Women vs SA-Women:** Feedback focused heavily on team quantity vs. quality for small leagues.
 
 ## Top 5 things to do next
-1. Switch back to providing just **1 best Small League (SL team)** per match as requested by multiple users.
-2. Clearly highlight **3 to 4 low-selection trump players** in every preview.
-3. Fully cover the **Super Smash** league (including women's games) since excitement is high.
-4. Address platform and app confusion transparently by reminding users that content is strictly for entertainment and match analysis.
-5. Upload videos slightly earlier to avoid timing complaints.
+1. Switch back to providing just **1 primary Small League team** per match based on popular demand.
+2. Explicitly highlight 3–4 low-selection **trump players** in every video for grand league enthusiasts.
+3. Consistently cover upcoming **Super Smash** (Men's and Women's) matches as requested.
+4. Pin an updated, working **Telegram link** in the comments for easy access.
+5. Address app/platform availability concerns generically, reminding viewers that contest-winning advice cannot be provided due to online gaming laws (PROGA).
