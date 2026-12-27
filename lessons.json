@@ -1,18 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan types a string of contrasting or mixed emojis (like laughing and crying together), it represents lighthearted banter or a playful mood rather than a serious emotional state.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan uses a playful tone about a match being their \"favorite,\" avoid taking it as a serious team loyalty question and match their lighthearted energy.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan points out a correction regarding their gender (e.g., \"Main bhai nahi hu\"), ensure the reply acknowledges it smoothly without awkwardly over-explaining.",
-   "added": "2026-12-20"
-  },
-  {
    "lesson": "When a fan mentions a specific player's injury reason (\"Right hand pain\"), treat it as a tactical query about the playing XI rather than lecturing on toss updates.",
    "added": "2026-12-20"
   },
@@ -147,51 +135,33 @@
   {
    "lesson": "When a fan asks about player stats or points from a past match in broken text, address the specific player query instead of giving a generic delayed-response template.",
    "added": "2026-12-25"
+  },
+  {
+   "lesson": "When a fan shares a long, highly optimistic list of multiple centuries and wickets, they are expressing hyper-enthusiasm rather than a realistic tactical expectation.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan makes a casual joke about a team's coaching staff being picked from the road, join in the humor rather than treating it as a serious coaching critique.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan types a laughing emoji alongside a comment mocking a team title or naming convention, they are being playful rather than critical of the video.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan asks about an app operating in another country or a specific calc app, address the third-party app query cleanly without repeating generic disclaimers.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan asks why a match is taking place or if a certain score happened in an old video, remember the video is archived and guide them regarding the timeline.",
+   "added": "2026-12-27"
+  },
+  {
+   "lesson": "When a fan includes their personal name alongside a long string of hearts, acknowledge their specific name warmly to match the personal touch.",
+   "added": "2026-12-27"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Jarur banayega bhaiya jiiii... hamlog aapko pura support kar rahe hain...\nAapka video bahut achcha lagta hai...",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "fan praising the video and offering full support",
-   "reply": "❤️"
-  },
-  {
-   "comment": "सर कोई भी नहीं है उसका वीडियो बनाया करो थैंक यू धन्यवादसर❤❤❤❤❤❤❤❤",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "asks to make videos on whatever matches are available and thanks for the content",
-   "reply": "अरे सुभाष भाई ❤️ आपकी बात नोट कर ली है, कोशिश करेंगे!"
-  },
-  {
-   "comment": "Emphatic",
-   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "praise for a strong or commanding performance",
-   "reply": "Shukriya bhai! Full impact wala match tha 🔥"
-  },
-  {
-   "comment": "Banao sir",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "asks to make a video or team",
-   "reply": "Arre bhai, video already upload ho chuki hai, channel par jaakar check kar lo 👍"
-  },
-  {
-   "comment": "Sir D per Nahin c bhi nahin hai kahan per Khele",
-   "video": "CS vs WF Dream11 Prediction | Central Stags vs Wellington Firebirds | Super Smash 1st Matc",
-   "meaning": "confused about where to play now that paid fantasy contests are stopped",
-   "reply": "Arre Naresh bhai, woh playing XI ke hisaab se dekhna padega, ek baar toss ke baad final squad check kar lena 👍"
-  },
-  {
-   "comment": "Very good predictions bro",
-   "video": "THU vs REN Dream11 Prediction | ST vs MR | BBL 14th Match | Sydney Thunder vs Melbourne Re",
-   "meaning": "praise",
-   "reply": "Shukriya bro ❤️ Aise hi saath bane raho!"
-  },
-  {
-   "comment": "👍​@Teams4win",
-   "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "appreciation and tagging the channel",
-   "reply": "👍🔥"
-  },
   {
    "comment": "❤❤",
    "video": "SA-W vs IND-W 1st T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
@@ -509,9 +479,51 @@
    "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
    "meaning": "praise",
    "reply": "Shukriya Kamal bhai ❤️"
+  },
+  {
+   "comment": "Bhai bana dena ham dekh lenge",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "encouraging you to keep making videos and promising to watch them",
+   "reply": "❤️"
+  },
+  {
+   "comment": "Nice ❤❤❤❤",
+   "video": "AA vs NB Dream11 Prediction | Auckland Aces vs Northern Brave | Super Smash 2nd Match",
+   "meaning": "praise",
+   "reply": "Arre Panwar bhai ❤️ aap toh har video pe milte ho, maza aa gaya!"
+  },
+  {
+   "comment": "Bhai mera pahela caments hai",
+   "video": "ML-W vs TRT-W Dream11 Team, ML W vs TRT W Dream11 Prediction, MI London vs Trent Rockets L",
+   "meaning": "excited to leave their very first comment on the channel",
+   "reply": "Arre welcome bhai ❤️ Pehla comment hai toh aur bhi bada swagat hai, aage bhi aise hi jude raho!"
+  },
+  {
+   "comment": "BPH VS SUL कौन सी DREAM11 टीम जीती",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "asks which team won the match featured in the old video",
+   "reply": "Bhai ye match toh purana ho gaya hai, official scorecard dekh lena chahiye ab toh 👍"
+  },
+  {
+   "comment": "BPH VS SUL कौन सी DREAM11 टीम जीती",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "asks which team won the match",
+   "reply": "Bhai match toh bohot pehle ho chuka hai, official scorecard ya news par result check kar sakte hain"
+  },
+  {
+   "comment": "सर कल कौन सी dream11 टीम जीती नाम बताएंगे प्लीज",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "asks which team won the Dream11 contest for this past match",
+   "reply": "भाई ये मैच काफी पहले हो चुका है, अब तो रिजल्ट ऑफिशियल स्कोरकार्ड पर ही देख सकते हैं 👍"
+  },
+  {
+   "comment": "Kon sa plyar kitni boll kar raha h or kaha midil dath powerplay sab batao bhai",
+   "video": "BPH vs SUL Dream11 Team, BPH vs SUL Dream11 Prediction, Birmingham Phoenix vs Sunrisers Le",
+   "meaning": "asks for detailed phase-wise stats and ball-by-ball analysis for players",
+   "reply": "Bhai detailed stats ke liye video ke beech ke analysis section me saari info mil jaati hai"
   }
  ],
- "last_review": "2026-12-26",
- "last_review_at": 1798296443.7642567,
- "reviewed_upto": 0
+ "last_review": "2026-12-27",
+ "last_review_at": 1798339661.5978603,
+ "reviewed_upto": 53
 }
