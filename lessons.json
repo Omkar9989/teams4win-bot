@@ -163,36 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Ml vs mo match",
-   "video": "ML vs MO Dream11 Team, ML vs MO Dream11 Prediction, MI London vs Manchester Super Giants T",
-   "meaning": "asking about the MI London versus Manchester Super Giants match",
-   "reply": "bhai yeh match toh pehle hi ho chuka hai, aap channel par naya video dekh sakte hain 👍"
-  },
-  {
-   "comment": "विशेष नमस्कार गुरुजी",
-   "video": "ML vs MO Dream11 Team, ML vs MO Dream11 Prediction, MI London vs Manchester Super Giants T",
-   "meaning": "respectful greeting from a fan calling the creator guru ji",
-   "reply": "अरे गुरु जी कहकर सम्मान देने के लिए दिल से शुक्रिया भाई"
-  },
-  {
-   "comment": "Mene jo morning me deposit kiya hai  tumhre app me wo mera pesa hi gyab ho gya h aap mera pesa refand karo😢",
-   "video": "ML vs MO Dream11 Team, ML vs MO Dream11 Prediction, MI London vs Manchester Super Giants T",
-   "meaning": "lost money on a third-party app and asking the creator for a refund",
-   "reply": "Bhai, main bas cricket match ki analysis aur predictions deta hoon, kisi app ya transactions se mera koi lena-dena nahi hai 🙏 Aap us app ki support team se contact karein."
-  },
-  {
-   "comment": "Bhai women match cover karo,,, telegram se exit lunga।।।। All the best 👍",
-   "video": "ML vs MO Dream11 Team, ML vs MO Dream11 Prediction, MI London vs Manchester Super Giants T",
-   "meaning": "wants women's cricket matches to be covered",
-   "reply": "women matches ki request ke liye shukriya bhai 🙏"
-  },
-  {
-   "comment": "Nice bro 👌❤❤❤❤❤❤❤❤❤❤❤❤",
-   "video": "TRT vs SUL Dream11 Team, TRT vs SUL Dream11 Prediction, Trent Rockets vs Sunrisers Leeds T",
-   "meaning": "praise",
-   "reply": "Arre Kamal bhai, aap toh har video pe dikhte ho ❤️ itne saare hearts ke liye bohot shukriya!"
-  },
-  {
    "comment": "Bhai run bhi bataya kro kitna ban sakte hai",
    "video": "TRT vs SUL Dream11 Team, TRT vs SUL Dream11 Prediction, Trent Rockets vs Sunrisers Leeds T",
    "meaning": "asks to include expected score predictions in the analysis",
@@ -521,9 +491,39 @@
    "video": "MO-W vs TRT-W Dream11 Team, MO W vs TRT W Dream11 Prediction, Manchester vs Trent Rockets ",
    "meaning": "lists hyper-enthusiastic and impossible predictions of massive runs and multiple wickets for almost every player",
    "reply": "Arre bhai, itne saare players se century aur 5-5 wickets nikalwa diye, match mein toh record hi ban jata"
+  },
+  {
+   "comment": "Charlie philips ne 2 wkts liya tha bro",
+   "video": "MO-W vs TRT-W Dream11 Team, MO W vs TRT W Dream11 Prediction, Manchester vs Trent Rockets ",
+   "meaning": "points out Charlie Philips took 2 wickets in that match",
+   "reply": "Haan bhai, us match mein Charlie Philips ne gazab ki bowling ki thi! 👌"
+  },
+  {
+   "comment": "Sir ji player ke H2H and venue records diya karein🙏",
+   "video": "MO-W vs TRT-W Dream11 Team, MO W vs TRT W Dream11 Prediction, Manchester vs Trent Rockets ",
+   "meaning": "asks to include head-to-head and venue records for players",
+   "reply": "Venue aur player stats se analysis sach mein kaafi clear ho jaati hai bhai"
+  },
+  {
+   "comment": "Bhai aap ki ek bheee tim winning nahi kara rahi hai",
+   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
+   "meaning": "blames us for a loss",
+   "reply": "sorry bhai, is baar prediction nahi chali 😔 cricket unpredictable hai, isliye free-to-play hi maza lo bas"
+  },
+  {
+   "comment": "150+",
+   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
+   "meaning": "praising the long video duration or match count",
+   "reply": "Shukriya bhai! ❤️"
+  },
+  {
+   "comment": "Aj run banaega",
+   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
+   "meaning": "predicting a player will score runs in the match",
+   "reply": "bhai purana match hai, video 150 din pehle aayi thi 😅"
   }
  ],
  "last_review": "2026-12-28",
  "last_review_at": 1798472860.7525878,
- "reviewed_upto": 23
+ "reviewed_upto": 18
 }
