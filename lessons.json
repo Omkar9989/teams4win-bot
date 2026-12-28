@@ -163,18 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai run bhi bataya kro kitna ban sakte hai",
-   "video": "TRT vs SUL Dream11 Team, TRT vs SUL Dream11 Prediction, Trent Rockets vs Sunrisers Leeds T",
-   "meaning": "asks to include expected score predictions in the analysis",
-   "reply": "Arre Pavan bhai, purana video hai yeh! Score prediction wala idea kaafi achha hai"
-  },
-  {
-   "comment": "​@Teams4winok boss😂😂",
-   "video": "TRT vs SUL Dream11 Team, TRT vs SUL Dream11 Prediction, Trent Rockets vs Sunrisers Leeds T",
-   "meaning": "playful laughter or teasing at an old video",
-   "reply": "Arre bhai 😂 itne din purane video par aa gaye!"
-  },
-  {
    "comment": "Video.koo.lat.ata.ha",
    "video": "TRT vs SUL Dream11 Team, TRT vs SUL Dream11 Prediction, Trent Rockets vs Sunrisers Leeds T",
    "meaning": "Complaining about late video uploads",
@@ -521,9 +509,21 @@
    "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
    "meaning": "predicting a player will score runs in the match",
    "reply": "bhai purana match hai, video 150 din pehle aayi thi 😅"
+  },
+  {
+   "comment": "Women superSmash video plz",
+   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
+   "meaning": "requests video coverage for the Women Super Smash tournament",
+   "reply": "Women's Super Smash ki request ke liye shukriya bhai!"
+  },
+  {
+   "comment": "Thank 🙏 you brother ❤",
+   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
+   "meaning": "expressing gratitude and warmth",
+   "reply": "Arre MGProfessorR bhai, aap toh har video par milte ho ❤️ Shukriya!"
   }
  ],
  "last_review": "2026-12-28",
  "last_review_at": 1798472860.7525878,
- "reviewed_upto": 18
+ "reviewed_upto": 16
 }
