@@ -1,14 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan mentions dropping or adding a specific player (e.g., Fletcher or Jordan) while discussing a previous loss, recognize it as specific tactical feedback rather than general praise.",
-   "added": "2026-12-20"
-  },
-  {
-   "lesson": "When a fan uses mixed emotional emojis like laughing and crying together, treat it as playful banter rather than a genuine breakdown of emotions.",
-   "added": "2026-12-20"
-  },
-  {
    "lesson": "When a fan asks for schedules or early morning match updates due to confusion, address the logistics clearly rather than deflecting with a generic template.",
    "added": "2026-12-20"
   },
@@ -159,45 +151,17 @@
   {
    "lesson": "When a fan asks for death-over bowling breakdowns in their suggestions, acknowledge the specific tactical requirement rather than offering generic video praise.",
    "added": "2026-12-27"
+  },
+  {
+   "lesson": "When fans ask for videos of upcoming fixtures or other matches in the same tournament (e.g. asking for \"TRT vs BPH\" or \"The Hundred\" coverage on a different video), recognize it as a request for upcoming match coverage r",
+   "added": "2026-12-28"
+  },
+  {
+   "lesson": "When fans ask simple queries about whether a player is playing in a league or",
+   "added": "2026-12-28"
   }
  ],
  "exchanges": [
-  {
-   "comment": "​@Teams4winAap bhai 6 team Dene ke chakkar me ek SL ki best team nhi de pa rhe hai Shi kha na",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "points out that giving multiple teams affects the quality of a single small league team",
-   "reply": "Har tarah ke fans ki demand hoti hai bhai, isliye mix karke chalna padta hai 👍"
-  },
-  {
-   "comment": "Ve agr camron Green kiya hota toh gl rank 1 pakka tha​@Teams4win",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "regrets not picking Cameron Green for the grand league rank",
-   "reply": "Cameron Green ka form waise badhiya tha, par choice thodi tricky ho jaati hai bhai"
-  },
-  {
-   "comment": "​@Teams4winbus bhai koshish kra kariye ki SL ki team Best Jaye plz",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "wants focus on small league team quality",
-   "reply": "bilkul bhai, poori koshish yahi rehti hai ki har format me best analysis mile 🔥"
-  },
-  {
-   "comment": "Aaj pata chala ki without GF boy ke pass ❤ nahi khandar hota hai 😂",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "a funny comment joking about single life and heart conditions",
-   "reply": "Arre bhai 😂 cricket ke beech yeh kahan se aa gaya"
-  },
-  {
-   "comment": "India ka ​@Teams4win",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "high praise comparing the channel to India's top cricket experts",
-   "reply": "Arre Paras bhai ❤️ bas aap sabka pyaar aur support hai bhai!"
-  },
-  {
-   "comment": "❤❤❤❤❤ Nyc ❤❤❤❤❤",
-   "video": "LNS vs ML Dream11 Team, LNS vs ML Dream11 Prediction, London Spirit vs MI London Live",
-   "meaning": "praise",
-   "reply": "Arre Harikesh bhai, itne saare hearts ke liye thanks"
-  },
   {
    "comment": "❤❤❤❤❤❤❤❤ Nyc video analysis sir Ji thank you ❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
    "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
@@ -521,9 +485,45 @@
    "video": "SUL vs LNS Dream11 Team,SUL vs LNS Dream11 Prediction, Sunrisers Leeds vs London Spirit Th",
    "meaning": "a simple greeting",
    "reply": "Hello Amar bhai! 👋"
+  },
+  {
+   "comment": "❤❤❤ love you bhaiya ji ❤❤❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "pure love and appreciation for the creator",
+   "reply": "Love you too bhai ❤️ bas apka pyaar aur support aise hi bana rahe!"
+  },
+  {
+   "comment": "Good morning bhaiya ❤❤❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "warm morning greeting with hearts",
+   "reply": "Good morning Nitish bhai ❤️ Aur batao, kya chal raha hai?"
+  },
+  {
+   "comment": "Good morning ❤❤❤❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "warm morning greetings with love emojis",
+   "reply": "Good morning Panwar bhai ❤️☀️ aap toh har video pe sabse pehle milte ho, dil khush kar diya!"
+  },
+  {
+   "comment": "Tamilnadu premier league ka video dena sar",
+   "video": "SUL-W vs LNS-W Dream11 Team,SUL W vs LNS W Dream11 Prediction, Sunrisers Leeds vs London S",
+   "meaning": "asking for a video on the Tamil Nadu Premier League",
+   "reply": "Arre Subhash bhai ❤️ TNPL ke liye request karne ke liye shukriya, aap toh har video pe support karne aa jaate ho!"
+  },
+  {
+   "comment": "Nice bro 👌❤❤❤❤❤❤❤❤❤❤❤",
+   "video": "SUL-W vs LNS-W Dream11 Team,SUL W vs LNS W Dream11 Prediction, Sunrisers Leeds vs London S",
+   "meaning": "praise",
+   "reply": "Arre Kamal bhai ❤️ itne saare hearts ke liye maza aa gaya, shukriya!"
+  },
+  {
+   "comment": "Apna Series TNPL cver kijiye...💫",
+   "video": "WEF-W vs SOB-W Dream11 Team, WEF W vs SOB W Dream11 Prediction, Welsh Fire vs Southern Bra",
+   "meaning": "asks to cover the TNPL series in future videos",
+   "reply": "TNPL series ki request ke liye shukriya bhai 🙏"
   }
  ],
- "last_review": "2026-12-27",
- "last_review_at": 1798386443.0522451,
- "reviewed_upto": 0
+ "last_review": "2026-12-28",
+ "last_review_at": 1798429660.3979301,
+ "reviewed_upto": 54
 }
