@@ -1,45 +1,45 @@
 # Weekly viewer review
 
-_28 Dec 2026, 02:52 PM IST · 479 comments · last 7 days_
+_28 Dec 2026, 03:59 PM IST · 479 comments · last 7 days_
 
 ## Overall mood
-Viewers express strong appreciation for the detailed stat breakdowns and accurate differential picks, but frustration is mounting over frozen fantasy app funds and missing platform choices.
+Viewers remain highly enthusiastic about your detailed statistical slides and thorough breakdowns. However, frustration persists regarding platform bans and deposit/withdrawal issues on third-party apps.
 
 ## What viewers love
-- **Detailed Stat Analysis**: High praise for venue records and head-to-head stats ("Venue k sath last 5 match at venue aur Head to head ke sath Head to head last 5 match..badhiya kam kr rahe ho bhai").
-- **Differential Guidance**: Gratitude for helping identify unique player picks ("Apki video se mujhe differential pick lene me asani hoti hai").
+- **Visual Stat Slides**: Strong praise for the new venue and head-to-head statistical layouts (*"slides wo tho bohot unique hai"*).
+- **Thorough & Genuine Analysis**: Viewers frequently comment on your dedication and detailed match preparation (*"most geniune person in this industry"*).
 
 ## Complaints and problems
-- **App Withdrawal Failures**: Intense complaints about frozen funds and delayed withdrawals on fantasy platforms ("win11 app payment nhii dee rhaa...48hrs hoo gyee").
-- **Losses from Multiple Teams**: Frustration that providing too many team combinations ruins small league success ("6 team Dene ke se small leage team shi nhi ja rhi hai").
-- **Audio & Pacing Issues**: Brief complaints about low volume or slow speech in specific videos ("aj video ki sound thik nahi aa rahi").
+- **Audio Glitches**: About 5 comments flagged silent or extremely quiet audio in the HEA vs STR video (*"Bhai Video ka sound sahi kar Bilkul nahi aa raha sound"*).
+- **Too Many Team Combinations**: Multiple comments complained that sharing 6 team options creates confusion (*"6 team Dene ke chakkar me sl team kharab kar rhi hai"*).
+- **Stuck Withdrawals**: Around 10 comments mentioned missing deposits or blocked withdrawals on third-party apps (*"win11 app payment nhii dee rhaa"*).
 
 ## Requests and suggestions
-1. **Super Smash League**: Heavy demand to fully cover upcoming men's and women's Super Smash matches.
-2. **Single Small League Team**: Requests to stick to just 1 reliable small league team rather than multiple combinations ("Bus 1 sl team dijiye plz").
-3. **Powerplay & Innings Stats**: Suggestions to include powerplay details, 6-over data, and 1st vs. 2nd innings splits ("4 over ki jagah 6 over ka details rakho plz").
-4. **Trump Player Suggestions**: Asking for 3-4 low-selection risky players for Grand Leagues.
-5. **Match Coverage**: Requests for Bangladesh T20 leagues and India vs. Sri Lanka series. *(Note: Paid-contest or fantasy team investment strategies cannot be promoted under India's online gaming laws).*
+1. **Super Smash Coverage**: Over 15 comments requested full coverage for both Men's and Women's Super Smash matches (*"bhai Super smash ke video banao"*).
+2. **Single Team Output**: Repeated asks to give just 1 clear baseline team preview rather than multiple combinations. *(Note: Direct paid-contest team recommendations cannot be promoted under India's online gaming law).*
+3. **Advanced Stat Details**: Requests for 6-over powerplay metrics, Power Surge bowler tags, boundary dimensions, and 1st vs 2nd innings splits (*"4 over ki jagah 6 over ka details rakho"*).
+4. **Differential / Trump Picks**: Asking for 3-4 low-selection (under 30-40%) risky player suggestions.
+5. **Earlier Upload Timings**: Viewers requested previews to be published several hours earlier.
 
 ## Common questions
-- "Fantasy khelna kis app par hai / Dream11 kab chalu hoga?"
-- "Win11 withdrawal kyon nahi de raha hai?"
-- "Telegram channel ka link kahan milega?"
+- *"Dream11 kab wapas aayega / kis app par khelna safe hai?"*
+- *"Win11 / 1win se withdrawal kyon nahi ho raha?"*
+- *"Telegram channel ka real link kahan milega?"*
 
 ## Video-by-video notes
-- **BBL Previews**: Generated massive engagement, though viewers noted unpredictable team performances and asked for pitch boundary dimensions.
-- **Super Smash Previews**: Sparked strong interest with fans eagerly asking for consistent daily coverage.
-- **Dream11 Ban Updates**: Triggered anxious discussions about alternate platforms and stuck deposits.
+- **HEA vs STR**: High viewer traffic, but heavily criticized for low volume and slow speech pacing.
+- **Super Smash Previews (CS vs WF / AA vs NB)**: Generated strong demand; fans explicitly requested full tournament coverage including women's fixtures.
+- **IND vs SL 2nd & 3rd T20I**: Excellent engagement, with several comments asking for faster/earlier video uploads.
 
 ## Top 5 things to do next
-1. **Streamline Team Output**: Limit small league recommendations to 1 primary team as requested by multiple viewers.
-2. **Expand Super Smash Coverage**: Regularly feature men's and women's Super Smash matches to capture high audience demand.
-3. **Add Powerplay Details**: Incorporate 6-over estimates and innings-specific player stats into slide presentations.
-4. **Clarify Platform Status**: Pin a neutral comment explaining the current legal status of fantasy apps and directing users safely without promoting specific brands.
-5. **Check Audio Levels**: Ensure consistent microphone volume and speech pacing across daily uploads.
+1. **Fix Sound & Audio Setup**: Check microphone levels and speech pacing prior to uploading.
+2. **Simplify Team Summaries**: Present 1 clear baseline structural team per video to reduce viewer confusion.
+3. **Cover Super Smash Matches**: Produce regular preview videos for upcoming Men's and Women's Super Smash games.
+4. **Enrich Presentation Slides**: Add 6-over powerplay averages, boundary sizes, and Power Surge bowling markers to slides.
+5. **Pin Safety & Legal Disclaimers**: Clarify channel legal stance neutral on fantasy platforms without directing users to real-money gaming apps.
 
 ## What changed since the last weekly review
-- **Improved**: Viewers gave even stronger praise for the added venue and head-to-head slide formats.
-- **Worsened**: Panic over platform withdrawals and trapped money intensified significantly, specifically targeting alternative apps like Win11.
-- **New Requests**: Fans strongly requested complete coverage of the Super Smash league and asked the creator to revert to providing just a single small league team.
-- **Repeated**: Ongoing confusion regarding safe fantasy apps and missing Telegram links.
+- **Improved**: Appreciation for the upgraded visual slide format grew even stronger.
+- **Worsened**: Fresh complaints emerged regarding technical audio issues in recent videos.
+- **New Requests**: Requests to highlight Power Surge overs/bowlers and stadium boundary dimensions.
+- **Repeated**: Persistent demand for full Super Smash daily coverage, requests for a single-team structure, and complaints about frozen app withdrawals.
