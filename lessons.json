@@ -163,36 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hi",
-   "video": "LNS vs ML Dream11 Team, LNS vs ML Dream11 Prediction, London Spirit vs MI London Live",
-   "meaning": "a simple greeting",
-   "reply": "Hello Amar bhai"
-  },
-  {
-   "comment": "आज तो सर्विस करवा ली।😮😮😮",
-   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
-   "meaning": "casually sharing that they got their vehicle serviced today",
-   "reply": "अरे भाई, गाड़ी फिट करवा ली तब तो अब मजे से मैच देखना"
-  },
-  {
-   "comment": "Sir 7 Tarik se CPL chalu ho raha he. CPL ka bhi vidio de do ge na.",
-   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
-   "meaning": "asks for video coverage of the upcoming CPL tournament",
-   "reply": "CPL ki request ke liye shukriya bhai, purani video par comment karne ke liye thanks 🙏"
-  },
-  {
-   "comment": "Hi",
-   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
-   "meaning": "simple greeting",
-   "reply": "Hello Amar bhai! 👋"
-  },
-  {
-   "comment": "🤩🤩🤩",
-   "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
-   "meaning": "praise",
-   "reply": "Arre Shiv bhai, aap toh purani videos par bhi apna wahi pyaar leke aa jaate ho ❤️ Shukriya!"
-  },
-  {
    "comment": "good",
    "video": "LNS-W vs ML-W Dream11 Team, LNS W vs ML W Dream11 Prediction, London Spirit vs MI London L",
    "meaning": "praise",
@@ -521,9 +491,39 @@
    "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
    "meaning": "praises the analysis and asks to highlight 4-5 trump players for grand league teams",
    "reply": "🙏"
+  },
+  {
+   "comment": "Bhai ajj video ki sound thik nahi aa rahi bro baki video ek number he ❤ always support",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praise for the video but points out an audio issue",
+   "reply": "Awaaz ka thoda issue ho gaya lagta hai bhai"
+  },
+  {
+   "comment": "Sir ji ball dalo 😂apan ready hai new stats banane ke liye 😂.... love you Sir ❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "playful joke about joining the match or starting new stats, expressing affection",
+   "reply": "Arre bhai 😂 taiyar ho jao phir, agla match aur bhi zabardast hoga ❤️"
+  },
+  {
+   "comment": "​@Teams4winBhaii upka hi prediction Ajj hea ki tarafse",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "praises the prediction favoring Brisbane Heat",
+   "reply": "Shukriya bhai! Heat ka performance aaj sach mein zabardast raha"
+  },
+  {
+   "comment": "Good morning 🌄",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "friendly morning greeting",
+   "reply": "Good morning bhai ❤️ Match dekhne ke liye taiyar ho?"
+  },
+  {
+   "comment": "Sab theek thaak hai bhaiya ❤❤",
+   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
+   "meaning": "casual friendly reply",
+   "reply": "bhai, match ka maza lo phir"
   }
  ],
  "last_review": "2026-12-28",
  "last_review_at": 1798429660.3979301,
- "reviewed_upto": 49
+ "reviewed_upto": 44
 }
