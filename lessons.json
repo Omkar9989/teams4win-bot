@@ -163,48 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hi",
-   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 2nd",
-   "meaning": "simple greeting",
-   "reply": "Hello Amar bhai! 👋"
-  },
-  {
-   "comment": "Gajab",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "praise",
-   "reply": "Harmeek bhai ❤️ aap toh har video pe milte ho, shukriya! 🔥"
-  },
-  {
-   "comment": "Bhai aapko vedio hamesha aacha rahta hai . Per aaj esa laga kii innings ke sath bhi status hona chahiye kaafi aacha rahega.🎉\nAnd again thank you 🎉",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "appreciates the video and suggests adding innings-wise stats alongside venue stats",
-   "reply": "Badhiya suggestion hai bhai, innings wise stats ka idea kaafi achha hai 🙏"
-  },
-  {
-   "comment": "Bhut badiya bhai ​@Teams4win",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "praise",
-   "reply": "Arre Dhansukh bhai ❤️ dil khush kar diya sun ke!"
-  },
-  {
-   "comment": "Bhai apki team perfect hoti he no ricky plyer and safe side",
-   "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
-   "meaning": "praise for the safe player picks and solid analysis in the video",
-   "reply": "Shukriya Dhansukh bhai! Safe and balanced picks rakhne ki hi koshish hoti hai"
-  },
-  {
-   "comment": "Bhai , early wickets girne par ollie pop k batting order promote ho sakti hai kya????🙏",
-   "video": "LNS vs ML Dream11 Team, LNS vs ML Dream11 Prediction, London Spirit vs MI London Live",
-   "meaning": "asks about batting order promotion for Ollie Pope during early wickets",
-   "reply": "Arre bhai, jaldi wickets girne par Ollie Pope jaise experienced player ko promotion mil sakta hai taaki innings ko sambhal sake"
-  },
-  {
-   "comment": "Ye q nhi btate ki kausa bowler pre match me kitni ball dalta h😢😢",
-   "video": "LNS vs ML Dream11 Team, LNS vs ML Dream11 Prediction, London Spirit vs MI London Live",
-   "meaning": "wants to know how many balls each bowler bowls in pre-match practice sessions",
-   "reply": "Bhai pre-match practice ke exact data har baar official mil nahi paate, isliye match-ups aur recent form par zyaada focus karte hain 🙏"
-  },
-  {
    "comment": "mohan Kumar Singh",
    "video": "LNS vs ML Dream11 Team, LNS vs ML Dream11 Prediction, London Spirit vs MI London Live",
    "meaning": "sharing a person's name or commenting randomly",
@@ -521,6 +479,48 @@
    "video": "HEA vs STR Dream11 Prediction | BH vs AS | BBL 15th Match | Brisbane Heat vs Adelaide Stri",
    "meaning": "warm greeting",
    "reply": "नमस्कार भाई 🙏 जय माता दी! मैच एन्जॉय करो"
+  },
+  {
+   "comment": "Nice bro 👍👌❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
+   "video": "MO vs WEF Dream11 Team, MO vs WEF Dream11 Prediction, Manchester Super Giants vs Welsh Fir",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ itne saare hearts ke liye!"
+  },
+  {
+   "comment": "Hii",
+   "video": "MO vs WEF Dream11 Team, MO vs WEF Dream11 Prediction, Manchester Super Giants vs Welsh Fir",
+   "meaning": "simple greeting",
+   "reply": "Hello bhai 👋 Kaise ho?"
+  },
+  {
+   "comment": "❤❤",
+   "video": "MO-W vs WEF-W Dream11 Team, MO W vs WEF W Dream11 Prediction, Manchester Super Giants vs W",
+   "meaning": "fan showing love with hearts",
+   "reply": "Love you bhai"
+  },
+  {
+   "comment": "😅😮🎉😂🎉😢😂😂🎉",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 1st",
+   "meaning": "playful laughter and mixed emotions reacting to the video",
+   "reply": "Arre Subhash bhai ❤️ aap toh har baar maze le lete ho emojis se 😄"
+  },
+  {
+   "comment": "भाई जी डिब्बी जल के वीडियो बनायाथा क्या लाइट आ गई थी इन्वर्टर डाउन तो नहींहुआ❤❤❤❤😂",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 1st",
+   "meaning": "playful joke about power cuts or inverter issues during video recording",
+   "reply": "अरे भूतेश भाई 😂 लाइट का चक्कर ही ऐसा है, वीडियो बनाते वक्त इन्वर्टर भी हाथ खड़े कर देता है कभी-कभी!"
+  },
+  {
+   "comment": "Rashid to the100 khel raha. Hai n sir",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 1st",
+   "meaning": "asks if Rashid Khan is playing in The Hundred",
+   "reply": "Woh toh league ke schedule par depend karta hai bhai 👍"
+  },
+  {
+   "comment": "❤❤❤❤❤❤",
+   "video": "IRE vs AFG Dream11 Team, IRE vs AFG Dream11 Prediction, Ireland vs Afghanistan Dream11 1st",
+   "meaning": "praise",
+   "reply": "Arre Pushkar bhai, itne saare hearts ke liye bohot shukriya"
   }
  ],
  "last_review": "2026-12-27",
