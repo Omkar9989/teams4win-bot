@@ -1,30 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan jokes about players deliberately dropping catches in leagues like the CPL, they are making light of poor fielding standards rather than asking a serious tactical question.",
-   "added": "2026-12-21"
-  },
-  {
-   "lesson": "When a fan asks \"kya fayda video bana ke\" during app ban discussions, they are questioning the point of making videos after app bans, not complaining about a prediction loss.",
-   "added": "2026-12-21"
-  },
-  {
-   "lesson": "When a fan asks to upload videos or teams earlier (\"thodi pehle de diya karo\"), acknowledge early uploading rather than apologizing for",
-   "added": "2026-12-21"
-  },
-  {
-   "lesson": "When a fan asks why a particular regional or domestic league is being covered (\"europian league to nhi bna rhe the\"), they are expressing surprise or asking about the selection criteria, not requesting it.",
-   "added": "2026-12-22"
-  },
-  {
-   "lesson": "When a fan expresses frustration about real-money gaming laws or government bans, avoid responding with casual statements about free games if they are venting about the policy change itself.",
-   "added": "2026-12-22"
-  },
-  {
-   "lesson": "When a fan asks about specific upcoming regional tournaments like ETPL or Uttar Pradesh local leagues, acknowledge the specific tournament name rather than giving a generic content request reply.",
-   "added": "2026-12-22"
-  },
-  {
    "lesson": "When a fan complains about losing money on a prediction and claims duplicate Telegram results are shown, respond to the core grievance regarding accuracy rather than giving a standard disclaimer about unpredictable crick",
    "added": "2026-12-22"
   },
@@ -159,57 +135,33 @@
   {
    "lesson": "When a fan mentions that a video was missing a specific requested element like run predictions, acknowledge the oversight directly rather than ignoring the specific feedback.",
    "added": "2026-12-28"
+  },
+  {
+   "lesson": "When a fan mentions a video being old or asks why a prediction failed, acknowledge the specific match outcome rather than giving a generic apology about unpredictable cricket.",
+   "added": "2026-12-29"
+  },
+  {
+   "lesson": "When a fan makes a simple, appreciative comment like \"Badhiya video\", a brief acknowledgment is enough instead of replying with an empty heart emoji.",
+   "added": "2026-12-29"
+  },
+  {
+   "lesson": "When a fan asks about alternative platforms to play fantasy cricket, clearly state that no money apps are promoted rather than advising them to look for free-to-play options.",
+   "added": "2026-12-29"
+  },
+  {
+   "lesson": "When a fan asks where to create a team after an app ban discussion, explain that only analysis is provided rather than giving vague tips about not building teams.",
+   "added": "2026-12-29"
+  },
+  {
+   "lesson": "When a fan requests to upload videos after lunch or at a specific time, acknowledge the timing preference directly instead of deflecting with a general comment on time constraints.",
+   "added": "2026-12-29"
+  },
+  {
+   "lesson": "When a fan shares that they used to make multiple fantasy teams in the past, respond to their past habit rather than warning them about the time it takes.",
+   "added": "2026-12-29"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Adam markram 90-100 run, Tim seifert 100 run marega, jos butter 90-100 run, tom moores 80-90 run, henrick klassen 100-110 run marega, L de plooy 90-100 run, liam dawsan 80-90 run, gus atkinson 70-80 run, josh tounge 60-70 run ya sony baker 50-60 run ",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "joking hyper-enthusiasm where every player scores big centuries and multiple wickets",
-   "reply": "Arre bhai, sabhi ko centuries aur 5-5 wickets dilwa diye! 😅 Itni zabardast ummeed thi toh match ka maza hi alag raha hoga"
-  },
-  {
-   "comment": "Bhaiya jeetigi hobart ​@Teams4win",
-   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
-   "meaning": "repeating their support for Hobart to win",
-   "reply": "haan bhai, agar top order chal gaya toh Hobart ki jeet ke chances kaafi strong hain"
-  },
-  {
-   "comment": "Pichhle inke match me meri kismat khrb thi inke do match me mene harrison ko nhi liya tisre me liye or 5 boll dali isme mere opponent ne ise liya hi nhi 😅",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "shares bad luck with player harrison in fantasy matches",
-   "reply": "Arre bhai, kismat ka bhi kya hi kehna 😅 ek ko lo toh chalta nahi, chhodo toh chal padta hai!"
-  },
-  {
-   "comment": "भाई बिहार में फैंटेसी बन्द होने वाली है 😢",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "sad that fantasy apps are being banned in Bihar",
-   "reply": "भाई अब सरकार के नियमों के हिसाब से ही सब चलना पड़ता है, आप बस क्रिकेट के मज़े लो 🏏"
-  },
-  {
-   "comment": "Niceooo bro",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "praise",
-   "reply": "thanks bhai"
-  },
-  {
-   "comment": "Bhai gl ka bata diya kara kuch ye stats kahi kaam nhi aate h",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "complains that stats don't help with grand league contests",
-   "reply": "Bhai stats se bas player ka base form samajh aata hai, baki cricket mein on-field performance aur kismat ka bhi bada role hota hai 😅"
-  },
-  {
-   "comment": "Please add match up sir",
-   "video": "MO vs TRT Dream11 Team, MO vs TRT Dream11 Prediction, Manchester Super Giants vs Trent Roc",
-   "meaning": "requests adding player matchups in the analysis",
-   "reply": "Badhiya suggestion hai bhai, matchups se analysis aur bhi better ho jaati hai 🙏"
-  },
-  {
-   "comment": "Sophia dunkley 90-100 run, beth mooney 100 run maregi, nat sciver burnt 100-110 run maregi, A gardener 90-100 run, Sophie luff 80-90 run ,G Adam 70-80 run, bess heath 80-90 run, G elwiss 70-80 run, kim garth 60-70 run ya S bates 50-69 run maregi 👍👍👍👍",
-   "video": "MO-W vs TRT-W Dream11 Team, MO W vs TRT W Dream11 Prediction, Manchester vs Trent Rockets ",
-   "meaning": "lists hyper-enthusiastic and impossible predictions of massive runs and multiple wickets for almost every player",
-   "reply": "Arre bhai, itne saare players se century aur 5-5 wickets nikalwa diye, match mein toh record hi ban jata"
-  },
   {
    "comment": "Charlie philips ne 2 wkts liya tha bro",
    "video": "MO-W vs TRT-W Dream11 Team, MO W vs TRT W Dream11 Prediction, Manchester vs Trent Rockets ",
@@ -521,9 +473,57 @@
    "video": "ML vs LNS Dream11 Team, ML vs LNS Dream11 Prediction, MI London vs London Spirit The 100 T",
    "meaning": "incomplete typing or testing the comment section",
    "reply": "Arre Saurabh bhai, lagta hai typo ho gaya ya bas testing chal rahi hai 😂"
+  },
+  {
+   "comment": "Good morning bhaiya ❤❤",
+   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
+   "meaning": "warm morning greeting",
+   "reply": "Good morning bhai ❤️ Match ka maza lo aaj!"
+  },
+  {
+   "comment": "Konsi team jeetegi bhai✅",
+   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
+   "meaning": "asks who will win the match",
+   "reply": "Bhai woh toh match shuru hone ke baad hi pata chalega, aapke hisab se aaj kaun jeetega?"
+  },
+  {
+   "comment": "Bhai koi bhi free fantasy app bata do dream 11 me free nhi h khuch ​@Teams4win",
+   "video": "HUR vs STA Dream11 Prediction | HH vs MS | BBL 16th Match | Hobart Hurricanes vs Melbourne",
+   "meaning": "asks for recommendations of free fantasy apps since Dream11 has no free contests",
+   "reply": "Bhai hum kisi bhi app ko recommend nahi karte, aap bas cricket analysis aur fun ke liye match enjoy karo"
+  },
+  {
+   "comment": "Badhiya bhai",
+   "video": "ML vs LNS Dream11 Team, ML vs LNS Dream11 Prediction, MI London vs London Spirit The 100 T",
+   "meaning": "praise",
+   "reply": "Shukriya Saurabh bhai ❤️"
+  },
+  {
+   "comment": "❤",
+   "video": "ML vs LNS Dream11 Team, ML vs LNS Dream11 Prediction, MI London vs London Spirit The 100 T",
+   "meaning": "sending love with a heart emoji",
+   "reply": "Arre Saurabh bhai, itne pyaar ke liye shukriya ❤️"
+  },
+  {
+   "comment": "❤",
+   "video": "WEF vs TRT Dream11 Team, WEF vs TRT Dream11 Prediction, Welsh Fire vs Trent Rockets The 10",
+   "meaning": "pure love and appreciation",
+   "reply": "Arre bhai, itne saare hearts ke liye bohot shukriya ❤️"
+  },
+  {
+   "comment": "Hello",
+   "video": "ML vs LNS Dream11 Team, ML vs LNS Dream11 Prediction, MI London vs London Spirit The 100 T",
+   "meaning": "simple greeting",
+   "reply": "Hello bhai ❤️"
+  },
+  {
+   "comment": "ओ फूफा जाग जा और  11 बजे वाले मैच की वीडियो डाल दे जल्दी",
+   "video": "WEF vs TRT Dream11 Team, WEF vs TRT Dream11 Prediction, Welsh Fire vs Trent Rockets The 10",
+   "meaning": "asking to upload the match video early",
+   "reply": "अरे मनोज भाई, ये पुराना वीडियो है, नए मैच का वीडियो चैनल पर मिल जाएगा"
   }
  ],
- "last_review": "2026-12-28",
- "last_review_at": 1798472860.7525878,
- "reviewed_upto": 0
+ "last_review": "2026-12-29",
+ "last_review_at": 1798519651.7517087,
+ "reviewed_upto": 52
 }
