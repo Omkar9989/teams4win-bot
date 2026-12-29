@@ -1,34 +1,36 @@
 # Daily viewer review
 
-_29 Dec 2026, 02:47 PM IST · 54 comments · last 1 days_
+_29 Dec 2026, 03:36 PM IST · 54 comments · last 1 days_
 
 ## Overall mood
-The overall mood is highly positive, with viewers expressing strong support, gratitude, and affection for the channel's match analysis. A few fans also shared frustrations regarding recent match outcomes and high ad frequency.
+The overall mood is very positive and appreciative, with fans praising the match analysis and sharing success stories. A few viewers also left quirky personal questions and local inquiries.
 
 ## What viewers love
-Viewers appreciate the detailed match analysis, calling the channel India's number one. One fan even credited the insights for winning grand leagues ("ap ke sapot se 2 bar grend lig jit chuka hu").
+Viewers love the in-depth match analysis, calling the channel India's number one and thanking the creator for helping them win contests. Comments include: *"Me aap ke sapot se 2 bar grend lig jit chuka hu"* and *"baki apke analysis ka koi tod ni h."*
 
 ## Complaints and problems
-About 3 comments noted recent poor match results ("last 5match bohot kharab gaya") and players underperforming like Chapman. One viewer complained about excessive ads ("ads bahut aati he"), and another asked for local college route information.
+About 3 comments mentioned recent bad form, bad luck with specific players like Chapman, or patterns not working: *"last 5match bohot kharab gaya"* and *"Aaj Chapman ki wjh se SL me loss ho gya."* One viewer complained about excessive ads. Another viewer asked for local accommodation help near a college.
 
 ## Requests and suggestions
-- Women's Super Smash match videos.
-- Domestic matches like Tripura vs UP in the Vijay Hazare Trophy.
-- Specific tactical tips: High-risk differential C/VC choices (1 bowler, 1 batsman).
-- Toss-based trump players for batting/bowling first.
-- Innings-wise stats.
-- *Note on gaming/paid contests:* While a couple of comments asked about alternative apps or small/grand league teams, these real-money gaming requests cannot be promoted due to India's online gaming laws (PROGA).
+- Women's Super Smash match videos (*"bhai kal सुबह वीमेंस सुपर samaash मैच वीडियो जरूर बनाना"*)
+- Domestic matches like Tripura vs Uttar Pradesh in the Vijay Hazare Trophy
+- Differential captain/vice-captain suggestions for high risk (*"Bhai aap differential c. Vc. Bataya kro"*)
+- Toss-based trump player picks (*"toss ke acc jo team pehle batting kre... trump player"*)
+- Innings-wise stats addition (*"Thoda aap innings wise bhi stats Add Karo"*)
+- Alternative fantasy apps (Note: queries about paid contests/apps cannot be addressed under PROGA gaming laws).
 
 ## Common questions
-- Which team will win the match? ("Konsi team jeetegi bhai")
-- Alternative platforms to play on besides Dream11.
+- *"Konsi team jeetegi bhai?"*
+- Questions about alternative platforms to play on.
+- General greetings and well-wishes.
 
 ## Video-by-video notes
-- **HUR vs STA (BBL 16th Match):** Generated the highest engagement, with fans discussing player form (Maxwell batting at No. 3 or 4 against spin) and match predictions.
+- **HUR vs STA BBL 16th Match**: Generated the most engagement, ranging from match analysis feedback, tactical questions about Maxwell's batting position, to random local inquiries about college exam centers and dharmshalas.
+- **SA-W vs IND-W 2nd T20I**: Viewers requested differential picks and asked if anyone actually wins free-to-play app contests.
 
 ## Top 5 things to do next
-1. Include differential Captain/Vice-Captain choices (one bowler, one batter) for risk-takers.
-2. Provide toss-dependent trump player suggestions for teams batting or bowling first.
-3. Add innings-wise statistics into the pitch reports.
-4. Cover requested upcoming fixtures like Women's Super Smash and domestic matches if feasible.
-5. Remind viewers in videos that fantasy app suggestions and contest types are strictly for entertainment/analysis under legal guidelines.
+1. Cover Women's Super Smash matches as requested.
+2. Include specific differential C/VC options for high-risk players.
+3. Add toss-dependent trump player suggestions for batting vs. bowling first.
+4. Integrate innings-wise stats into the pitch and player analysis.
+5. Address questions about alternative platforms by reminding viewers of the channel's pure entertainment and analysis-only policy.
