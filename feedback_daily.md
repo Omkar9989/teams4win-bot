@@ -1,37 +1,34 @@
 # Daily viewer review
 
-_28 Dec 2026, 03:57 PM IST · 58 comments · last 1 days_
+_29 Dec 2026, 02:47 PM IST · 54 comments · last 1 days_
 
 ## Overall mood
-Viewers are overwhelmingly supportive and affectionate ("love you bhaiya"), showing strong engagement with BBL match previews despite minor technical issues.
+The overall mood is highly positive, with viewers expressing strong support, gratitude, and affection for the channel's match analysis. A few fans also shared frustrations regarding recent match outcomes and high ad frequency.
 
 ## What viewers love
-- Clear, detailed player analysis ("detail me ache se samjate hai").
-- Accurate BBL match insights ("BBL KI TEAM BEST JA RHI HAI").
-- Friendly tone and humor ("Pyaar Se Dabana hits hard").
+Viewers appreciate the detailed match analysis, calling the channel India's number one. One fan even credited the insights for winning grand leagues ("ap ke sapot se 2 bar grend lig jit chuka hu").
 
 ## Complaints and problems
-- Audio quality/volume issues in the HEA vs STR video (about 3 comments, e.g., "sound thik nahi aa rahi").
-- Inconsistent analysis quality outside of BBL matches.
-- Missing death-overs bowler breakdown in the IND vs SL clip.
+About 3 comments noted recent poor match results ("last 5match bohot kharab gaya") and players underperforming like Chapman. One viewer complained about excessive ads ("ads bahut aati he"), and another asked for local college route information.
 
 ## Requests and suggestions
-- Expand powerplay stats from 4 overs to 6 overs.
-- Include innings-by-innings player stats and clear death-over bowler info.
-- Viewers requested fantasy/GL contest tips, but paid-contest or real-money gaming advice cannot be covered due to India’s PROGA laws.
+- Women's Super Smash match videos.
+- Domestic matches like Tripura vs UP in the Vijay Hazare Trophy.
+- Specific tactical tips: High-risk differential C/VC choices (1 bowler, 1 batsman).
+- Toss-based trump players for batting/bowling first.
+- Innings-wise stats.
+- *Note on gaming/paid contests:* While a couple of comments asked about alternative apps or small/grand league teams, these real-money gaming requests cannot be promoted due to India's online gaming laws (PROGA).
 
 ## Common questions
-- Wicket-keeper choices ("wk kon hoga").
-- Score predictions ("200+ score jayega kya?").
-- Status of gaming apps in India.
+- Which team will win the match? ("Konsi team jeetegi bhai")
+- Alternative platforms to play on besides Dream11.
 
 ## Video-by-video notes
-- **HEA vs STR**: High viewer engagement; multiple comments complained about low audio volume and slow speed.
-- **IND vs SL 3rd T20I**: Viewers asked for explicit details on who bowls in the death overs.
+- **HUR vs STA (BBL 16th Match):** Generated the highest engagement, with fans discussing player form (Maxwell batting at No. 3 or 4 against spin) and match predictions.
 
 ## Top 5 things to do next
-1. Check microphone and fix audio volume before uploading.
-2. Add explicit death-overs bowling analysis in match previews.
-3. Show 6-over powerplay details instead of 4 overs.
-4. Include innings-wise player performance statistics.
-5. Focus strictly on pure cricket analysis to remain PROGA-compliant.
+1. Include differential Captain/Vice-Captain choices (one bowler, one batter) for risk-takers.
+2. Provide toss-dependent trump player suggestions for teams batting or bowling first.
+3. Add innings-wise statistics into the pitch reports.
+4. Cover requested upcoming fixtures like Women's Super Smash and domestic matches if feasible.
+5. Remind viewers in videos that fantasy app suggestions and contest types are strictly for entertainment/analysis under legal guidelines.
