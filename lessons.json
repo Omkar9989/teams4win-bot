@@ -163,42 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Men hundred",
-   "video": "SUL-W vs MO-W Dream11 Team, SUL W vs MO W Dream11 Prediction, Sunrisers Leeds vs Mancheste",
-   "meaning": "asks for a Men's Hundred video request",
-   "reply": "Arre Shiv bhai, aap toh har video par milte ho! Men's Hundred ki demand ke liye shukriya bhai 🙏"
-  },
-  {
-   "comment": "❤",
-   "video": "SOB vs ML Dream11 Team, SOB vs ML Dream11 Prediction, Southern Brave vs MI London The 100",
-   "meaning": "praise",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Aaj Tuesday hh",
-   "video": "SUL-W vs MO-W Dream11 Team, SUL W vs MO W Dream11 Prediction, Sunrisers Leeds vs Mancheste",
-   "meaning": "Casually pointing out that today is Tuesday.",
-   "reply": "Haha sahi baat hai Jaikul bhai, Tuesday hi hai! 😄"
-  },
-  {
-   "comment": "Sir Aaj lanka LPL ka bi vidio dedo",
-   "video": "SOB vs ML Dream11 Team, SOB vs ML Dream11 Prediction, Southern Brave vs MI London The 100",
-   "meaning": "asking for a preview video for the Lanka Premier League",
-   "reply": "Lanka Premier League ki request ke liye shukriya bhai 🙏 purani video par comment karne ke liye thanks"
-  },
-  {
-   "comment": "2nd team loss....stoinis ko dropped karna nehi tha",
-   "video": "SOB vs ML Dream11 Team, SOB vs ML Dream11 Prediction, Southern Brave vs MI London The 100",
-   "meaning": "blames us for a loss and questions a player pick",
-   "reply": "sorry bhai, is baar prediction nahi chali, cricket mein kuch bhi ho sakta hai 🙏"
-  },
-  {
-   "comment": "Match up sobse jada jorori hey",
-   "video": "SOB vs ML Dream11 Team, SOB vs ML Dream11 Prediction, Southern Brave vs MI London The 100",
-   "meaning": "emphasizes that player matchups are the most crucial factor",
-   "reply": "Sahi kaha bhai, matchup analysis se hi asli picture clear hoti hai 👍"
-  },
-  {
    "comment": "Vai match up add kika koro",
    "video": "SOB vs ML Dream11 Team, SOB vs ML Dream11 Prediction, Southern Brave vs MI London The 100",
    "meaning": "asks to include player matchups in the video analysis",
@@ -521,9 +485,45 @@
    "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
    "meaning": "appreciation and thank you for the analysis",
    "reply": "Arre bhai, shukriya ❤️ Bas aapka pyar aur support aise hi bana rahe!"
+  },
+  {
+   "comment": "Bhai best video and best prediction ❤🎉",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "praise and appreciation for the video and predictions",
+   "reply": "Arre Gaurav bhai, bohot bohot shukriya ❤️ Match aur analysis enjoy karo bas!"
+  },
+  {
+   "comment": "Bhaii kal wala match 60 poin se har gay renuka ki jaga nandini jahiye thaaa😢😢",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "sad about losing a fantasy contest because of a player selection choice",
+   "reply": "Arre bhai, game mein up-down toh chalta rehta hai, dil chhota mat karo!"
+  },
+  {
+   "comment": "Apki prediction mein kyoi logic nahi hai",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "criticizes the prediction logic",
+   "reply": "Arre bhai, sabki apni nazar hoti hai, koi baat nahi aapko logic pasand nahi aaya"
+  },
+  {
+   "comment": "Bhai apki mehnat, 🫡🫡",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "praise",
+   "reply": "Arre Kamlesh bhai, shukriya ❤️ Aise hi video enjoy karte raho!"
+  },
+  {
+   "comment": "भाई साहब,,जब ड्रीम11बंद हो गई है तो आप लोग क्यों इतना कष्ट कर रहे होते हो,,,,फ्री टीम में कौन win करना चाहेगा,,,इसलिए अब ये आप भी बंद करो,,,,,",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "asks why make videos now that Dream11 is closed since nobody cares about free teams",
+   "reply": "भाई, क्रिकेट का मज़ा सिर्फ लीग या पैसे के लिए थोड़ी होता है, खेल और एनालिसिस से प्यार करने वाले लोग आज भी देखते हैं"
+  },
+  {
+   "comment": "Tq❤",
+   "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
+   "meaning": "praise",
+   "reply": "Arre Saurabh bhai"
   }
  ],
  "last_review": "2026-12-30",
  "last_review_at": 1798609647.5546286,
- "reviewed_upto": 54
+ "reviewed_upto": 48
 }
