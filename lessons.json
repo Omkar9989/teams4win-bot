@@ -163,48 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Thank you 👍",
-   "video": "NB vs CS Dream11 Prediction | Northern Brave vs Central Stags | Super Smash 6th Match",
-   "meaning": "appreciation",
-   "reply": "Arre Dhansukh bhai, aap toh har video par milte ho ❤️ Shukriya bhai!"
-  },
-  {
-   "comment": "🎉🎉🎉🎉❤❤❤",
-   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
-   "meaning": "sending celebratory and loving emojis to appreciate the video",
-   "reply": "Arre bhai 🎉 itne saare pyar ke liye bohot shukriya!"
-  },
-  {
-   "comment": "Bhai time se BBL ka team de diya karo 8:pm\nNahin to channel unsubscribe kar dungi",
-   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
-   "meaning": "wants BBL predictions uploaded earlier by 8 PM and threatens to unsubscribe otherwise",
-   "reply": "Video banane mein thoda time lagta hai bhai, baaki aapki marzi hai 👍"
-  },
-  {
-   "comment": "Bhai time se BBL ka team de diya karo 8:pm\nNahin to channel unsubscribe kar dungi",
-   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
-   "meaning": "fan demands team uploads by 8 pm and threatens to unsubscribe",
-   "reply": "Video ki timing match ke hisaab se hi hoti hai bhai, baaki aapki marzi hai 👍"
-  },
-  {
-   "comment": "Bhai time se BBL ka team de diya karo 8:pm\nNahin to channel unsubscribe kar dungi",
-   "video": "NB vs CS Dream11 Prediction | Northern Brave vs Central Stags | Super Smash 6th Match",
-   "meaning": "demands BBL teams by 8 PM and threatens to unsubscribe if delayed",
-   "reply": "BBL ke matches ki timing apke hisaab se set nahi ho sakti bhai, baaki aap free ho 👍"
-  },
-  {
-   "comment": "🎉",
-   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
-   "meaning": "celebration or pure excitement",
-   "reply": "Arre bhai 🎉 video dekhi kya? कैसी lagi analysis?"
-  },
-  {
-   "comment": "Bhai ram ram 🙏🫵",
-   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
-   "meaning": "sending a respectful Ram Ram greeting",
-   "reply": "Ram Ram bhai 🙏 Kaise chal rahi hai taiyari?"
-  },
-  {
    "comment": "Bhai aap small league ki ek team diya karo na",
    "video": "SA-W vs IND-W 2nd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
    "meaning": "asks for small league fantasy team picks",
@@ -521,9 +479,51 @@
    "video": "SOB-W vs ML-W Dream11 Team, SOB W vs ML W Dream11 Prediction, Southern Brave vs MI London ",
    "meaning": "casual afternoon greeting from the fan",
    "reply": "Good afternoon Nitish bhai"
+  },
+  {
+   "comment": "Radhey Radhey \nCan add last 5 matches to last  7 matches",
+   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
+   "meaning": "religious greeting and suggests including stats from the last 7 matches instead of 5",
+   "reply": "Radhey bhai! Badhiya suggestion hai 🙏"
+  },
+  {
+   "comment": "Gm bhai❤❤❤",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "morning greeting with hearts",
+   "reply": "Good morning Bikash bhai ☀️☕ din kaisa chal raha hai?"
+  },
+  {
+   "comment": "Bhi aap sab se best ho bhi❤❤❤",
+   "video": "SA-W vs IND-W 2nd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise",
+   "reply": "❤️"
+  },
+  {
+   "comment": "Hi",
+   "video": "ZIM vs IND Dream11 Team, ZIM vs IND Dream11 Prediction, Zimbabwe vs India Dream11 3rd T20I",
+   "meaning": "a simple friendly greeting",
+   "reply": "Hello Swati bhai! Sab theek-thaak?"
+  },
+  {
+   "comment": "Hi",
+   "video": "ZIM vs IND Dream11 Team, ZIM vs IND Dream11 Prediction, Zimbabwe vs India Dream11 3rd T20I",
+   "meaning": "simple greeting",
+   "reply": "Hello Swati bhai! Kaise ho?"
+  },
+  {
+   "comment": "Bhai Lambhi Btao 25+  and 50 +75+ and 100 ka btao",
+   "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
+   "meaning": "asks for session predictions and run milestones like 25, 50, and 100 runs",
+   "reply": "Bhai hum session ya runs ki lambi-pari ki predictions nahi dete, bas match ka overall preview aur stats share karte hain 👍"
+  },
+  {
+   "comment": "Me bhi jb mlc dekh rha tha bhot chal rha tha me yehi soch rha tha ispe to me kbhi belive na kru fir bhi kafi chal h fir me bhi mene ise liya nhi tha hundred me 😅",
+   "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
+   "meaning": "shares how they avoided a player in fantasy because of poor past form, but the player ended up performing well",
+   "reply": "Arre bhai, wahi toh! Jab expect na karo tabhi chal jaate hain aise players 😅"
   }
  ],
  "last_review": "2026-12-29",
  "last_review_at": 1798566446.8398087,
- "reviewed_upto": 1
+ "reviewed_upto": 0
 }
