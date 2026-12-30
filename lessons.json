@@ -163,48 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai dpl ka bhi video banaoge",
-   "video": "SUL vs MO Dream11 Team, SUL vs MO Dream11 Prediction, Sunrisers Leeds vs Manchester The 10",
-   "meaning": "asks if we will make a video for DPL",
-   "reply": "Arre Pavan bhai, DPL ke request ke liye shukriya 🙏 purana match hai yeh toh!"
-  },
-  {
-   "comment": "Bhai women ka bhi video dalo",
-   "video": "NB vs CS Dream11 Prediction | Northern Brave vs Central Stags | Super Smash 6th Match",
-   "meaning": "asks for women's cricket match prediction videos",
-   "reply": "Women's matches ke liye bhi kaafi saare comments aa rahe hain bhai 👍"
-  },
-  {
-   "comment": "Team 11 Dikhana bandh kra",
-   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
-   "meaning": "complaining about showing the playing XI or team graphics in the video",
-   "reply": "Arre bhai, playing XI aur stats dikhana toh video ka main part hai, baaki jo pasand na aaye batao 👍"
-  },
-  {
-   "comment": "Sir luck kharab chal ra 😢",
-   "video": "SUL vs MO Dream11 Team, SUL vs MO Dream11 Prediction, Sunrisers Leeds vs Manchester The 10",
-   "meaning": "sad about bad luck and losses in fantasy cricket",
-   "reply": "Arre bhai, bura waqt chal raha hai toh dil chhota mat karo, sab theek ho jayega 👍"
-  },
-  {
-   "comment": "Bhai aaj to winning tim do bahut loss karva diya aap ne please aaj sab se hat ke alag tim do winning do",
-   "video": "SUL-W vs MO-W Dream11 Team, SUL W vs MO W Dream11 Prediction, Sunrisers Leeds vs Mancheste",
-   "meaning": "blames us for a loss and asks for a winning team",
-   "reply": "sorry bhai, is baar prediction nahi chali 😔 cricket unpredictable hai, free-to-play hi khela karo bhai, loss ka dukh samajh sakta hu"
-  },
-  {
-   "comment": "Bhai aap ki ek bhee tim nahi chal Rahi hai har ek tim me loss karva rahe ho winning tim do bhai saab",
-   "video": "SUL vs MO Dream11 Team, SUL vs MO Dream11 Prediction, Sunrisers Leeds vs Manchester The 10",
-   "meaning": "blames us for a loss",
-   "reply": "sorry bhai, is baar nahi chali 😔 cricket mein kuch bhi fix nahi hota, bas analysis ke liye video dekha karo yaar"
-  },
-  {
-   "comment": "Good bhai",
-   "video": "SUL vs MO Dream11 Team, SUL vs MO Dream11 Prediction, Sunrisers Leeds vs Manchester The 10",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! Aise hi video enjoy karte raho 👍"
-  },
-  {
    "comment": "Very good 👍",
    "video": "SUL-W vs MO-W Dream11 Team, SUL W vs MO W Dream11 Prediction, Sunrisers Leeds vs Mancheste",
    "meaning": "praise",
@@ -521,6 +479,48 @@
    "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
    "meaning": "suggests including player matchups in the video breakdown",
    "reply": "Badhiya suggestion bhai, video mein matchups add karne se analysis aur bhi strong ho jaati hai!"
+  },
+  {
+   "comment": "Lovely prediction sir 🫡😎🙌✨️",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Aise hi video enjoy karte raho 😄 Aaj kis player par nazar hai tumhari?"
+  },
+  {
+   "comment": "Bro, not only CSK and MI, but even RCB has a good record against all teams. Don't be biased🤨",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "complains that the video analysis is biased towards certain teams and defends RCB's record",
+   "reply": "Arre bhai, bias wali koi baat nahi hai, stats ke basis par hi baat hoti hai! RCB ki fan following aur support ka toh alag hi maza hai 🔥"
+  },
+  {
+   "comment": "Bhai❤❤",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "showing love and support with heart emojis",
+   "reply": "Arre Ramprasad bhai ❤️ hamesha ki tarah aapka support sabse pehle hota hai!"
+  },
+  {
+   "comment": "Donald ki tabahi aa sakti he aaj. Sir me to c krunga aaj",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "predicts a strong performance from Donald and plans to make him captain",
+   "reply": "Arre Vishal bhai, aap toh har video pe hote ho ❤️ Donald ka form bhi zabardast hai, dekhte hain aaj kya kamaal karta hai 🔥"
+  },
+  {
+   "comment": "Good morning bhai❤❤❤",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "casual good morning greeting with love hearts",
+   "reply": "Good morning Ashvin bhai ☀️☕ din kaisa chal raha hai?"
+  },
+  {
+   "comment": "😅​@Teams4win",
+   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
+   "meaning": "laughing or tagging the channel playfully with emojis",
+   "reply": "Arre bhai, kya chal raha hai, itni hasi kyu aa rahi hai 😄"
+  },
+  {
+   "comment": "Promotion karlo viral ho jaaoge 😂",
+   "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
+   "meaning": "teasing advice to do promotional content for faster growth",
+   "reply": "Arre bhai, content par hi poora dhyan hai, baaki support raha toh sab theek ho jayega 😄"
   }
  ],
  "last_review": "2026-12-29",
