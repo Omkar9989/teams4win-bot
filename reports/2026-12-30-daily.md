@@ -1,34 +1,33 @@
 # Daily viewer review
 
-_30 Dec 2026, 02:47 PM IST · 99 comments · last 1 days_
+_30 Dec 2026, 03:27 PM IST · 104 comments · last 1 days_
 
 ## Overall mood
-Audience sentiment is overwhelmingly positive, with viewers praising your thorough research and dedication. A few viewers noted small visual/audio errors and delayed upload timings.
+Viewers are highly appreciative of the deep statistical analysis and player records, though some expressed frustration over missed wicket-keepers and recent match losses.
 
 ## What viewers love
-* **Deep Analysis:** Viewers love your detailed effort, describing it as *"IPS ka interview Dene ja rahe he"* level research.
-* **Spot-on Predictions:** Appreciation for risky accurate calls, like Gilkes (*"hatsoff for you"*).
+Detailed player statistics, accurate match predictions, and the thorough pre-match research.
 
 ## Complaints and problems
-* **Missing Player Position:** About 4 comments noted that a wicketkeeper was missing from the team graphics.
-* **Audio Bug:** 1 comment reported *"No sound"*.
-* **Late Uploads:** About 3 comments complained about late BBL video timings.
+About 5 comments noted that suggested teams missed wicket-keepers (e.g., *"Bhai apke combination main wicket keeper nahi aa raha"*). A few users reported recent match losses or upload timing issues. One user complained about the fantasy format itself.
 
 ## Requests and suggestions
-1. **Women's Cricket:** Add coverage for Women's Super Smash (about 4 requests).
-2. **Broadcast Info:** State which TV channel or app streams the match live.
-3. **Paid-Contest Teams (SL/GL):** Viewers requested Small League/GL team previews. *Note: Specific team selections for paid contests cannot be provided under India's online gaming law (PROGA).*
+- Women's cricket match coverage (Women's Super Smash, India Women vs South Africa Women).
+- Small league safe teams and Captain/Vice-Captain choices for Mini Grand Leagues (note: paid-contest and real-money gaming strategies cannot be covered due to Indian gaming laws like PROGA).
+- Earlier upload timings for BBL matches.
+- Information on where matches are live broadcasted.
 
 ## Common questions
-* Which TV channels or apps are broadcasting the match live?
+- Which apps to use for fantasy teams?
+- Which players to pick in the wicket-keeper section?
 
 ## Video-by-video notes
-* **SA-W vs IND-W 2nd T20I:** Multiple viewers pointed out missing wicketkeepers in the team breakdown graphic and a audio issue.
-* **SCO vs THU (BBL):** Praised for high-quality analysis slide (at 14:06), though viewers demanded videos by 8 PM.
+- **SA-W vs IND-W 3rd T20I & 2nd T20I:** Multiple viewers pointed out the absence of a wicket-keeper in the predicted team combination.
+- **SCO vs THU (BBL):** Praised for accurate individual player calls, though some requested earlier upload schedules.
 
 ## Top 5 things to do next
-1. Double-check team breakdown graphics for missing positions (especially WK).
-2. Verify audio output before exporting.
-3. Add a quick visual slide showing live TV/streaming channels.
-4. Set a fixed 8 PM upload target for BBL match previews.
-5. Expand coverage to include morning Women's Super Smash matches.
+1. Always include at least one wicket-keeper in predicted team combinations to avoid confusion.
+2. Upload BBL and domestic match videos earlier in the day.
+3. Mention live broadcast channel details in the previews.
+4. Expand coverage to more women's cricket fixtures.
+5. Provide safe small-league options alongside regular analysis.
