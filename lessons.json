@@ -163,54 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Gm bhai❤❤❤",
-   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
-   "meaning": "morning greeting with hearts",
-   "reply": "Good morning Bikash bhai ☀️☕ din kaisa chal raha hai?"
-  },
-  {
-   "comment": "Bhi aap sab se best ho bhi❤❤❤",
-   "video": "SA-W vs IND-W 2nd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
-   "meaning": "praise",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Hi",
-   "video": "ZIM vs IND Dream11 Team, ZIM vs IND Dream11 Prediction, Zimbabwe vs India Dream11 3rd T20I",
-   "meaning": "a simple friendly greeting",
-   "reply": "Hello Swati bhai! Sab theek-thaak?"
-  },
-  {
-   "comment": "Hi",
-   "video": "ZIM vs IND Dream11 Team, ZIM vs IND Dream11 Prediction, Zimbabwe vs India Dream11 3rd T20I",
-   "meaning": "simple greeting",
-   "reply": "Hello Swati bhai! Kaise ho?"
-  },
-  {
-   "comment": "Bhai Lambhi Btao 25+  and 50 +75+ and 100 ka btao",
-   "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
-   "meaning": "asks for session predictions and run milestones like 25, 50, and 100 runs",
-   "reply": "Bhai hum session ya runs ki lambi-pari ki predictions nahi dete, bas match ka overall preview aur stats share karte hain 👍"
-  },
-  {
-   "comment": "Me bhi jb mlc dekh rha tha bhot chal rha tha me yehi soch rha tha ispe to me kbhi belive na kru fir bhi kafi chal h fir me bhi mene ise liya nhi tha hundred me 😅",
-   "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
-   "meaning": "shares how they avoided a player in fantasy because of poor past form, but the player ended up performing well",
-   "reply": "Arre bhai, wahi toh! Jab expect na karo tabhi chal jaate hain aise players 😅"
-  },
-  {
-   "comment": "Thank you sir ❤",
-   "video": "NB vs CS Dream11 Prediction | Northern Brave vs Central Stags | Super Smash 6th Match",
-   "meaning": "praise",
-   "reply": "Arre Dharmendra bhai ❤️ bas aise hi pyaar banaye rakho!"
-  },
-  {
-   "comment": "Nice",
-   "video": "NB vs CS Dream11 Prediction | Northern Brave vs Central Stags | Super Smash 6th Match",
-   "meaning": "praise",
-   "reply": "Shukriya Panwar bhai ❤️ aap toh har video par milte ho, bohot achha lagta hai!"
-  },
-  {
    "comment": "Super ❤❤❤❤",
    "video": "CK vs AA Dream11 Prediction | Canterbury Kings vs Auckland Aces | Super Smash 4th Match",
    "meaning": "praise",
@@ -521,9 +473,57 @@
    "video": "TRT vs LNS Dream11 Team, TRT vs LNS Dream11 Prediction, Trent Rockets VS London Spirit The",
    "meaning": "asks where to play now that fantasy apps have stopped",
    "reply": "Bhai ab paid options band hain, toh bas fun ke liye free-to-play games hi khel sakte ho 👍"
+  },
+  {
+   "comment": "Aj se har din video dalunga ❤",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "Fan says they are starting to upload videos daily.",
+   "reply": "Kya baat hai bhai! Best of luck 🔥 Kis topic par videos bana rahe ho?"
+  },
+  {
+   "comment": "Jabardast prediction bhai fast innings ke baad apki video dak raha hu ❤❤",
+   "video": "SCO vs THU Dream11 Prediction | PS vs ST | BBL 17th Match | Perth Scorchers vs Sydney Thun",
+   "meaning": "praise for the prediction after watching the fast innings",
+   "reply": "Shukriya bhai! Aise hi video enjoy karte raho"
+  },
+  {
+   "comment": "Fantasy game kaha per khele \nBtao",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "asks which app to play fantasy games on",
+   "reply": "Bhai hum kisi app par nahi khelte aur na hi koi app recommend karte hain 👍"
+  },
+  {
+   "comment": "Bangladesh lig bhi kavar kro   jo lig aap kavar karte ho us lig me  Saurav army chhaa jati he 🫵🙏",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise for the channel's analysis and a request to cover the Bangladesh league",
+   "reply": "Arre Vishal bhai ❤️ Saurav army ka support hi alag hai! Bangladesh league ka bhi dekhte hain bhai"
+  },
+  {
+   "comment": "Team Saurav ki army chhai Hui He fantasy me  aap ne bola tha.  gilkes. Trump card he. Or uss ne.  99 ram mar diya. 👌",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise for the Gilkes trump card prediction and Saurav army support",
+   "reply": "Arre Vishal bhai ❤️ Trump card sahi time par chal gaya, maze aa gaye!"
+  },
+  {
+   "comment": "M Glicks ka record bataya tha aapne.  Maine rakha tha WK sec mai \n Maza aa gaya bhai❤❤",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "praise for the accurate player pick and stats",
+   "reply": "Arre Sanjay bhai ❤️ aap toh har video pe hote ho! Sahi time par sahi pick rakhi, maza aa gaya"
+  },
+  {
+   "comment": "Wolvaardt ko c. Or mandana ko vc",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "suggests Smriti Mandhana as captain and Laura Wolvaardt as vice-captain for fantasy",
+   "reply": "Arre Vishal bhai ❤️ aap toh har video pe milte ho! Smriti aur Wolvaardt dono hi class players hain, dekhte hain aaj kiska din rehta hai 🔥"
+  },
+  {
+   "comment": "Haa Bhai lunch ho gya aur aapka ❤❤",
+   "video": "SA-W vs IND-W 3rd T20I Dream11 Prediction | South Africa Women vs India Women Today Match ",
+   "meaning": "fan replies that he had lunch and asks if the creator had his",
+   "reply": "Arre badhiya Nitish bhai, mera bhi ho gaya 😄 match ki taiyari chal rahi hai full josh mein!"
   }
  ],
  "last_review": "2026-12-30",
  "last_review_at": 1798609647.5546286,
- "reviewed_upto": 27
+ "reviewed_upto": 19
 }
