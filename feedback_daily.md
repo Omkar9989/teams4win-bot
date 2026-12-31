@@ -1,33 +1,37 @@
 # Daily viewer review
 
-_30 Dec 2026, 03:27 PM IST · 104 comments · last 1 days_
+_31 Dec 2026, 02:47 PM IST · 82 comments · last 1 days_
 
 ## Overall mood
-Viewers are highly appreciative of the deep statistical analysis and player records, though some expressed frustration over missed wicket-keepers and recent match losses.
+Viewers are upbeat, supportive, and sharing New Year wishes. Excitement is high following several accurate player tips, though some find current BBL matches unpredictable.
 
 ## What viewers love
-Detailed player statistics, accurate match predictions, and the thorough pre-match research.
+Strong appreciation for thorough research and profitable differential calls, especially the Matthew Gilkes prediction (*"M Glicks ka record bataya tha aapne... Maza aa gaya"*).
 
 ## Complaints and problems
-About 5 comments noted that suggested teams missed wicket-keepers (e.g., *"Bhai apke combination main wicket keeper nahi aa raha"*). A few users reported recent match losses or upload timing issues. One user complained about the fantasy format itself.
+- Minor slide errors noticed (e.g., incorrect year date and missing venue matches).
+- One viewer noted the voiceover audio needs slight improvement.
+- Frustration over BBL unpredictability (*"bade player kuch nhi kar rahe"*).
 
 ## Requests and suggestions
-- Women's cricket match coverage (Women's Super Smash, India Women vs South Africa Women).
-- Small league safe teams and Captain/Vice-Captain choices for Mini Grand Leagues (note: paid-contest and real-money gaming strategies cannot be covered due to Indian gaming laws like PROGA).
-- Earlier upload timings for BBL matches.
-- Information on where matches are live broadcasted.
+- **Leagues:** Bangladesh Premier League (BPL) coverage (*"Bangladesh lig bhi kavar kro"*).
+- **Analysis:** Dedicated section for "3 trump players" and innings-wise bowler data (pace vs. spin).
+- **Format:** Year-end live stream with the community.
+- **Paid Fantasy/Apps:** About 4 comments asked for app recommendations or contest strategies; per Indian regulations (such as PROGA guidelines), keep focus strictly on match analysis and statistics.
 
 ## Common questions
-- Which apps to use for fantasy teams?
-- Which players to pick in the wicket-keeper section?
+- Which platform the creator plays on (about 4 comments).
+- How to join the official Telegram channel.
+- Captain/Vice-Captain picks for upcoming games.
+- Creator’s age and hometown.
 
 ## Video-by-video notes
-- **SA-W vs IND-W 3rd T20I & 2nd T20I:** Multiple viewers pointed out the absence of a wicket-keeper in the predicted team combination.
-- **SCO vs THU (BBL):** Praised for accurate individual player calls, though some requested earlier upload schedules.
+- **STR vs STA:** Highest engagement; viewers caught minor graphic typos and requested bowling split stats.
+- **SA-W vs IND-W:** Heavy praise for differential picks; multiple requests for BPL coverage.
 
 ## Top 5 things to do next
-1. Always include at least one wicket-keeper in predicted team combinations to avoid confusion.
-2. Upload BBL and domestic match videos earlier in the day.
-3. Mention live broadcast channel details in the previews.
-4. Expand coverage to more women's cricket fixtures.
-5. Provide safe small-league options alongside regular analysis.
+1. Pin the official Telegram link in video descriptions and top comments.
+2. Add an explicit "3 Trump Players" slide with innings-wise bowling stats.
+3. Proofread slide graphics for venue match counts and correct dates.
+4. Plan preview coverage for the Bangladesh Premier League (BPL).
+5. Optimize audio recording levels for clearer vocal delivery.
