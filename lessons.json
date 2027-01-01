@@ -163,42 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Bhai Ek trump player bata do is match ka jo ek tarfa win kara de",
-   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
-   "meaning": "asks for a trump player recommendation to win the match",
-   "reply": "Welcome to the family bhai 🙌 Cricket me kuch bhi guaranteed nahi hota, bas player ki recent form aur pitch dekh ke maza lo!"
-  },
-  {
-   "comment": "Happy new year 🎉",
-   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
-   "meaning": "wishing a happy new year with festive emojis",
-   "reply": "Wish you a very Happy New Year too Sumit bhai! 🎉 Hope this year brings lots of good cricket for you."
-  },
-  {
-   "comment": "🙏🙏",
-   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
-   "meaning": "respectful greeting or appreciation with folded hands emojis",
-   "reply": "Shukriya bhai"
-  },
-  {
-   "comment": "Happy new year",
-   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
-   "meaning": "wishes a happy new year with festive greetings",
-   "reply": "Welcome to the family bhai 🙌 Wish you a very Happy New Year too!"
-  },
-  {
-   "comment": "भया जी जब बारिश होना ही तो वीडियो क्यों बना रहे हो\nआपका भी समय खराब और हमारा भी।। स्कीप कर दिया करो ऐसे मैचेस 🎉",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "complains that it's pointless to make videos for rain-affected matches and suggests skipping them",
-   "reply": "Arre bhai, weather forecast pehle se pata nahi chalta na, par baat toh aapki sahi hai!"
-  },
-  {
-   "comment": "Women ki team do ge na Saurav bro",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "asks if we will cover women's teams in the videos",
-   "reply": "Vishal bhai, women's matches par bhi aage dhyan denge, request ke liye shukriya 🙏"
-  },
-  {
    "comment": "Kal mughe fill ho raha hai ki PS ke opner hi chese na kar le  ( marsh & Donald 😅 if they bowl farst",
    "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
    "meaning": "predicts Perth Scorchers openers Marsh and Donald might chase the target easily if pace bowling is fast",
@@ -521,9 +485,45 @@
    "video": "WI vs NZ Dream11 Team, WI vs NZ Dream11 Prediction, West Indies vs New Zealand Dream11 3rd",
    "meaning": "simple evening greeting from a regular fan",
    "reply": "Good evening Nitish bhai! 🌆 Sab badhiya?"
+  },
+  {
+   "comment": "Wi vs  ng  ki video",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "requesting a preview video for the West Indies vs England series",
+   "reply": "Arre Saurabh bhai, itne din purane video par comment kiya! Uss series ke baad se naye matches ke updates aate rehte hain channel par 👍"
+  },
+  {
+   "comment": "dream11 ने मेरा बहुत साथ दिया है मैं उसके साथ गद्दारी नहीं कर सकता मैं एप कभी डिलीट नहीं करूंगा चाहे चले या ना चले💪👑",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "expresses strong loyalty to Dream11 and refuses to uninstall it",
+   "reply": "भाई वफादारी अपनी जगह है, पर अब तो वक्त के साथ चीजें बदलती रहती हैं 💪 अपना ख्याल रखो!"
+  },
+  {
+   "comment": "Thankyou boss❤",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "praise",
+   "reply": "bhai ❤️ Love the support!"
+  },
+  {
+   "comment": "Very nice match prediction amongst all 🎉🎉😊😊",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "praise for the match prediction",
+   "reply": "Shukriya Narayan bhai! Purane video par bhi itna achha feedback diya"
+  },
+  {
+   "comment": "Arey Bai only odi matchs resand form",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "asking for recent form stats specifically for ODI matches",
+   "reply": "Bhai purane video par comment ke liye thanks, abhi ke naye matches ki videos channel par mil jayengi 👍"
+  },
+  {
+   "comment": "😮😂😂😢😢😂🎉",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "reacting playfully with mixed emojis to an old video",
+   "reply": "Arre Subhash bhai, purane video par bhi aapka reaction aa gaya 😂 mast enjoy karo!"
   }
  ],
  "last_review": "2027-01-01",
  "last_review_at": 1798832862.2345846,
- "reviewed_upto": 25
+ "reviewed_upto": 19
 }
