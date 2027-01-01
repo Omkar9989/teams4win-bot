@@ -1,30 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan types a short @ handle followed by a brief continuation, they are responding directly to a conversation or tagged mention rather than posting a standalone comment.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan types a laughing emoji right after mentioning a small prize win, match their casual, playful humor instead of treating it as a standard payout query.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan asks a hypothetical question about downloading a similar app just to check it out, don't lecture them about real-money risk if they are only asking about the app's interface similarity.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan asks who will win a match on a video that is already about a completed match, gently point out that the match has already been played.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan types phonetic Hinglish with heavy spelling variations for player names, decode the name based on the match context rather than assuming they mean someone else.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan casually asks for a different series or match video in the comments, distinguish it as a future content request rather than confusing it with the current video's topic.",
-   "added": "2026-12-25"
-  },
-  {
    "lesson": "When a fan sends playful birthday wishes on a random day with laughing emojis, they are joking or teasing rather than genuinely wishing on a birthday.",
    "added": "2026-12-25"
   },
@@ -159,39 +135,33 @@
   {
    "lesson": "When a fan suggests adding innings-wise and bowler-type breakdowns, acknowledge the specific tactical data request rather than offering generic feedback praise.",
    "added": "2026-12-30"
+  },
+  {
+   "lesson": "When a fan asks a question about the creator's personal app usage, they are curious about how they play rather than asking for fantasy advice.",
+   "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan comments on a match result with a clean sweep, they are celebrating a successful prediction rather than asking a question.",
+   "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan mentions fixing in a frustrated tone after a match, they are venting about an unexpected result rather than making a literal match-fixing accusation.",
+   "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan asks for contact info for an important inquiry, they are looking for a business or collaboration channel rather than general video feedback.",
+   "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan wishes a happy new year with festive emojis, a warm reciprocal greeting is more appropriate than asking if they are watching the match.",
+   "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan complains about losing across multiple matches, they are venting frustration about cricket's unpredictability rather than blaming the channel personally.",
+   "added": "2027-01-01"
   }
  ],
  "exchanges": [
-  {
-   "comment": "M Hening Best Risky (C/VC) 😊 \nMast Prediction Bhaiya ij 🫡",
-   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
-   "meaning": "praise for the prediction and suggesting M. Henriques as a risky captain or vice-captain choice",
-   "reply": "Shukriya bhai! Risk loge tabhi toh maza aayega"
-  },
-  {
-   "comment": "नमस्ते सर कम टू विन आप फॉर्ड हे या सही हे सर प्लीज रिप्लाय",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "asks if the channel is real or fake",
-   "reply": "नमस्ते भाई, हम सिर्फ क्रिकेट एनालिसिस और स्टेट्स शेयर करते हैं, किसी ऐप से कोई लेना-देना नहीं है!"
-  },
-  {
-   "comment": "Happy New Year 2027 🎉 Sir",
-   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
-   "meaning": "wishing a Happy New Year 2027",
-   "reply": "Happy New Year bhai! 🎉 Naya saal aapke liye bohot shandar ho ❤️"
-  },
-  {
-   "comment": "❤",
-   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
-   "meaning": "sending love with a heart emoji",
-   "reply": "❤️"
-  },
-  {
-   "comment": "Hai new year❤❤❤sir ji",
-   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
-   "meaning": "wishing a happy new year with love",
-   "reply": "Same to you Raju bhai! Naye saal me cricket ka maza aise hi double rahega 🔥"
-  },
   {
    "comment": "Hi",
    "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
@@ -521,9 +491,39 @@
    "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
    "meaning": "sending warm New Year greetings with religious and festive emojis",
    "reply": "Happy New Year narendra bhai! Bhagwan kare yeh saal aapke liye bohot shaandar aur khushiyon bhara ho"
+  },
+  {
+   "comment": "હરે કૃષ્ણ 🌅🌹Զเधॆ  Զเधॆ 🌹",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "shares a warm morning greeting with Radhe Radhe in Gujarati",
+   "reply": "હરે કૃષ્ણ ભાઈ! રાધે રાધે 🙏 ਦਿਨ kaisa chal raha hai?"
+  },
+  {
+   "comment": "👍👍",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "simple appreciation and thumbs up for the video",
+   "reply": "❤️"
+  },
+  {
+   "comment": "Happy new year 🎉sir",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "wishing a happy new year with festive emojis",
+   "reply": "Welcome to the family bhai 🙌 Wish you a very Happy New Year too! 🎉"
+  },
+  {
+   "comment": "Tq malik🤝😎🫡🙌✨️🤑💥 ❤🎉for prediction",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Match kaisa laga phir?"
+  },
+  {
+   "comment": "​@Teams4win pls bhai share your email id mere pass apka email nhi hai",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "asks for the email address to get in touch",
+   "reply": "Email id channel ke \"About\" section mein mil jayegi bhai"
   }
  ],
- "last_review": "2026-12-31",
- "last_review_at": 1798742968.1099858,
- "reviewed_upto": 0
+ "last_review": "2027-01-01",
+ "last_review_at": 1798789643.6627014,
+ "reviewed_upto": 55
 }
