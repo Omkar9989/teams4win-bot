@@ -163,48 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hello sir",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "casual greeting from a new fan",
-   "reply": "Welcome to the family bhai 🙌 Hello aur welcome!"
-  },
-  {
-   "comment": "Thank you🙏🙏🙏🌹🌹🌹❤❤❤  Nice video🎥❤❤❤",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "praise",
-   "reply": "Shukriya Naresh bhai ❤️ video enjoy karo!"
-  },
-  {
-   "comment": "Sir ap ka video ka intezar Mai thaa \nI love you 😘",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "praises the video and expresses affection",
-   "reply": "Love you too bhai ❤️ video enjoy karo!"
-  },
-  {
-   "comment": "Nice video bro aap ki kripa rahi bhai to mera krja maaff ho jayeg😊",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "joking about clearing his debts from fantasy wins",
-   "reply": "Arre bhai, debt clear hone ka toh pata nahi par match dekh ke mood zaroor fresh ho jayega"
-  },
-  {
-   "comment": "First View give like",
-   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
-   "meaning": "excited to be the first viewer and asking others to like",
-   "reply": "Arre wah bhai, sabse pehle aane ke liye shukriya! Video enjoy karo 🔥"
-  },
-  {
-   "comment": "Wo mithun ke pts ka solution chahiye sir...",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "asking about player Mitchell's fantasy points or performance",
-   "reply": "Arre Shiv bhai, Mitchell ke points ka toh game ke din hi pata chalega, dekhte hain kaisa khelta hai aaj 🏏"
-  },
-  {
-   "comment": "Sorry sir but ye bohot galat hua hai Wo d3 T20 ke aaj ke 2nd match mai wicket keeper mithun ko pure run out ke points diye hai.But wo to run out catcher tha thrower to koi aur tha.Mithun ko 6 pts extra mile hai.Aise to 1 - 2 points se koi hara to usk",
-   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
-   "meaning": "points out a scoring error for a wicketkeeper in a fantasy app",
-   "reply": "Bhai ye scoring related issues toh app ke official support se hi solve ho sakte hain, wahan baat karke dekh lo ek baar"
-  },
-  {
    "comment": "Bhai Ek trump player bata do is match ka jo ek tarfa win kara de",
    "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
    "meaning": "asks for a trump player recommendation to win the match",
@@ -521,9 +479,51 @@
    "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
    "meaning": "fan is proud to be the first commenter on the video",
    "reply": "Arre bhai, sabse pehle comment karne ke liye shukriya 😄"
+  },
+  {
+   "comment": "Apka bhi naya saal shandar rahe bhai",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "wishing a happy new year back in response",
+   "reply": "Shukriya Suryakanta bhai, dua hai ye saal aapke liye bhi zabardast ho ❤️"
+  },
+  {
+   "comment": "Halo bhaiya",
+   "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 2nd",
+   "meaning": "casual greeting",
+   "reply": "Hello Nitish bhai! Video kaisa laga ❤️"
+  },
+  {
+   "comment": "​@Teams4winkya hua Bhai dhoya h phle isiliye bola h",
+   "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 2nd",
+   "meaning": "defending his previous comment about a player hitting hard",
+   "reply": "Arre bhai, wohi toh cricket ka romanch hai, kab kiska din ho kuch keh nahi sakte 😄"
+  },
+  {
+   "comment": "Ha bhai kro",
+   "video": "WI vs NZ Dream11 Team, WI vs NZ Dream11 Prediction, West Indies vs New Zealand Dream11 3rd",
+   "meaning": "agreeing with something from a previous video or suggestion",
+   "reply": "Arre bhai, bohot der baad reply mil raha hai, par aapka yeh support dekh ke achha laga"
+  },
+  {
+   "comment": "King 👑 of Fantasy ❤❤❤❤",
+   "video": "WI vs NZ Dream11 Team, WI vs NZ Dream11 Prediction, West Indies vs New Zealand Dream11 3rd",
+   "meaning": "praise",
+   "reply": "Shukriya bhai ❤️ Bas aapka pyar hai!"
+  },
+  {
+   "comment": "Love your prediction bro❤",
+   "video": "WI vs NZ Dream11 Team, WI vs NZ Dream11 Prediction, West Indies vs New Zealand Dream11 3rd",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Acha laga sun kar"
+  },
+  {
+   "comment": "Good evening",
+   "video": "WI vs NZ Dream11 Team, WI vs NZ Dream11 Prediction, West Indies vs New Zealand Dream11 3rd",
+   "meaning": "simple evening greeting from a regular fan",
+   "reply": "Good evening Nitish bhai! 🌆 Sab badhiya?"
   }
  ],
  "last_review": "2027-01-01",
  "last_review_at": 1798832862.2345846,
- "reviewed_upto": 32
+ "reviewed_upto": 25
 }
