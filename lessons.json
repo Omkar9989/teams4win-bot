@@ -163,54 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "Hi",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "simple greeting from a fan",
-   "reply": "Hi bhai! Kaise ho?"
-  },
-  {
-   "comment": "Bhai your team is 👍👍",
-   "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 3RD",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! 👍"
-  },
-  {
-   "comment": "Lpl plz",
-   "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 3RD",
-   "meaning": "asks for a video or coverage of the Lanka Premier League (LPL)",
-   "reply": "Lpl ki request ke liye shukriya bhai 🙏"
-  },
-  {
-   "comment": "❤",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "love or appreciation",
-   "reply": "❤️"
-  },
-  {
-   "comment": "नया साल मुबारक हो भाई \n❤1/❤1/2❤27",
-   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
-   "meaning": "wishing a Happy New Year",
-   "reply": "अरे भाई, आपको भी नए साल की बहुत-बहुत शुभकामनाएं! 🎉"
-  },
-  {
-   "comment": "Good morning",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "simple morning greeting",
-   "reply": "Good morning Nitish bhai ☀️ Chai-pani ho gaya ya video dekh rahe ho?"
-  },
-  {
-   "comment": "10:55 kl Rahul nahi hai isan kishan hai 😂",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "points out a player change in the playing XI from the old video",
-   "reply": "Arre bhai, purana video hai yeh, tabhi playing XI alag thi"
-  },
-  {
-   "comment": "Sahi hai khilate rho 65 saal ki age tk to khel hi lenge",
-   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
-   "meaning": "making a sarcastic joke about a player's long career or old age in the team",
-   "reply": "Haha sahi bola bhai 😂 Umar se zyada form matter karta hai!"
-  },
-  {
    "comment": "Bhai winning tim do please",
    "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 3RD ODI T",
    "meaning": "asks for a winning team for the match",
@@ -521,9 +473,57 @@
    "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
    "meaning": "asks for the email address to get in touch",
    "reply": "Email id channel ke \"About\" section mein mil jayegi bhai"
+  },
+  {
+   "comment": "Happy New year\nAnd I Hope you will Achieve this  year 2027  1Millon subscribers lots of happiness 🌼✨",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "wishes happy new year and hopes the channel hits 1 million subscribers in 2027",
+   "reply": "Welcome to the channel bro! Wish you a super Happy New Year, your support means a lot"
+  },
+  {
+   "comment": "​@Teams4winbhai about section me nhi mention hai tabhi message kar rha hu",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "asking for email ID because they could not find it in the about section",
+   "reply": "Channel page par bio ke niche 'For business inquiries' wale option par click karke dekh lo bhai, wahan mil jayegi 👍"
+  },
+  {
+   "comment": "Happy new year sir 😊\nRen vs six match wala comment ka reply karna .",
+   "video": "HEA vs HUR Dream11 Prediction | BH vs HH | BBL 20th Match | Brisbane Heat vs Hobart Hurric",
+   "meaning": "Wished Happy New Year and requested a reply to their comment on the REN vs SIX match video.",
+   "reply": "Happy New Year bhai! Welcome to the family ❤️ Sabhi comments padhne ki poori koshish rehti hai, aapka support aise hi banaye rakhna 🙌"
+  },
+  {
+   "comment": "Bhai koi team kaha bana rahe ho aap kaun sa hai",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "Asks which app we use to make teams",
+   "reply": "Welcome to the channel bhai! Hum kisi app par nahi khelte, bas cricket analysis aur entertainment ke liye videos banate hain 👍"
+  },
+  {
+   "comment": "​@Teams4win 2027 sab k loss cover hounge 100%hamesha bura time nhi rehta ab hamara time ayega ....❤",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "optimistic about the new year bringing better times after a rough year",
+   "reply": "Bilkul Kabir bhai, positive mindset hi sabse badi baat hai! Bas achhe ki umeed rakho, naya saal badhiya rahega ❤️"
+  },
+  {
+   "comment": "Thank you sir ❤",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "Simple appreciation from a regular fan.",
+   "reply": "Always welcome Dharmendra bhai ❤️ Match enjoy karo!"
+  },
+  {
+   "comment": "new year main bas yahi chata hoon ke fantasy cricket bapas aii",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "missing fantasy cricket in the new year and wishing for its return",
+   "reply": "Haan bhai, kaafi log isse miss kar rahe hain! Dekhte hain aage kya hota hai 🤞"
+  },
+  {
+   "comment": "Happy new year bhai ji ❤❤❤🎉🎉",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "wishing a happy new year with warmth and celebration emojis",
+   "reply": "Happy New Year Sonu bhai! 🎉 Naya saal aapke liye bohot saari khushiyan lekar aaye ❤️"
   }
  ],
  "last_review": "2027-01-01",
  "last_review_at": 1798789643.6627014,
- "reviewed_upto": 55
+ "reviewed_upto": 47
 }
