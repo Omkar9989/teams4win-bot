@@ -1,10 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan sends playful birthday wishes on a random day with laughing emojis, they are joking or teasing rather than genuinely wishing on a birthday.",
-   "added": "2026-12-25"
-  },
-  {
    "lesson": "When a fan asks about player stats or points from a past match in broken text, address the specific player query instead of giving a generic delayed-response template.",
    "added": "2026-12-25"
   },
@@ -159,51 +155,13 @@
   {
    "lesson": "When a fan complains about losing across multiple matches, they are venting frustration about cricket's unpredictability rather than blaming the channel personally.",
    "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan mentions a specific player by name (like Mithun), address that exact player rather than confusing them with a phonetically similar player (like Mitchell).",
+   "added": "2027-01-01"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Bhai aaj video nahin aaegi kya",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "asking why today's video is not uploaded yet",
-   "reply": "Arre Saurabh bhai, aap toh har video pe hote ho ❤️ Yeh purana video hai, naye matches ke videos aapko channel par mil jayenge 🙏"
-  },
-  {
-   "comment": "Main aapka har video dekhta hun",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "Shukriya Vicky bhai! Aapka yeh support sach mein dil khush kar deta hai ❤️"
-  },
-  {
-   "comment": "Bhai aap jaisa koi nahi hai aur kisi se mukabla nahi hai..bhai mai sirf aapki hi video dekhta ho....🎉🎉❤❤u r best❤❤❤Ram Ram bhai..",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "Ram Ram Hasmukh bhai!"
-  },
-  {
-   "comment": "Thank you Bhai video dalne ke liye ❤",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "❤️"
-  },
-  {
-   "comment": "I'm trust your video analysis ❤",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "Shukriya Shiv bhai! Aapka yeh bharosa hi sabse bada reward hai ❤️"
-  },
-  {
-   "comment": "True fan bro..",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "Arre bhai, bohot bohot shukriya!"
-  },
-  {
-   "comment": "Nice prediction",
-   "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
-   "meaning": "praise",
-   "reply": "Shukriya bhai! Khushi hui ki analysis pasand aayi"
-  },
   {
    "comment": "😮😮🎉😂😂❤😂🎉",
    "video": "JK vs GM Dream11 Team, JK vs GM Dream11 Prediction, Jaffna Kings vs Galle Gallants Dream11",
@@ -521,9 +479,51 @@
    "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
    "meaning": "asks for a match winner prediction",
    "reply": "Welcome to the family bhai 🙌 Cricket me kuch bhi fix nahi hota, bas apni analysis aur stats enjoy karo match ke liye!"
+  },
+  {
+   "comment": "Love you forever ❤",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "pure love and appreciation for the channel",
+   "reply": "Love you too bhai ❤️ Match dekh rahe ho aaj ka?"
+  },
+  {
+   "comment": "Bhot bdhiya",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "praise",
+   "reply": "Shukriya bhai! Aise hi pyaar dete raho 🔥"
+  },
+  {
+   "comment": "आपकी वीडियो पूरे 1 साल के बाद देख रहा हूँ। पहले क्या समय था फैंटेसी का, अब तो सब कुछ बदल गया ।",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "nostalgic about the old days of fantasy cricket and how things have changed",
+   "reply": "Welcome to the family bhai 🙌 सच कहा, वक्त के साथ बहुत कुछ बदल गया है, पर क्रिकेट का मज़ा वही है"
+  },
+  {
+   "comment": "First like ❤",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "proud to be the first to like the video",
+   "reply": "Welcome to the family bhai 🙌 Pehla like karne ke liye shukriya, match dekh rahe ho aaj ka?"
+  },
+  {
+   "comment": "Bhai aapse ek kaam hai promotion se related please reply",
+   "video": "WF vs OV Dream11 Prediction | Wellington Firebirds vs Otago Volts | Super Smash 2026-27 To",
+   "meaning": "asks for a business collaboration or channel promotion",
+   "reply": "Bhai, promotion ya business related baaton ke liye aap mujhse email par contact kar sakte hain 🙏"
+  },
+  {
+   "comment": "Milna bhi chahta hu apse",
+   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
+   "meaning": "expresses a desire to meet in person",
+   "reply": "Arre bhai, milna hua toh zaroor milenge! 🙏 Aap kahan se ho?"
+  },
+  {
+   "comment": "Bahut din se apka video dekhta hu",
+   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
+   "meaning": "long-time viewer expressing appreciation for the channel",
+   "reply": "Arre bhai, itne time se jude ho, ye jaan kar bohot accha laga ❤️ Purane viewer ho toh batao, aaj kis team ko support kar rahe ho?"
   }
  ],
  "last_review": "2027-01-01",
- "last_review_at": 1798789643.6627014,
- "reviewed_upto": 0
+ "last_review_at": 1798832862.2345846,
+ "reviewed_upto": 53
 }
