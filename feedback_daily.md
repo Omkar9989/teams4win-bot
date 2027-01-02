@@ -1,35 +1,36 @@
 # Daily viewer review
 
-_01 Jan 2027, 03:49 PM IST · 121 comments · last 1 days_
+_02 Jan 2027, 02:47 PM IST · 95 comments · last 1 days_
 
 ## Overall mood
-The overall mood is festive and highly appreciative, with about 75 comments sending New Year wishes and praising recent clean-sweep predictions. Viewers express strong loyalty to the "Saurav Army" community.
+Viewers are highly appreciative and loyal, frequently expressing New Year greetings and personal gratitude, while remaining engaged despite unpredictable match results.
 
 ## What viewers love
-- Accurate player form analysis and successful Captain/Vice-Captain choices (e.g., "M Hening Best Risky (C/VC)").
-- The creator's dedicated match coverage during the New Year period.
+- Detailed match analysis and confidence-boosting predictions ("bhai aapki video dekh kar confidance aata hai").
+- The structured video format where team combinations are shown together ("bhai last me dono side team or bich me team banate ho wo segment chalne do").
 
 ## Complaints and problems
-- About 2 comments complained about losses on specific player picks like Sean Abbott ("Tune yahi yahi bolkar char match mein Maine team lagai Charon mein rupaye doob Gaye").
-- About 2 comments raised concerns about legalities and app usage amid changing fantasy regulations in India.
+- About 5 comments complained about unexpected BBL results and last-minute lineup changes affecting performance ("bbl may last moment may change korke match thoda kharab").
+- A couple of viewers noted that overloading videos with too many stats reduces clarity ("zyda stats ki chakkar me actual matlab ki chize dimak se nikal jata hai").
+- Technical scoring errors and rain interruptions frustrated a few fans.
 
 ## Requests and suggestions
-- Requests for Mini GL (Grand League) C/VC options ("Mini GL C vc bataya Karo sirr").
-- Requests to add last 5 venue match dream teams to pitch reports.
-- Personal shoutout requests for upcoming Super Smash videos (e.g., "Hello shiv kurane mere chote bhai").
-- Inquiries about apps and contact methods (Note: paid-contest and real-money gaming app content cannot be covered under India's online gaming law PROGA).
+- Cover Women’s Super Smash and women's matches alongside regular fixtures.
+- Provide single-team recommendations instead of multiple options to reduce small-league losses.
+- Requests for fantasy contests/leagues cannot be covered due to Indian online gaming laws (PROGA).
+- Personal story or journey video on starting the YouTube channel from zero.
 
 ## Common questions
-- "Dream11 to band hain phir fantasy khel kis pe rahe ho?"
-- "Bhai india me real money gaming Ban hui hai or tum 1win app pe khelte ho..."
+- Questions about player form and whether specific underperforming players like A. Donald will perform ("aaj A.donald chall sakta hai kya").
+- Inquiries about starting a YouTube career alongside a regular job.
 
 ## Video-by-video notes
-- **REN vs SIX (BBL 19th Match):** High engagement with praise for clean-sweep results, though a couple of users noted losses on specific player selections.
-- **HEA vs HUR (BBL 20th Match):** Fans heavily praised the 1-sided winning predictions and celebrated the "Saurav Army" legacy.
+- **Bye Bye Dream11 / Online Real Money Gaming Bill 2025:** Sparked discussions on online gaming regulations and political commentary.
+- **Wellington Firebirds vs Otago Volts (Super Smash):** Viewers reported scoring discrepancies involving player points and frustration over rain-affected matches.
 
 ## Top 5 things to do next
-1. Address viewer questions regarding legal fantasy apps and Indian gaming regulations clearly in an upcoming video.
-2. Incorporate more Mini Grand League (GL) Captain and Vice-Captain choices into match breakdowns.
-3. Fulfill the requested viewer shoutout in the next Super Smash video to boost community engagement.
-4. Add last 5 match venue stats or dream team references to pitch reports as requested.
-5. Continue delivering reliable BBL match previews and player form analyses.
+1. Add short coverages or updates for Women's Super Smash matches within existing videos to satisfy fan demand.
+2. Streamline statistics in previews to keep explanations clear and focused.
+3. Provide single, well-analysed team suggestions to help viewers avoid small-league confusion.
+4. Address player form queries directly in upcoming videos, specifically for volatile picks like A. Donald.
+5. Consider filming a special Q&A or journey video about building the channel from zero subscribers while managing a job.
