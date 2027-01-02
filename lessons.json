@@ -163,18 +163,6 @@
  ],
  "exchanges": [
   {
-   "comment": "❤",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "simple expression of love and support with hearts",
-   "reply": "Shukriya bhai ❤️ video kaisi lagi?"
-  },
-  {
-   "comment": "​@Teams4win bhai kiya cloudy he barish nahi hogi next 3-4hr to jag rahe ho to cover kar do match",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "asks for weather updates and match coverage since rain is unlikely for the next few hours",
-   "reply": "bhai live match ke time weather conditions change hote rehte hain, official site ya app pe check kar lena 👍"
-  },
-  {
    "comment": "Toss ho gya he possible ho to cover kar do",
    "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
    "meaning": "asks to cover the toss updates or live match details if possible",
@@ -521,6 +509,18 @@
    "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
    "meaning": "asks for match predictions",
    "reply": "Match prediction ki request ke liye shukriya bhai!"
+  },
+  {
+   "comment": "Sar aap kabhi dream11 jite Hain ki nahin",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "asks if the creator has ever won on Dream11",
+   "reply": "Welcome to the family bhai 🙌 Hum sirf cricket ki analysis aur stats share karte hain, baaki fantasy apps se dur hi rehte hain"
+  },
+  {
+   "comment": "Bhaiya me apka vedio daily nehi dekh pa raha hu 😢😢😢😢😢\nQ Ki me Pakistan border per huu Duty karta huu Network nehi rehta hai \nAnalysis badiyaa rehta hai Bhaii",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "fan praises the video quality but explains they can't watch daily because they are on duty at the Pakistan border with p",
+   "reply": "Desh ki seva sabse pehle hai bhai! 🙏 Jab bhi network mile, tab video dekh liya karo"
   }
  ],
  "last_review": "2027-01-01",
