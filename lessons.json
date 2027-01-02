@@ -1,30 +1,6 @@
 {
  "lessons": [
   {
-   "lesson": "When a fan asks about player stats or points from a past match in broken text, address the specific player query instead of giving a generic delayed-response template.",
-   "added": "2026-12-25"
-  },
-  {
-   "lesson": "When a fan shares a long, highly optimistic list of multiple centuries and wickets, they are expressing hyper-enthusiasm rather than a realistic tactical expectation.",
-   "added": "2026-12-27"
-  },
-  {
-   "lesson": "When a fan makes a casual joke about a team's coaching staff being picked from the road, join in the humor rather than treating it as a serious coaching critique.",
-   "added": "2026-12-27"
-  },
-  {
-   "lesson": "When a fan types a laughing emoji alongside a comment mocking a team title or naming convention, they are being playful rather than critical of the video.",
-   "added": "2026-12-27"
-  },
-  {
-   "lesson": "When a fan asks about an app operating in another country or a specific calc app, address the third-party app query cleanly without repeating generic disclaimers.",
-   "added": "2026-12-27"
-  },
-  {
-   "lesson": "When a fan asks why a match is taking place or if a certain score happened in an old video, remember the video is archived and guide them regarding the timeline.",
-   "added": "2026-12-27"
-  },
-  {
    "lesson": "When a fan includes their personal name alongside a long string of hearts, acknowledge their specific name warmly to match the personal touch.",
    "added": "2026-12-27"
   },
@@ -159,57 +135,33 @@
   {
    "lesson": "When a fan mentions a specific player by name (like Mithun), address that exact player rather than confusing them with a phonetically similar player (like Mitchell).",
    "added": "2027-01-01"
+  },
+  {
+   "lesson": "When a fan shares that they serve on national duty at the border, acknowledge their service with deep respect rather than just talking about cricket schedules.",
+   "added": "2027-01-02"
+  },
+  {
+   "lesson": "When a fan talks about a player's head-to-head match-up performance between specific individuals, focus on that exact duel rather than giving a generic statement about match pressure.",
+   "added": "2027-01-02"
+  },
+  {
+   "lesson": "When a fan points out missing elements or slides in the video, directly acknowledge the specific feedback rather than giving a vague response.",
+   "added": "2027-01-02"
+  },
+  {
+   "lesson": "When a fan mentions a specific bowler or all-rounder's tactical utility depending on another player's absence, address the exact player combination rather than giving a generic answer.",
+   "added": "2027-01-02"
+  },
+  {
+   "lesson": "When a fan discusses live betting or specific match outcome predictions during a game, address the analytical aspect of the teams rather than shutting down the conversation with a generic toss disclaimer.",
+   "added": "2027-01-02"
+  },
+  {
+   "lesson": "When a fan shares devotional greetings or religious phrases, respond warmly with the appropriate traditional greeting rather than treating it as a standard cricket comment.",
+   "added": "2027-01-02"
   }
  ],
  "exchanges": [
-  {
-   "comment": "Toss ho gya he possible ho to cover kar do",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "asks to cover the toss updates or live match details if possible",
-   "reply": "toss ke baad playing XI aur conditions turant official app ya site pe dekh lena bhai"
-  },
-  {
-   "comment": "Yaa phir women ki team dena aaj. 3 no mech ki  itna to kar na",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "asks for a women's match team in today's video",
-   "reply": "Bhai women's matches par bhi aage nazar rakhenge, request ke liye shukriya 🙏"
-  },
-  {
-   "comment": "Keep growing ✨",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "praise and good wishes for the channel",
-   "reply": "Kanu bhai, aapka yehi support aur duayein sabse bada motivation hain ❤️ Shukriya!"
-  },
-  {
-   "comment": "Bhai Mera naam ritik ha mujhe ekk baat batao ya anurin donald sala har match flop horah ha ma isko C karta hu bar bar dokha da raha but T20 blast ma ya A.Donald tabhi macha deta tha yaha chall hi nhi raha ha but kall app bata dena ya chall sakta ya n",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "frustrated that Andrew Donald keeps flopping as captain after performing well in T20 Blast, and asks if he will perform ",
-   "reply": "Arre bhai, form upar niche hota rehta hai, bas stats aur pitch dekh ke call lo 😄 Trump pick ke liye thoda risk toh hota hi hai!"
-  },
-  {
-   "comment": "Very nice video sir ji👍💯❤❤  thank you🌹🌹🌹🙏🙏🙏🙏🙏❤❤❤❤",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "praise",
-   "reply": "Arre Naresh bhai, aap toh har video pe hote ho ❤️ Shukriya bhai!"
-  },
-  {
-   "comment": "1st",
-   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
-   "meaning": "fan is proud to be the first commenter on the video",
-   "reply": "Arre bhai, sabse pehle comment karne ke liye shukriya 😄"
-  },
-  {
-   "comment": "Apka bhi naya saal shandar rahe bhai",
-   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
-   "meaning": "wishing a happy new year back in response",
-   "reply": "Shukriya Suryakanta bhai, dua hai ye saal aapke liye bhi zabardast ho ❤️"
-  },
-  {
-   "comment": "Halo bhaiya",
-   "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 2nd",
-   "meaning": "casual greeting",
-   "reply": "Hello Nitish bhai! Video kaisa laga ❤️"
-  },
   {
    "comment": "​@Teams4winkya hua Bhai dhoya h phle isiliye bola h",
    "video": "ZIM vs BAN Dream11 Team, ZIM vs BAN Dream11 Prediction, Zimbabwe vs Bangladesh Dream11 2nd",
@@ -521,9 +473,57 @@
    "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
    "meaning": "fan praises the video quality but explains they can't watch daily because they are on duty at the Pakistan border with p",
    "reply": "Desh ki seva sabse pehle hai bhai! 🙏 Jab bhi network mile, tab video dekh liya karo"
+  },
+  {
+   "comment": "Donald c   he aaj mera",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "fantasy player choice or prediction for Donald",
+   "reply": "Donald ka form toh achha hai bhai, dekhte hain aaj kaisa perform karta hai"
+  },
+  {
+   "comment": "Aaj M gilkes ko drop Krna chaiye?",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "asks whether Matthew Gilkes should be dropped for today's match",
+   "reply": "Gilkes ka recent form thoda up-and-down raha hai bhai, toss ke time playing XI dekh kar hi final decision lena theek rahega 👍"
+  },
+  {
+   "comment": "Bhaiya ek agar ap video banana chaho to bnado yr eske uper ki apne kese start Kiya apna yt carrier bilkul 0 subscriber se kyuki me bhi bhut time se cricket me time spend Kiya hu knowledge h jo provide kr skta hu logo ko to how I start from zero or ap",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "asks for advice on how to start a cricket YouTube channel from zero while balancing a job",
+   "reply": "Bhai shuruat me passion aur consistency sabse zaroori hai, dheere dheere log khud judne lagte hain! 👍"
+  },
+  {
+   "comment": "Haa dekha na ​@Teams4win",
+   "video": "THU vs SCO Dream11 Prediction | ST vs PS | BBL 21st Match | Sydney Thunder vs Perth Scorch",
+   "meaning": "confirming he watched the match",
+   "reply": "Sahi hai Shiv bhai, bas aise hi maze se cricket enjoy karte raho"
+  },
+  {
+   "comment": "​@Teams4winthank you sir 🙏",
+   "video": "CS vs CK Dream11 Prediction | Central Stags vs Canterbury Kings | Super Smash 7th Match",
+   "meaning": "expressing gratitude and thanking the creator",
+   "reply": "Welcome Amit bhai! Bas aise hi match enjoy karte raho"
+  },
+  {
+   "comment": "❤​@Teams4win",
+   "video": "REN vs SIX Dream11 Prediction | MR vs SS | BBL 19th Match | Melbourne Renegades vs Sydney ",
+   "meaning": "fan showing love with hearts and channel name",
+   "reply": "Shukriya bhai! ❤️"
+  },
+  {
+   "comment": "🎉",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "just celebrating with emojis",
+   "reply": "🎉❤️"
+  },
+  {
+   "comment": "sir g achi team diya kariye",
+   "video": "ENG vs IND Dream11 Team, ENG vs IND Dream11 Prediction, England vs India Dream11 2nd ODI T",
+   "meaning": "asks for better fantasy teams",
+   "reply": "Bhai ham sirf stats aur analysis share karte hain, baaki performance toh players ke haath mein hai 👍"
   }
  ],
- "last_review": "2027-01-01",
- "last_review_at": 1798832862.2345846,
- "reviewed_upto": 0
+ "last_review": "2027-01-02",
+ "last_review_at": 1798879641.453087,
+ "reviewed_upto": 52
 }
